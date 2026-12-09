@@ -1,0 +1,29 @@
+{
+ "name": "森林ᵐᵘ -",
+ "url": "http://23.224.242.55",
+ "version": 101,
+ "search": {
+  "url": "http://23.224.242.55/ar.php?keyWord=${key}",
+  "charset": "UTF-8",
+  "list": ".txt-list li",
+  "name": "a",
+  "author": ".s4",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".section-box a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "text.下一 a[href*=\"_\"]",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "阅读电子书屋🎃",
+ "url": "https://book.vik.im",
+ "version": 101,
+ "search": {
+  "url": "https://book.vik.im/search.php?s=${key}&p=1",
+  "charset": "UTF-8",
+  "list": "#page div[itemscope]",
+  "name": "a",
+  "author": "",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.在线阅读"
+ },
+ "catalog": {
+  "list": "#content .page",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".calibre",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

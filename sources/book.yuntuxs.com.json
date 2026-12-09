@@ -1,0 +1,29 @@
+{
+ "name": "🏖️云兔小说",
+ "url": "http://book.yuntuxs.com",
+ "version": 101,
+ "search": {
+  "url": "http://book.yuntuxs.com/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".content dl",
+  "name": "dt a",
+  "author": "dd a",
+  "cover": "img",
+  "summary": "dd",
+  "detail": "dt a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".all ul li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#booktxt",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

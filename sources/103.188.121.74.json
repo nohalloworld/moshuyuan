@@ -1,0 +1,29 @@
+{
+ "name": "笔趣阁9x",
+ "url": "https://103.188.121.74",
+ "version": 101,
+ "search": {
+  "url": "https://103.188.121.74/h5/search?word=${key}",
+  "charset": "UTF-8",
+  "list": ".weui-cell.favorite",
+  "name": "h3",
+  "author": ".type span",
+  "cover": "a img",
+  "summary": ".desc",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".chapter a"
+ },
+ "catalog": {
+  "list": ".child-title a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".weui_article",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

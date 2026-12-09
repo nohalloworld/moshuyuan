@@ -1,0 +1,29 @@
+{
+ "name": "灵境行者",
+ "url": "https://lingjingxingzhe.com",
+ "version": 101,
+ "search": {
+  "url": "https://lingjingxingzhe.com/search/@post->searchkey=${key}&Submit=",
+  "charset": "UTF-8",
+  "list": ".txt-list>li~li",
+  "name": ".s2",
+  "author": ".s1",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".section-box~.section-box a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content p",
+  "page": "#next_url",
+  "purify": []
+ }
+}

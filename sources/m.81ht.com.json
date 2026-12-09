@@ -1,0 +1,29 @@
+{
+ "name": "🌐求小说网@静白",
+ "url": "http://m.81ht.com",
+ "version": 101,
+ "search": {
+  "url": "http://m.81ht.com/search.htm?keyword=${key}&pn=1",
+  "charset": "UTF-8",
+  "list": ".book_textList2 bd li",
+  "name": "a",
+  "author": "text",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".btn_op a"
+ },
+ "catalog": {
+  "list": "#chapterlist li",
+  "page": ".btn_op a",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".text",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

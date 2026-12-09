@@ -1,0 +1,29 @@
+{
+ "name": "🍊 17K小说网",
+ "url": "https://h5.17k.com",
+ "version": 101,
+ "search": {
+  "url": "http://search.17k.com/search.xhtml?c.q=${key}",
+  "charset": "UTF-8",
+  "list": ".search-list .textlist",
+  "name": "p.name",
+  "author": "span.ls a",
+  "cover": "img",
+  "summary": "p a",
+  "detail": "dt a"
+ },
+ "detail": {
+  "catalog": ".Bar a"
+ },
+ "catalog": {
+  "list": ".Volume a",
+  "page": "a:matches(下一页)",
+  "name": "a span",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "div.p p:not([class])",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

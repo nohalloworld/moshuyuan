@@ -1,0 +1,29 @@
+{
+ "name": "💠 第九中文",
+ "url": "https://m.d9shu.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.d9shu.com/search/@post->searchkey=${key}&searchtype=all&submit=",
+  "charset": "UTF-8",
+  "list": ".SHsectionThree-middle p",
+  "name": "a",
+  "author": "a",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".chapter[0] a"
+ },
+ "catalog": {
+  "list": ".chapter li a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#neirong p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

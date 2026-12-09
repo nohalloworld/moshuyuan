@@ -1,0 +1,29 @@
+{
+ "name": "🌐 爱阅吧网",
+ "url": "https://iyueba.net",
+ "version": 101,
+ "search": {
+  "url": "https://iyueba.net/z/?keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".item",
+  "name": "a",
+  "author": "",
+  "cover": "img",
+  "summary": "dd",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#content_1 a",
+  "page": "option",
+  "name": "dd",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#booktxt",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

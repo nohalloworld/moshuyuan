@@ -1,0 +1,29 @@
+{
+ "name": "💠宝来小说网3.0",
+ "url": "https://m.baolaishiye.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.baolaixsw.com/search.html@post->type=all&searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".list li",
+  "name": "a",
+  "author": "a",
+  "cover": "img",
+  "summary": ".intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".action a"
+ },
+ "catalog": {
+  "list": ".read li",
+  "page": ".pagelist a",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": ".pager a",
+  "purify": []
+ }
+}

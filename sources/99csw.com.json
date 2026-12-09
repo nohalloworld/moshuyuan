@@ -1,0 +1,29 @@
+{
+ "name": "📚99藏书",
+ "url": "https://99csw.com",
+ "version": 101,
+ "search": {
+  "url": "https://99csw.com/book/search.php?s=13139900387823019677&type=站内&q=${key}",
+  "charset": "UTF-8",
+  "list": ".list_box li",
+  "name": "h2 a",
+  "author": "h4 a",
+  "cover": "a img",
+  "summary": "",
+  "detail": "h2 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#dir dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content children",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

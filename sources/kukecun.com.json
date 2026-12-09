@@ -1,0 +1,29 @@
+{
+ "name": "酷客村🎃",
+ "url": "https://kukecun.com",
+ "version": 101,
+ "search": {
+  "url": "https://kukecun.com/search?name=${key}&tags=&type=3",
+  "charset": "UTF-8",
+  "list": "ul.g-list li",
+  "name": "h2.name",
+  "author": ".info>span",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "nav.g-nav-control a"
+ },
+ "catalog": {
+  "list": ".list li a",
+  "page": ".section li a",
+  "name": "text",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".article",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

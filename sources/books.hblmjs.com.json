@@ -1,0 +1,29 @@
+{
+ "name": "圣瞳小说网",
+ "url": "http://books.hblmjs.com",
+ "version": 101,
+ "search": {
+  "url": "http://books.hblmjs.com/search/@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".article",
+  "name": "h6",
+  "author": "p",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.章节目录"
+ },
+ "catalog": {
+  "list": ".chapters li",
+  "page": "option",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".articlecontent",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

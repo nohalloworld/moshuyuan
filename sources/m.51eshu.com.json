@@ -1,0 +1,29 @@
+{
+ "name": "无忧小说网",
+ "url": "https://m.51eshu.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.51eshu.com/search.html@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".list li",
+  "name": "p",
+  "author": "a",
+  "cover": "img",
+  "summary": ".intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".read li a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "新浪小说",
+ "url": "http://book.sina.cn",
+ "version": 101,
+ "search": {
+  "url": "http://book.sina.cn/dpool/newbook/bookv1/ajax/search.php?sk=${key}&page=1",
+  "charset": "UTF-8",
+  "list": "data.data",
+  "name": "book_name put:{bid:book_id}",
+  "author": "author_name",
+  "cover": "cover",
+  "summary": "intro",
+  "detail": "book_url"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "data.chapters put:{total_page:data.total_page}",
+  "page": "a:matches(下一页)",
+  "name": "chapter_name",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "data.page_content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "禁漫大王",
+ "url": "https://jmdw6.org",
+ "version": 101,
+ "search": {
+  "url": "https://jmdw6.org/cata.php@post->key=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".lists-content li",
+  "name": "h2",
+  "author": "",
+  "cover": "a img",
+  "summary": "",
+  "detail": "h2 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".playlist clearfix li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".container img",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

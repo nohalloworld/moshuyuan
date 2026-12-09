@@ -1,0 +1,29 @@
+{
+ "name": "爱看小说",
+ "url": "https://m.ai9w.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.ai9w.com/s.php@post->s=${key}&type=articlename",
+  "charset": "UTF-8",
+  "list": ".content_link",
+  "name": "a",
+  "author": "a",
+  "cover": "a",
+  "summary": ".p5",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".info_chapters ul li a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#novelcontent",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

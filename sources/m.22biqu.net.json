@@ -1,0 +1,29 @@
+{
+ "name": "22笔趣阁",
+ "url": "https://m.22biqu.net",
+ "version": 101,
+ "search": {
+  "url": "https://m.22biqu.net/ss/@post->searchkey=${key}&submit=",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": ".bookname",
+  "author": ".author",
+  "cover": "a img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".directoryArea:eq(1) p a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#chaptercontent p",
+  "page": "#pt_next",
+  "purify": []
+ }
+}

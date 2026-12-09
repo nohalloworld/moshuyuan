@@ -1,0 +1,29 @@
+{
+ "name": "💗 六九书吧",
+ "url": "https://69shu.net",
+ "version": 101,
+ "search": {
+  "url": "https://69shu.net/s.php@post->type=articlename&s=${key}",
+  "charset": "UTF-8",
+  "list": ".search_list",
+  "name": "a",
+  "author": "ownText",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".p2 li a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#novelcontent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

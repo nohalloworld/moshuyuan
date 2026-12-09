@@ -1,0 +1,29 @@
+{
+ "name": "笔趣阁4",
+ "url": "https://m.bqg42.cc",
+ "version": 101,
+ "search": {
+  "url": "https://www.bqg42.cc/s?q=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "h4 a",
+  "author": ".author",
+  "cover": ".bookimg img",
+  "summary": ".uptime",
+  "detail": "h4 a"
+ },
+ "detail": {
+  "catalog": ".book_more a"
+ },
+ "catalog": {
+  "list": ".book_last dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".Readarea ReadAjax_content",
+  "page": "text.下一章",
+  "purify": []
+ }
+}

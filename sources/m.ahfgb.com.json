@@ -1,0 +1,29 @@
+{
+ "name": "笔趣鸽",
+ "url": "https://m.ahfgb.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.ahfgb.com/search.php?keyword=${key}&submit=",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": ".iTit",
+  "author": ".author",
+  "cover": ".bookimg img",
+  "summary": ".intro_line",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chapter li",
+  "page": "text.下一页",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

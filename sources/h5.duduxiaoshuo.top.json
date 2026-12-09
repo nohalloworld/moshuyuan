@@ -1,0 +1,29 @@
+{
+ "name": "🌸 笔趣阁㉓",
+ "url": "http://h5.duduxiaoshuo.top",
+ "version": 101,
+ "search": {
+  "url": "http://h5.duduxiaoshuo.top/search.aspx?bookname=${key}",
+  "charset": "UTF-8",
+  "list": ".novelList a",
+  "name": "div",
+  "author": "div",
+  "cover": "",
+  "summary": "",
+  "detail": "href"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#J-ascChapterList2 li",
+  "page": "option",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#ZhangjieNeirong",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

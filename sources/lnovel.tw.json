@@ -1,0 +1,29 @@
+{
+ "name": "轻说百科（优++）",
+ "url": "https://lnovel.tw",
+ "version": 101,
+ "search": {
+  "url": "https://lnovel.tw/books?page=1&q%5Bname_cont%5D=${key}",
+  "charset": "UTF-8",
+  "list": ".col-6 col-md-4 col-md-3 col-lg-6 col-xl-4",
+  "name": "text",
+  "author": "",
+  "cover": "img",
+  "summary": "",
+  "detail": "href"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".accordion-item a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".card-body",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

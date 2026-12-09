@@ -1,0 +1,29 @@
+{
+ "name": "百书阁小说网",
+ "url": "http://baitxt.com",
+ "version": 101,
+ "search": {
+  "url": "http://baitxt.com/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".book-coverlist",
+  "name": "h4",
+  "author": "",
+  "cover": "a style",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#newlist dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#booktxt",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

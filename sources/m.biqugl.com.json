@@ -1,0 +1,29 @@
+{
+ "name": "笔趣阁l",
+ "url": "https://m.biqugl.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.biqugl.com/s/all/${key}/1.html",
+  "charset": "UTF-8",
+  "list": ".c_row",
+  "name": "h4",
+  "author": "p",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.全部章节"
+ },
+ "catalog": {
+  "list": "dl dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#acontent",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

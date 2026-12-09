@@ -1,0 +1,29 @@
+{
+ "name": "爱寻书",
+ "url": "https://ixunshu.net",
+ "version": 101,
+ "search": {
+  "url": "https://ixunshu.net/zhao/?keyword=${key}",
+  "charset": "UTF-8",
+  "list": "div.item",
+  "name": "dt a",
+  "author": "",
+  "cover": "img",
+  "summary": "dd",
+  "detail": "dt a"
+ },
+ "detail": {
+  "catalog": "a.chapterlist"
+ },
+ "catalog": {
+  "list": "#content_1 a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#booktxt p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "🎉 百合小说",
+ "url": "http://m.baihexsw.com",
+ "version": 101,
+ "search": {
+  "url": "http://m.baihexsw.com/modules/article/waps.php@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".cover p",
+  "name": "a",
+  "author": "textNodes",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.查看目录"
+ },
+ "catalog": {
+  "list": ".chapter li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "御宅屋",
+ "url": "https://blnovelhub.com",
+ "version": 101,
+ "search": {
+  "url": "https://blnovelhub.com/search/@post->searchkey=${key}&searchtype=all",
+  "charset": "UTF-8",
+  "list": ".SHsectionThree-middle p",
+  "name": "a",
+  "author": "a",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.开始阅读(目录)"
+ },
+ "catalog": {
+  "list": "ul li",
+  "page": "option",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

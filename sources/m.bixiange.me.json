@@ -1,0 +1,29 @@
+{
+ "name": "笔仙阁",
+ "url": "http://m.bixiange.me",
+ "version": 101,
+ "search": {
+  "url": "http://m.bixiange.me/e/search/indexpage.php@post->keyboard=${key}&show=title&classid=0",
+  "charset": "UTF-8",
+  "list": ".clearfix li",
+  "name": ".title a",
+  "author": "",
+  "cover": "img",
+  "summary": ".descript",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".catalog li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#mycontent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

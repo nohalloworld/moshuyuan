@@ -1,0 +1,29 @@
+{
+ "name": "🎨 大魔兔📱 #Haxc1107",
+ "url": "http://m.damotu.com",
+ "version": 101,
+ "search": {
+  "url": "http://m.damotu.com/list-1-k${key}.htm",
+  "charset": "UTF-8",
+  "list": "ul li",
+  "name": "a",
+  "author": "",
+  "cover": "html js:result.match(/url\\('(http.*?\\.\\w\\w\\w)'\\)/)[1]",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "-id.book-part li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".swiper-container img",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

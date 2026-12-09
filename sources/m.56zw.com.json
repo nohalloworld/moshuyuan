@@ -1,0 +1,29 @@
+{
+ "name": "五六中文",
+ "url": "https://m.56zw.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.56zw.com/s.php@post->keyword=${key}&t=1",
+  "charset": "UTF-8",
+  "list": ".recommend mybook a",
+  "name": "p",
+  "author": "p",
+  "cover": "",
+  "summary": "",
+  "detail": "href"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".directoryArea p a",
+  "page": ".right",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#chaptercontent",
+  "page": "text.下一章",
+  "purify": []
+ }
+}

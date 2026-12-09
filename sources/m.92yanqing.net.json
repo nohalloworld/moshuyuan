@@ -1,0 +1,29 @@
+{
+ "name": "就爱言情",
+ "url": "https://m.92yanqing.net",
+ "version": 101,
+ "search": {
+  "url": "https://m.92yanqing.net/s/@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "h4",
+  "author": ".author",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".directoryArea p a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#chaptercontent>p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

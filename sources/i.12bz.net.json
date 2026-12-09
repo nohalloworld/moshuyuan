@@ -1,0 +1,29 @@
+{
+ "name": "🎃第一版主🎃#10",
+ "url": "http://i.12bz.net",
+ "version": 101,
+ "search": {
+  "url": "http://i.12bz.net/s.php@post->type=articlename&s=${key}",
+  "charset": "UTF-8",
+  "list": ".line",
+  "name": ".line a",
+  "author": ".line a",
+  "cover": "img",
+  "summary": "",
+  "detail": ".line a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chapter li",
+  "page": ".right a",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "#pb_next",
+  "purify": []
+ }
+}

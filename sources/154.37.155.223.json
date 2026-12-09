@@ -1,0 +1,29 @@
+{
+ "name": "147小说",
+ "url": "https://154.37.155.223",
+ "version": 101,
+ "search": {
+  "url": "https://154.37.155.223/search.php@post->keyword=${key}",
+  "charset": "UTF-8",
+  "list": "tbody tr",
+  "name": "td",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

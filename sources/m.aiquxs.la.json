@@ -1,0 +1,29 @@
+{
+ "name": "零点看书",
+ "url": "http://m.aiquxs.la",
+ "version": 101,
+ "search": {
+  "url": "http://m.aiquxs.la/ar.php?keyWord=${key}",
+  "charset": "UTF-8",
+  "list": ".layout-co18 ul li",
+  "name": ".s2 a",
+  "author": ".s4",
+  "cover": ".s2 a",
+  "summary": "",
+  "detail": ".s2 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".section-box ul li a",
+  "page": "[name=pageselect] > option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "text.下一",
+  "purify": []
+ }
+}

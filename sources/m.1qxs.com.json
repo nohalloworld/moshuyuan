@@ -1,0 +1,29 @@
+{
+ "name": "一七小说",
+ "url": "https://m.1qxs.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.1qxs.com/search.html?kw=${key}",
+  "charset": "UTF-8",
+  "list": ".result_list li",
+  "name": ".name",
+  "author": ".author",
+  "cover": "img",
+  "summary": ".desc",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.查看完整目录"
+ },
+ "catalog": {
+  "list": ".list li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "#next",
+  "purify": []
+ }
+}

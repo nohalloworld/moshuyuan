@@ -1,0 +1,29 @@
+{
+ "name": "📦 天籁小说",
+ "url": "https://m.23sk.net",
+ "version": 101,
+ "search": {
+  "url": "https://m.23sk.net/search.php?keyword=${key}&submit=",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "a",
+  "author": ".author",
+  "cover": "img",
+  "summary": ".intro_line",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "div.intro:matches(正文)~ul.chapter a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

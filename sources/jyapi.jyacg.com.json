@@ -1,0 +1,29 @@
+{
+ "name": "鲸云轻说（优+）",
+ "url": "https://jyapi.jyacg.com",
+ "version": 101,
+ "search": {
+  "url": "https://jyapi.jyacg.com/web/search?name=${key}&page=1&type=1",
+  "charset": "UTF-8",
+  "list": "data",
+  "name": "name",
+  "author": "author",
+  "cover": "cover_image",
+  "summary": "intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "data[*].directory[*]",
+  "page": "a:matches(下一页)",
+  "name": "title",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "data.content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

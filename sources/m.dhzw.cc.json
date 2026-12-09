@@ -1,0 +1,29 @@
+{
+ "name": "大海中文",
+ "url": "http://m.dhzw.cc",
+ "version": 101,
+ "search": {
+  "url": "http://m.dhzw.cc/modules/article/search.php?searchtype=articlename&searchkey=${key}&t_btnsearch=",
+  "charset": "UTF-8",
+  "list": ".list-item",
+  "name": ".article a",
+  "author": ".mr15",
+  "cover": "img",
+  "summary": ".fs12",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".more a"
+ },
+ "catalog": {
+  "list": "ul li",
+  "page": "text.下一页",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "#pb_next",
+  "purify": []
+ }
+}
