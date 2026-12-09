@@ -1,0 +1,29 @@
+{
+ "name": "xx笔趣阁",
+ "url": "https://www.xxbiqu.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.xxbiqu.com/search/${key}/1/",
+  "charset": "UTF-8",
+  "list": "#nr",
+  "name": "h3 a",
+  "author": ".book_other span",
+  "cover": "img",
+  "summary": ".book_des",
+  "detail": "h3 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#chapterList li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#TextContent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

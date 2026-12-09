@@ -1,0 +1,29 @@
+{
+ "name": "小说520",
+ "url": "https://www.xs520.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.xs520.com/search.php?q=${key}",
+  "charset": "UTF-8",
+  "list": ".box .col-md-6",
+  "name": "h3",
+  "author": ".book_other",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book_list2 li",
+  "page": ".page-link",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".font_max",
+  "page": "text.下一章",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "💗言情站",
+ "url": "https://www.yanqingzhan.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.yanqingzhan.net/modules/article/search.php?searchkey=${key}&searchType=articlename&page=1",
+  "charset": "UTF-8",
+  "list": "#BookList tr",
+  "name": ".bookname a",
+  "author": ".auleft a",
+  "cover": ".imgk a img",
+  "summary": "",
+  "detail": ".bookname a"
+ },
+ "detail": {
+  "catalog": ".readbtn a"
+ },
+ "catalog": {
+  "list": "#htmlList li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".l2l2",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

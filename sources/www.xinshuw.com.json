@@ -1,0 +1,29 @@
+{
+ "name": "常·新书网™",
+ "url": "https://www.xinshuw.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.xinshuw.com/modules/article/search.php@post->searchkey=${key}&page=1",
+  "charset": "UTF-8",
+  "list": "+ css:.text-more",
+  "name": ".newlist-title",
+  "author": ".newlist-zz",
+  "cover": "",
+  "summary": "",
+  "detail": ".newlist-title a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".dirlist li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#nr",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

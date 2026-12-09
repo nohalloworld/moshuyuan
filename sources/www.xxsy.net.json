@@ -1,0 +1,29 @@
+{
+ "name": "潇湘书院net",
+ "url": "https://www.xxsy.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.xxsy.net/search/${key}",
+  "charset": "UTF-8",
+  "list": ".result-list li",
+  "name": "h4 a",
+  "author": "h4 a",
+  "cover": "a img",
+  "summary": ".detail",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.目录"
+ },
+ "catalog": {
+  "list": ".profile-main li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

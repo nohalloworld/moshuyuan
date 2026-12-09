@@ -1,0 +1,29 @@
+{
+ "name": "笔趣阁zfangchan",
+ "url": "http://www.zfangchan.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.zfangchan.com/search/@post->searchkey=${key}&searchtype=all",
+  "charset": "UTF-8",
+  "list": ".SHsectionThree-middle p",
+  "name": "a",
+  "author": "a",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.章节目录"
+ },
+ "catalog": {
+  "list": "ol li",
+  "page": "option",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

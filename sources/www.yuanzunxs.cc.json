@@ -1,0 +1,29 @@
+{
+ "name": "笔趣阁⑬③",
+ "url": "https://www.yuanzunxs.cc",
+ "version": 101,
+ "search": {
+  "url": "https://www.yuanzunxs.cc/modules/article/search.php@post->searchkey=${key}&action=login&submit=",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "h4 a",
+  "author": ".author",
+  "cover": "",
+  "summary": ".update",
+  "detail": "h4 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list-chapterAll dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".readcontent",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

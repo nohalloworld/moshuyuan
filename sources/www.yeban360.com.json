@@ -1,0 +1,29 @@
+{
+ "name": "夜伴书屋",
+ "url": "https://www.yeban360.com",
+ "version": 101,
+ "search": {
+  "url": "https://wap.sogou.com/web/sl?keyword=${key}site:https://www.yeban360.com",
+  "charset": "UTF-8",
+  "list": ".vrResult",
+  "name": "h3",
+  "author": ".text-layout .ellipsis",
+  "cover": "",
+  "summary": ".clamp3",
+  "detail": "h3 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".col-md-6 a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#cont-body p",
+  "page": ".pagination li~li a",
+  "purify": []
+ }
+}

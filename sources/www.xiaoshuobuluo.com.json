@@ -1,0 +1,29 @@
+{
+ "name": "小说部落",
+ "url": "http://www.xiaoshuobuluo.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.xiaoshuobuluo.com/modules/article/search.php?searchkey=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": "td a",
+  "author": "td",
+  "cover": "[property=og:image]",
+  "summary": "[property=og:description]",
+  "detail": "td a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".zjlist dd",
+  "page": "option",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

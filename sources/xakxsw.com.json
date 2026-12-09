@@ -1,0 +1,29 @@
+{
+ "name": "新ak小说网",
+ "url": "https://xakxsw.com",
+ "version": 101,
+ "search": {
+  "url": "https://xakxsw.com/search/@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".list li",
+  "name": "p",
+  "author": "p span",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".list li",
+  "page": "option",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

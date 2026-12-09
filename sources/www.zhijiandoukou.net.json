@@ -1,0 +1,29 @@
+{
+ "name": "♜指尖豆蔻 #破冰",
+ "url": "https://www.zhijiandoukou.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.zhijiandoukou.net/modules/article/search.php?searchkey=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": "td a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "td a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd",
+  "page": "text.下一页",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

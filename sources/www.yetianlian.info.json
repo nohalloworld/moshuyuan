@@ -1,0 +1,29 @@
+{
+ "name": "奇怪小说",
+ "url": "http://www.yetianlian.info",
+ "version": 101,
+ "search": {
+  "url": "http://www.yetianlian.info/s.php?ie=utf-8&q=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": ".bookname",
+  "author": ".author",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "div#content.showtxt",
+  "page": "text.下一章",
+  "purify": []
+ }
+}

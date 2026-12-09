@@ -1,0 +1,29 @@
+{
+ "name": "🎉秀小说网",
+ "url": "https://www.xiuxs.org",
+ "version": 101,
+ "search": {
+  "url": "https://www.xiuxs.org/plus/search.php?q=${key}&searchtype=articlename",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": ".odd a",
+  "author": ".odd a",
+  "cover": "",
+  "summary": "",
+  "detail": ".odd a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "书农小说",
+ "url": "http://www.yueleshow.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.yueleshow.com/e/search/index.php@post->tbname=bookname&show=title&tempid=1&keyboard=${key}",
+  "charset": "UTF-8",
+  "list": ".listbox ul li",
+  "name": "a",
+  "author": "a",
+  "cover": "",
+  "summary": ".u",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book_list ul a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#htmlContent>p:not(:has(a))",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

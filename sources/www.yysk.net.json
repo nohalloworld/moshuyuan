@@ -1,0 +1,29 @@
+{
+ "name": "歪歪书库",
+ "url": "http://www.yysk.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.yysk.net/search.php?q=${key}&p=1",
+  "charset": "UTF-8",
+  "list": ".col-md-6 dl",
+  "name": "h3",
+  "author": "span",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "[property=\"og:url\"]"
+ },
+ "catalog": {
+  "list": ".book_list2 ul li a",
+  "page": ".page-link",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".font_max",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

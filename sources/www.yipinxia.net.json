@@ -1,0 +1,29 @@
+{
+ "name": "💠一品侠3.0",
+ "url": "http://www.yipinxia.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.yipinxia.net/modules/article/search.php?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": "td a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "td a"
+ },
+ "detail": {
+  "catalog": ".readnow"
+ },
+ "catalog": {
+  "list": ".list li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#booktext",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "📖萌文库",
+ "url": "http://xs.kdays.net",
+ "version": 101,
+ "search": {
+  "url": "http://xs.kdays.net/search/all?page=1&w=${key}",
+  "charset": "UTF-8",
+  "list": ".book-list .book",
+  "name": ".detail h3 a",
+  "author": "p",
+  "cover": ".cover-side img",
+  "summary": "blockquote",
+  "detail": "h3 a"
+ },
+ "detail": {
+  "catalog": "text.点击阅读"
+ },
+ "catalog": {
+  "list": "ul!0:1:-1:-2:-3 li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "article",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

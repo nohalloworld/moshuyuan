@@ -1,0 +1,29 @@
+{
+ "name": "喜纯小说",
+ "url": "https://www.xichubao.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.xichubao.com/search?keywords=${key}",
+  "charset": "UTF-8",
+  "list": "#main .item",
+  "name": "dt",
+  "author": ".btm a",
+  "cover": "img",
+  "summary": "dd",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list a[rel=\"chapter\"]",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content p",
+  "page": "#next_url",
+  "purify": []
+ }
+}

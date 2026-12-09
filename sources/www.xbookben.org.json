@@ -1,0 +1,29 @@
+{
+ "name": "新书本网",
+ "url": "http://www.xbookben.org",
+ "version": 101,
+ "search": {
+  "url": "http://www.xbookben.org/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".item",
+  "name": "a",
+  "author": "a",
+  "cover": "img",
+  "summary": "dd",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#content_1 a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#booktxt",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

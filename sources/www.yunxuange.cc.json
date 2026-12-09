@@ -1,0 +1,29 @@
+{
+ "name": "云轩阁小说网",
+ "url": "http://www.yunxuange.cc",
+ "version": 101,
+ "search": {
+  "url": "http://www.yunxuange.cc/search.php?q=${key}",
+  "charset": "UTF-8",
+  "list": "section .container .row .col-12",
+  "name": "h3",
+  "author": ".book_other span",
+  "cover": "dt img",
+  "summary": "",
+  "detail": "h3 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book_list2 li",
+  "page": ".page-link",
+  "name": "li",
+  "chapter": "li a"
+ },
+ "chapter": {
+  "content": ".font_max",
+  "page": ".nav-bottom .col-3 a",
+  "purify": []
+ }
+}

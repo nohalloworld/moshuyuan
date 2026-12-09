@@ -1,0 +1,29 @@
+{
+ "name": "笔趣阁[xiy]",
+ "url": "http://www.xiybook.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.xiybook.com/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".panel-body .col-xs-4",
+  "name": ".fs-16",
+  "author": "",
+  "cover": "",
+  "summary": ".fs-12",
+  "detail": ".fs-16 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".panel-body panel-chapterlist .col-sm-4",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#booktxt p",
+  "page": ".readPager a",
+  "purify": []
+ }
+}

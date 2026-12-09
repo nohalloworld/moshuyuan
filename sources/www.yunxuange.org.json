@@ -1,0 +1,29 @@
+{
+ "name": "💠云轩阁3.0",
+ "url": "https://www.yunxuange.org",
+ "version": 101,
+ "search": {
+  "url": "https://www.yunxuange.org/search.html?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "#sitembox dl",
+  "name": "h3",
+  "author": ".book_other span",
+  "cover": "img",
+  "summary": ".book_des",
+  "detail": "h3 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dt~dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

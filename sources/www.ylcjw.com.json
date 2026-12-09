@@ -1,0 +1,29 @@
+{
+ "name": "⭐御龙小说",
+ "url": "https://www.ylcjw.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.ylcjw.com/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".search-list .clearfix",
+  "name": "h3",
+  "author": ".author",
+  "cover": "img",
+  "summary": ".intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.查看目录"
+ },
+ "catalog": {
+  "list": ".chapter-list li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#BookText p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

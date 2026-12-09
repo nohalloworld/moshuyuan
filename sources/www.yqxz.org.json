@@ -1,0 +1,29 @@
+{
+ "name": "言情小筑",
+ "url": "https://www.yqxz.org",
+ "version": 101,
+ "search": {
+  "url": "https://www.yqxz.org/e/search/index.php@post->keyboard=${key}&show=title&classid=0",
+  "charset": "UTF-8",
+  "list": ".bk a",
+  "name": "h3",
+  "author": ".autor",
+  "cover": "",
+  "summary": "p",
+  "detail": "href"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book_list li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".read_chapterDetail",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

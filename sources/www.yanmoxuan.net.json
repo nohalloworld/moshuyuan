@@ -1,0 +1,29 @@
+{
+ "name": "💯衍墨轩阁",
+ "url": "http://www.yanmoxuan.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.yanmoxuan.net/search.htm?keyword=${key}&pn=1",
+  "charset": "UTF-8",
+  "list": ".lastest li",
+  "name": ".n2 a",
+  "author": ".a2 a",
+  "cover": "",
+  "summary": "",
+  "detail": ".n2 a"
+ },
+ "detail": {
+  "catalog": ".operate a"
+ },
+ "catalog": {
+  "list": ".info li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

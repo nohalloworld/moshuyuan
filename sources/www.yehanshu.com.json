@@ -1,0 +1,29 @@
+{
+ "name": "️夜寒",
+ "url": "https://www.yehanshu.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.yehanshu.com/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".item",
+  "name": "a",
+  "author": "a",
+  "cover": "img",
+  "summary": "dd",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#content_1 a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#booktxt",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

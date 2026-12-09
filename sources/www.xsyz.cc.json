@@ -1,0 +1,29 @@
+{
+ "name": "小说驿站",
+ "url": "https://www.xsyz.cc",
+ "version": 101,
+ "search": {
+  "url": "https://www.xsyz.cc/tag/?key=${key}",
+  "charset": "UTF-8",
+  "list": ".item",
+  "name": "a",
+  "author": "a",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".con",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

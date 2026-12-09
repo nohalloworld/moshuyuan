@@ -1,0 +1,29 @@
+{
+ "name": "💠 土豪小说",
+ "url": "https://www.yeziwx.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.yeziwx.com/action/Search?keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".col-md-3",
+  "name": "p",
+  "author": "p",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "-.chapter-list dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#htmlContent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

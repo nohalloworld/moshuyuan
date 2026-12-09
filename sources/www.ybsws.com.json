@@ -1,0 +1,29 @@
+{
+ "name": "夜伴书屋",
+ "url": "http://www.ybsws.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.ybsws.com/plus/search.php?q=${key}",
+  "charset": "UTF-8",
+  "list": ".table tbody tr",
+  "name": ".orange",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".row .col-md-6",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#cont-body",
+  "page": "ul li a",
+  "purify": []
+ }
+}

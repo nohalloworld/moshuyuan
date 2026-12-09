@@ -1,0 +1,29 @@
+{
+ "name": "👍 种田小说",
+ "url": "https://zhongtianwen.cn",
+ "version": 101,
+ "search": {
+  "url": "https://zhongtianwen.cn/xiaoshuosousuo/jieguo.html?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".search-list li",
+  "name": ".s2",
+  "author": ".s4",
+  "cover": "",
+  "summary": "",
+  "detail": ".s2 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

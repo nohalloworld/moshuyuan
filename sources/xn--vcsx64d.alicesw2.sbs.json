@@ -1,0 +1,29 @@
+{
+ "name": "爱丽丝书屋",
+ "url": "https://xn--vcsx64d.alicesw2.sbs",
+ "version": 101,
+ "search": {
+  "url": "https://xn--vcsx64d.alicesw2.sbs/search.html?q=${key}&f=_all&sort=relevance&p=1&serialize=",
+  "charset": "UTF-8",
+  "list": ".list-group-item",
+  "name": "a",
+  "author": "a",
+  "cover": "",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.全部章节"
+ },
+ "catalog": {
+  "list": ".section-list li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content_txt p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

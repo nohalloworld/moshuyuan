@@ -1,0 +1,29 @@
+{
+ "name": "🎒 夜伴书屋",
+ "url": "https://www.ybswa.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.ybswa.com/plus/search.php?q=${key}",
+  "charset": "UTF-8",
+  "list": "tbody tr",
+  "name": "a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#all-chapter a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#cont-body p",
+  "page": ".page a",
+  "purify": []
+ }
+}

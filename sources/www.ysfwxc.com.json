@@ -1,0 +1,29 @@
+{
+ "name": "御书房",
+ "url": "https://www.ysfwxc.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.ysfwxc.com/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".book_data",
+  "name": "h1 a",
+  "author": ".author span",
+  "cover": "img",
+  "summary": ".des",
+  "detail": "h1 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".con dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

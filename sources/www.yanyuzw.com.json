@@ -1,0 +1,29 @@
+{
+ "name": "烟雨中文",
+ "url": "https://www.yanyuzw.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.yanyuzw.com/search/@post->searchkey=${key}&Submit=",
+  "charset": "UTF-8",
+  "list": ".txt-list li",
+  "name": ".s2",
+  "author": "",
+  "cover": "",
+  "summary": "",
+  "detail": ".s2 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".section-list li",
+  "page": "option",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "#next_url",
+  "purify": []
+ }
+}

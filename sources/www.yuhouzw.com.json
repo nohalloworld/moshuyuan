@@ -1,0 +1,29 @@
+{
+ "name": "💗雨后中文",
+ "url": "https://www.yuhouzw.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.yuhouzw.com/search.html@post->searchtype=all&searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "#sitembox dl",
+  "name": "dd",
+  "author": "dd span",
+  "cover": "dt img",
+  "summary": "dd",
+  "detail": "dd a"
+ },
+ "detail": {
+  "catalog": ".btopt a"
+ },
+ "catalog": {
+  "list": "#list dd!0:1:2:3:4:5:6:7:8:9:10:11 a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

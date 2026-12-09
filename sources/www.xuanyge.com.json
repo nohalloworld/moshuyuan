@@ -1,0 +1,29 @@
+{
+ "name": "玄幻阁[zw]",
+ "url": "http://www.xuanyge.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.xuanyge.com/modules/article/search.php?s=${key}&searchtype=articlename",
+  "charset": "UTF-8",
+  "list": "#sitebox dl",
+  "name": "a",
+  "author": "span",
+  "cover": "img",
+  "summary": "dd",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#readerlist li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

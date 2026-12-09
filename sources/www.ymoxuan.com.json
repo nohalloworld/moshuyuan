@@ -1,0 +1,29 @@
+{
+ "name": "👍 衍墨轩③",
+ "url": "http://www.ymoxuan.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.ymoxuan.com/search.htm?keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".lastest li",
+  "name": ".n2 a",
+  "author": ".a2 a",
+  "cover": "",
+  "summary": "",
+  "detail": ".n2 a"
+ },
+ "detail": {
+  "catalog": "footer a"
+ },
+ "catalog": {
+  "list": ".mulu li!0:1:2:3:4:5:6:7:8",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

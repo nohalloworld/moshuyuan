@@ -1,0 +1,29 @@
+{
+ "name": "择日小说",
+ "url": "https://www.zrfsxs.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.zrfsxs.com/tag/?key=${key}",
+  "charset": "UTF-8",
+  "list": ".item",
+  "name": "h3",
+  "author": "p",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".con",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

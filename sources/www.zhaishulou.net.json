@@ -1,0 +1,29 @@
+{
+ "name": "摘书楼/摘书网",
+ "url": "http://www.zhaishulou.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.zhaishulou.net/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".item",
+  "name": "a",
+  "author": "a",
+  "cover": "img",
+  "summary": "dd",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dl>a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#booktxt",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

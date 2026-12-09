@@ -1,0 +1,29 @@
+{
+ "name": "新笔趣阁",
+ "url": "http://www.xbiqugeo.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.xbiqugeo.com/search/@post->searchkey=${key}&Submit=搜索",
+  "charset": "UTF-8",
+  "list": ".txt-list li:nth-of-type(n+2)",
+  "name": ".s2 a",
+  "author": "li:nth-of-type(n+2) span.s4",
+  "cover": "",
+  "summary": "",
+  "detail": ".s2 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "div.section-box:nth-of-type(2) a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

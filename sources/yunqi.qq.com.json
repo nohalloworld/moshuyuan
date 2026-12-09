@@ -1,0 +1,29 @@
+{
+ "name": "☘️云起书院☘️",
+ "url": "https://yunqi.qq.com",
+ "version": 101,
+ "search": {
+  "url": "https://yunqi.qq.com/search/searchindex/type/all/wd/${key}.html",
+  "charset": "UTF-8",
+  "list": ".book",
+  "name": "h3 a",
+  "author": ".auth a em",
+  "cover": ".book a img",
+  "summary": ".book_intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.目录"
+ },
+ "catalog": {
+  "list": ".block_ul li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".bookreadercontent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

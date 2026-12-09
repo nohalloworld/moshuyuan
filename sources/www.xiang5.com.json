@@ -1,0 +1,29 @@
+{
+ "name": "香网搜索",
+ "url": "http://www.xiang5.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.xiang5.com/search.php@post->keyword=${key}&page=1&over=&orderby=&page=1",
+  "charset": "UTF-8",
+  "list": ".textlist",
+  "name": "a",
+  "author": "a",
+  "cover": "img",
+  "summary": "a",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".mulu a"
+ },
+ "catalog": {
+  "list": ".blist a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#chapcont",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

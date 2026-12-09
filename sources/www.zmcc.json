@@ -1,0 +1,29 @@
+{
+ "name": "🎉 天域小说网",
+ "url": "https://www.zmcc",
+ "version": 101,
+ "search": {
+  "url": "https://www.zmccx.com/search.php?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": ".even a",
+  "author": ".even",
+  "cover": "",
+  "summary": "",
+  "detail": ".even a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

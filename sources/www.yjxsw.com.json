@@ -1,0 +1,29 @@
+{
+ "name": "永久小说网",
+ "url": "http://www.yjxsw.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.yjxsw.com/gdsuisfguigsdugiusiuesu.php?ie=gbk&q=${key},{\"charset\":\"gbk\"}",
+  "charset": "UTF-8",
+  "list": ".type_show .type_show .p10",
+  "name": ".bookinfo .bookname a",
+  "author": ".bookinfo .author",
+  "cover": ".bookimg a img",
+  "summary": ".bookinfo p",
+  "detail": ".bookinfo .bookname a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".listmain dl dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

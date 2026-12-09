@@ -1,0 +1,29 @@
+{
+ "name": "🎉 笔下文学",
+ "url": "http://www.xfuedu.org",
+ "version": 101,
+ "search": {
+  "url": "http://www.xfuedu.org/ar.php?keyWord=${key}",
+  "charset": "UTF-8",
+  "list": ".txt-list-row5 li",
+  "name": ".s2",
+  "author": ".s4",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".section-list li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

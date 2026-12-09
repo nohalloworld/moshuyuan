@@ -1,0 +1,29 @@
+{
+ "name": "盐神阁0",
+ "url": "https://www.ysg0.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.ysg0.com/search.html?keyword=${key}<,&page=1>",
+  "charset": "UTF-8",
+  "list": ".x-book",
+  "name": "p",
+  "author": "",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".van-list a",
+  "page": "a:matches(下一页)",
+  "name": "p",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".read-section",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

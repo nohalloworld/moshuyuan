@@ -1,0 +1,29 @@
+{
+ "name": "🛍︎追书神器",
+ "url": "https://www.zhuishushenqi.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.zhuishushenqi.com/search?val=${key}",
+  "charset": "UTF-8",
+  "list": ".book",
+  "name": ".name a",
+  "author": ".author span",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book-section a",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".inner-text",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

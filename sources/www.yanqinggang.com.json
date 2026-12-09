@@ -1,0 +1,29 @@
+{
+ "name": "言情港吧（优）",
+ "url": "https://www.yanqinggang.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.yanqinggang.com/modules/article/search.php@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".border3.commend.flex.flex-between.category-commend .category-div",
+  "name": ".category-div h3 a",
+  "author": ".category-div span",
+  "cover": "img.lazy",
+  "summary": "div.intro.indent",
+  "detail": "h3 a"
+ },
+ "detail": {
+  "catalog": "java.refreshBookUrl()"
+ },
+ "catalog": {
+  "list": "div.container.border3-2.mt8.mb20 div.info-chapters.flex.flex-wrap a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#article",
+  "page": "#next_url",
+  "purify": []
+ }
+}

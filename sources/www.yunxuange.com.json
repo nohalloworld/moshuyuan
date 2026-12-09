@@ -1,0 +1,29 @@
+{
+ "name": "云轩阁小说网",
+ "url": "https://www.yunxuange.com",
+ "version": 101,
+ "search": {
+  "url": "http://m.yunxuange.com/drhugirdhugi.php?ie=gbk&s=5256649918672294880&q=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "h4",
+  "author": ".author",
+  "cover": "img",
+  "summary": ".bookinfo p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".listmain dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

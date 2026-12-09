@@ -1,0 +1,29 @@
+{
+ "name": "🎉 ABC小说①𖤓",
+ "url": "https://www.yb3.cc",
+ "version": 101,
+ "search": {
+  "url": "https://www.yb3.cc/web/search.php?q=${key}&p=1",
+  "charset": "UTF-8",
+  "list": ".novelslist2 li",
+  "name": ".s2 a",
+  "author": ".s4",
+  "cover": ".s2 a",
+  "summary": "",
+  "detail": ".s2 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ":章节列表<[\\s\\S]*?/div",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

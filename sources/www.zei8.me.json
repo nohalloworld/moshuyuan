@@ -1,0 +1,29 @@
+{
+ "name": "贼吧网",
+ "url": "https://www.zei8.me",
+ "version": 101,
+ "search": {
+  "url": "https://www.zei8.me/e/sch/index.php?page=&keyboard=${key}",
+  "charset": "UTF-8",
+  "list": ".item",
+  "name": "a",
+  "author": "",
+  "cover": "",
+  "summary": ".intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "text.本地高速下载",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "href js:''+result?result:baseUrl"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

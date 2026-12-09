@@ -1,0 +1,29 @@
+{
+ "name": "乡土小说",
+ "url": "https://www.xiangtxsw.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.xiangtxsw.com/e/search/index.php@post->page=1&tbname=bookname&show=title,writer&tempid=1&keyboard=${key}",
+  "charset": "UTF-8",
+  "list": "tbody tr",
+  "name": "a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#booklist li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}
