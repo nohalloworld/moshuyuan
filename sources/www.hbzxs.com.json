@@ -1,0 +1,29 @@
+{
+ "name": "红本小说🌸💜",
+ "url": "https://www.hbzxs.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.hbzxs.com/search/@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".flex li",
+  "name": "a",
+  "author": "p",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#ul_all_chapters li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#article p",
+  "page": "#next_url a",
+  "purify": []
+ }
+}

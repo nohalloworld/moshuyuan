@@ -1,0 +1,29 @@
+{
+ "name": "经典书库",
+ "url": "https://www.jingdianbook.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.jingdianbook.com/search/?keywords=${key}",
+  "charset": "UTF-8",
+  "list": "#search-result dl dt",
+  "name": "a",
+  "author": "",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#book-index dl dt",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

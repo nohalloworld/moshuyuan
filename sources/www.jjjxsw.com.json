@@ -1,0 +1,29 @@
+{
+ "name": "爱久久网（优+）",
+ "url": "http://www.jjjxsw.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.jjjxsw.com/e/search/index.php@post->show=title&keyboard=${key}",
+  "charset": "UTF-8",
+  "list": ".searchTopic",
+  "name": "a",
+  "author": "text",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".yuedu a"
+ },
+ "catalog": {
+  "list": ".view_content_list li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#view_content_txt",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

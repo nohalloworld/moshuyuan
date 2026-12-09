@@ -1,0 +1,29 @@
+{
+ "name": "选书网",
+ "url": "https://www.ixuanshu.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.ixuanshu.net/search.php@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "#content tr",
+  "name": "td a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "td a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".pc_list li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content1",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

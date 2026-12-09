@@ -1,0 +1,29 @@
+{
+ "name": "圣武书库[阅读]",
+ "url": "https://www.iswsk.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.iswsk.com/plus/search.php?q=${key}",
+  "charset": "UTF-8",
+  "list": ".panel-body tbody tr",
+  "name": "a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#all-chapter .col-md-6 item",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".cont-body",
+  "page": ".content a",
+  "purify": []
+ }
+}

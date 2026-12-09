@@ -1,0 +1,29 @@
+{
+ "name": "红袖添香",
+ "url": "https://www.hongxiu.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.hongxiu.com/so/${key}_0_1",
+  "charset": "UTF-8",
+  "list": ".book-img-text li",
+  "name": "a",
+  "author": "a",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".volume-wrap li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".read-content p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

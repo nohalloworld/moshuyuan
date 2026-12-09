@@ -1,0 +1,29 @@
+{
+ "name": "九五小说",
+ "url": "http://www.jwdushu.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.jwdushu.com/modules/article/search.php?ie=gbk&searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": ".odd a",
+  "author": ".odd",
+  "cover": "",
+  "summary": "",
+  "detail": ".odd a"
+ },
+ "detail": {
+  "catalog": ".r_tools a"
+ },
+ "catalog": {
+  "list": ".novel_list dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".yuedu_zhengwen",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

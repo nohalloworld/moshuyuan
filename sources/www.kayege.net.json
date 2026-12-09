@@ -1,0 +1,29 @@
+{
+ "name": "💠卡夜阁net3.0",
+ "url": "https://www.kayege.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.kayege.net/modules/article/search.php@post->searchkey=${key}&searchtype=articlename",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": "td",
+  "author": "td",
+  "cover": "",
+  "summary": "td",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.点击阅读"
+ },
+ "catalog": {
+  "list": ".dir_main_section a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#inner",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

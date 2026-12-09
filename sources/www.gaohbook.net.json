@@ -1,0 +1,29 @@
+{
+ "name": "🎈心跳书城",
+ "url": "http://www.gaohbook.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.gaohbook.net/modules/article/search.php@post->searchtype=all&searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".novel-list li",
+  "name": ".novel-item-title",
+  "author": ".novel-item-author a",
+  "cover": "img",
+  "summary": ".novel-item-date",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chapter-list li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

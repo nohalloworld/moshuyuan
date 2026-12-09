@@ -1,0 +1,29 @@
+{
+ "name": "酷酷看书网",
+ "url": "https://www.kuku3.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.kuku3.com/search/@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "a[1]",
+  "author": ".author[0]",
+  "cover": "img",
+  "summary": "",
+  "detail": "a[1]"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".directoryArea p",
+  "page": "text.下一页",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#chaptercontent p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

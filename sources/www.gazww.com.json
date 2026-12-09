@@ -1,0 +1,29 @@
+{
+ "name": "广安中文①",
+ "url": "http://www.gazww.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.gazww.com/modules/article/search.php?keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".novelslist3 li",
+  "name": ".s2 a",
+  "author": ".s4",
+  "cover": "a",
+  "summary": "",
+  "detail": ".s2 a"
+ },
+ "detail": {
+  "catalog": "#info a"
+ },
+ "catalog": {
+  "list": "#list dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

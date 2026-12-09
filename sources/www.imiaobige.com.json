@@ -1,0 +1,29 @@
+{
+ "name": "🎉 妙笔阁𖤓",
+ "url": "http://www.imiaobige.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.imiaobige.com/search.html@post->searchtype=all&searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "#sitembox dl",
+  "name": "h3",
+  "author": "",
+  "cover": "img",
+  "summary": ".book_des",
+  "detail": "dt a"
+ },
+ "detail": {
+  "catalog": "a:matches(完整目录)"
+ },
+ "catalog": {
+  "list": "#readerlists ul a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content>p:not(:first-child)",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

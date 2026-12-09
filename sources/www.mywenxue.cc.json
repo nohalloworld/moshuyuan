@@ -1,0 +1,29 @@
+{
+ "name": "🥈墨缘文学",
+ "url": "https://www.mywenxue.cc",
+ "version": 101,
+ "search": {
+  "url": "https://www.mywenxue.cc/book/Search.aspx?id=${key}",
+  "charset": "UTF-8",
+  "list": ".titone",
+  "name": "a",
+  "author": ".width111",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".tools a"
+ },
+ "catalog": {
+  "list": ".chapterList a",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".txt",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

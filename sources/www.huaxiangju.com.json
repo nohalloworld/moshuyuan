@@ -1,0 +1,29 @@
+{
+ "name": "💗花香居",
+ "url": "https://www.huaxiangju.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.huaxiangju.com/modules/article/search.php?searchkey=${key}&searchtype=articlename&page=1",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": ".odd",
+  "author": ".odd",
+  "cover": ".bookImg img",
+  "summary": "",
+  "detail": ".odd a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "-class.chapterCon li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".articleCon p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

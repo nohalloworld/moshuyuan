@@ -1,0 +1,29 @@
+{
+ "name": "📚 涟漪文学",
+ "url": "https://www.lianyiwx.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.lianyiwx.com/y3.php?search=${key}",
+  "charset": "UTF-8",
+  "list": "tbody tr",
+  "name": "a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".list-group li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": ".page a",
+  "purify": []
+ }
+}

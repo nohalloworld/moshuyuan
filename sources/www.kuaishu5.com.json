@@ -1,0 +1,29 @@
+{
+ "name": "快书网",
+ "url": "https://www.kuaishu5.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.kuaishu5.com/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".item",
+  "name": "h3 a",
+  "author": "p a",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#content_1 a",
+  "page": ".index-container-btn",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#booktxt p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

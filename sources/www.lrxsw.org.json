@@ -1,0 +1,29 @@
+{
+ "name": "懒人小说",
+ "url": "https://www.lrxsw.org",
+ "version": 101,
+ "search": {
+  "url": "https://www.lrxsw.org/modules/article/search.php?searchkey=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".item-pic",
+  "name": "h3 a",
+  "author": "p i",
+  "cover": "img",
+  "summary": "",
+  "detail": "h3 a"
+ },
+ "detail": {
+  "catalog": ".book-link a"
+ },
+ "catalog": {
+  "list": ".chapterlist dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#BookText",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

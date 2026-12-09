@@ -1,0 +1,29 @@
+{
+ "name": "顶点小说",
+ "url": "http://www.kmwx.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.kmwx.net/modules/article/search.php?searchkey=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": ".odd a",
+  "author": ".odd",
+  "cover": "",
+  "summary": "",
+  "detail": ".odd a"
+ },
+ "detail": {
+  "catalog": ".btnlink a"
+ },
+ "catalog": {
+  "list": ".main list dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".centent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

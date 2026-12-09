@@ -1,0 +1,29 @@
+{
+ "name": "🎉猫看书",
+ "url": "https://www.maokanshu.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.maokanshu.com/search.html@post->s=articlename&searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "#alistbox",
+  "name": ".info h2 a",
+  "author": ".info span",
+  "cover": ".pic img",
+  "summary": ".intro",
+  "detail": ".info h2 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

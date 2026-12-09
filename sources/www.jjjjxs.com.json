@@ -1,0 +1,29 @@
+{
+ "name": "久久小说",
+ "url": "https://www.jjjjxs.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.jjjxsw.com/e/search/index.php@post->show=writer,title&keyboard=${key}&Submit22=搜索",
+  "charset": "UTF-8",
+  "list": ".list_a",
+  "name": "a",
+  "author": "a",
+  "cover": "img",
+  "summary": ".intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".yuedu a"
+ },
+ "catalog": {
+  "list": ".view_content .view_content_list li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#view_content_txt p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

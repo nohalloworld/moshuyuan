@@ -1,0 +1,29 @@
+{
+ "name": "爱奇文学",
+ "url": "http://www.i7wx.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.i7wx.net/modules/article/search.php@post->searchkey=${key}&page=1",
+  "charset": "UTF-8",
+  "list": "tbody tr",
+  "name": "td",
+  "author": "td",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".cataloglink a"
+ },
+ "catalog": {
+  "list": ".ml_list ul li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#articlecontent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

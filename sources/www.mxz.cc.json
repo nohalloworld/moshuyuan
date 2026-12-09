@@ -1,0 +1,29 @@
+{
+ "name": "梦想者",
+ "url": "http://www.mxz.cc",
+ "version": 101,
+ "search": {
+  "url": "http://www.mxz.cc/search/@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "#nr",
+  "name": "h3 a",
+  "author": "span",
+  "cover": "img",
+  "summary": "dd",
+  "detail": "h3 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chaw_c li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#TextContent p",
+  "page": "#next_url",
+  "purify": []
+ }
+}

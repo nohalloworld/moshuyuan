@@ -1,0 +1,29 @@
+{
+ "name": "🥈文墨中文",
+ "url": "https://www.kygso.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.kygso.com/search/result.html?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".pt-rank-detail",
+  "name": ".fl mr60 a",
+  "author": ".fl color7 a",
+  "cover": "a img",
+  "summary": "",
+  "detail": ".fl mr60 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".pt-chapter-cont-detail full children",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".size16 color5 pt-read-text",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

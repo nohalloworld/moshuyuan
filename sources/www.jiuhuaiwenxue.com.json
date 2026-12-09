@@ -1,0 +1,29 @@
+{
+ "name": "九怀文学",
+ "url": "https://www.jiuhuaiwenxue.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.jiuhuaiwenxue.com/search?content=${key}",
+  "charset": "UTF-8",
+  "list": ".allbook-item",
+  "name": "a",
+  "author": ".font2 span",
+  "cover": "img",
+  "summary": ".font3",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#mulun>.juan, #mulun table tbody tr td",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#chaptercontent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

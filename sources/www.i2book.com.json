@@ -1,0 +1,29 @@
+{
+ "name": "🎉爱看书吧",
+ "url": "http://www.i2book.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.i2book.com/modules/article/search.php?searchkey=${key}&searchtype=articlename&page=1",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": "td a",
+  "author": "td",
+  "cover": "[property=og:image]",
+  "summary": "[property=og:description]",
+  "detail": "td a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

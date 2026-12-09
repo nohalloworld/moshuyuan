@@ -1,0 +1,29 @@
+{
+ "name": "万层中文",
+ "url": "http://www.oneceng.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.oneceng.com/modules/article/search.php@post->searchtype=articlename&searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "div.c_row",
+  "name": ".c_subject a",
+  "author": "div.c_tag:nth-of-type(2) a",
+  "cover": "a img",
+  "summary": "div.c_description",
+  "detail": ".c_subject a"
+ },
+ "detail": {
+  "catalog": "a.catalogbtn"
+ },
+ "catalog": {
+  "list": "dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "div.acontent",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

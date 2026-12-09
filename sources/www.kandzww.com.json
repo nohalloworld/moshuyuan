@@ -1,0 +1,29 @@
+{
+ "name": "看点中文网",
+ "url": "https://www.kandzww.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.kandzww.com/search@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".bd li",
+  "name": ".right a",
+  "author": ".author a",
+  "cover": ".left img",
+  "summary": ".summary",
+  "detail": ".left a"
+ },
+ "detail": {
+  "catalog": "text.开始阅读"
+ },
+ "catalog": {
+  "list": ".chapter li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#text",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

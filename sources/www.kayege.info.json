@@ -1,0 +1,29 @@
+{
+ "name": "🥈卡夜阁",
+ "url": "https://www.kayege.info",
+ "version": 101,
+ "search": {
+  "url": "https://www.kayege.info/modules/article/search.php?searchkey=${key}&searchtype=articlename",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": ".odd a",
+  "author": ".odd",
+  "cover": "#fmimg img",
+  "summary": "",
+  "detail": ".odd a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd!0:1:2:3:4:5:6:7:8 a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

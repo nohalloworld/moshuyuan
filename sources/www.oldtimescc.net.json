@@ -1,0 +1,29 @@
+{
+ "name": "旧时光文学",
+ "url": "https://www.oldtimescc.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.oldtimescc.net/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".l rank .item",
+  "name": "dt a",
+  "author": ".item .btm a",
+  "cover": ".item .image img",
+  "summary": "dd",
+  "detail": "dt a"
+ },
+ "detail": {
+  "catalog": "text.章节目录"
+ },
+ "catalog": {
+  "list": "#content_1 a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#booktxt p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

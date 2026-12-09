@@ -1,0 +1,29 @@
+{
+ "name": "看书网",
+ "url": "https://www.kanshuw.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.kanshuw.com/search.php?q=${key}",
+  "charset": "UTF-8",
+  "list": ".row dl",
+  "name": "h3",
+  "author": "span",
+  "cover": "dt a img",
+  "summary": "",
+  "detail": "a[0]"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".row[-1] a",
+  "page": ".pages ul li.!0:1:-1 a",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".font_max",
+  "page": "text.下一章",
+  "purify": []
+ }
+}

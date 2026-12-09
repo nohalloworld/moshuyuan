@@ -1,0 +1,29 @@
+{
+ "name": "腐文阁",
+ "url": "https://www.fuwenge.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.fuwenge.com/modules/article/search.php?searchkey=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": ".odd",
+  "author": ".odd",
+  "cover": "",
+  "summary": "",
+  "detail": ".odd a"
+ },
+ "detail": {
+  "catalog": ".read"
+ },
+ "catalog": {
+  "list": "ol li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".inner",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "得间女生",
+ "url": "https://www.idejian.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.idejian.com/search?keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".rank_ullist li",
+  "name": ".author",
+  "author": ".author",
+  "cover": "img",
+  "summary": ".rank_bkbrief",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "cls cp",
+  "page": "a:matches(下一页)",
+  "name": "cn",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".h5_mainbody p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

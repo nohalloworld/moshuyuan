@@ -1,0 +1,29 @@
+{
+ "name": "我的言情小说",
+ "url": "https://www.myyqxs.cc",
+ "version": 101,
+ "search": {
+  "url": "https://www.myyqxs.cc/search.html@post->s=${key}",
+  "charset": "UTF-8",
+  "list": ".block ul li",
+  "name": "a",
+  "author": "span",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".info_chapters ul li a",
+  "page": "text.查看更多章节",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#novelcontent p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "玫瑰言情网",
+ "url": "http://www.mgyqw.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.mgyqw.com/modules/article/search.php?searchtype=0&searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "#tbody_list tr",
+  "name": "a",
+  "author": "a",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.点击阅读"
+ },
+ "catalog": {
+  "list": ".list_li li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#bookContent p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

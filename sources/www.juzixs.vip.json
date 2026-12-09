@@ -1,0 +1,29 @@
+{
+ "name": "文学迷",
+ "url": "https://www.juzixs.vip",
+ "version": 101,
+ "search": {
+  "url": "https://m.juzixs.vip/search.php?keyword=${key}&submit=",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "h4 a a",
+  "author": ".author",
+  "cover": "img",
+  "summary": ".intro_line",
+  "detail": "h4 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "#pt_next",
+  "purify": []
+ }
+}

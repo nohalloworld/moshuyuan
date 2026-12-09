@@ -1,0 +1,29 @@
+{
+ "name": "🎉墨斋小说",
+ "url": "https://www.mozhai123.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.mozhai123.net/modules/article/search.php@post->submit=搜索&searchtype=articlename&searchkey=${key}&action=login",
+  "charset": "UTF-8",
+  "list": ".newlist li",
+  "name": ".newlist-title a",
+  "author": ".newlist-zz a",
+  "cover": "",
+  "summary": "",
+  "detail": ".newlist-title a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".dirlist li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".txt_tcontent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

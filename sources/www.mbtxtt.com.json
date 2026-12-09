@@ -1,0 +1,29 @@
+{
+ "name": "妙笔文学网",
+ "url": "https://www.mbtxtt.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.mbtxtt.com/modules/article/search1.php@post->searchkey=${key}&action=login&submit=",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "h4",
+  "author": ".author",
+  "cover": "",
+  "summary": ".update",
+  "detail": "h4 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list-chapterAll dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".readcontent",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

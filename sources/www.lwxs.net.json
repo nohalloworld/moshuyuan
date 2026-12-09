@@ -1,0 +1,29 @@
+{
+ "name": "乐文小说网",
+ "url": "http://www.lwxs.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.lwxs.net/search.php?q=${key}&p=1",
+  "charset": "UTF-8",
+  "list": ".col-md-6",
+  "name": "h3 a",
+  "author": "span",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book_list2 ul li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".font_max",
+  "page": "text.下一",
+  "purify": []
+ }
+}

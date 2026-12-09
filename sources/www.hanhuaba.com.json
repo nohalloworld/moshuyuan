@@ -1,0 +1,29 @@
+{
+ "name": "汉化吧",
+ "url": "http://www.hanhuaba.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.hanhuaba.com/plus/comic/search.php?keyword=${key},<\"charset\":\"gb2312\">",
+  "charset": "UTF-8",
+  "list": ".book-list ul li",
+  "name": ".tit a",
+  "author": ".info span",
+  "cover": ".pic img",
+  "summary": ".intro",
+  "detail": ".tit a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "-class.column-list .text a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".contentimg",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

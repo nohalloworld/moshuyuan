@@ -1,0 +1,29 @@
+{
+ "name": "腐小说",
+ "url": "http://www.fuxiaoshu.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.fuxiaoshu.com/plus/hsearch.php?q=${key}",
+  "charset": "UTF-8",
+  "list": ".list_article ul li",
+  "name": "h2",
+  "author": ".click",
+  "cover": "",
+  "summary": ".desc",
+  "detail": "h2 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".art_pege li!0:1:2:3",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "div",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

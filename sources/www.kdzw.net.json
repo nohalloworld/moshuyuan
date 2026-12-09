@@ -1,0 +1,29 @@
+{
+ "name": "快读中文",
+ "url": "https://www.kdzw.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.kdzw.net/search/?wd=${key}",
+  "charset": "UTF-8",
+  "list": ".item",
+  "name": "dt a",
+  "author": "dt span",
+  "cover": "img",
+  "summary": "dd",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".section-list li a, h2",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

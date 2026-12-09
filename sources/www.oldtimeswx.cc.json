@@ -1,0 +1,29 @@
+{
+ "name": "旧时光文学",
+ "url": "https://www.oldtimeswx.cc",
+ "version": 101,
+ "search": {
+  "url": "https://m.oldtimeswx.cc/modules/article/search.php@post->sosonkey=${key}&action=login&submit=",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "h4 a",
+  "author": ".author",
+  "cover": "",
+  "summary": ".update",
+  "detail": "h4 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list-chapterAll dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".readcontent",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

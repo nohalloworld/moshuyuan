@@ -1,0 +1,29 @@
+{
+ "name": "混混小说网",
+ "url": "http://www.hunhun.cc",
+ "version": 101,
+ "search": {
+  "url": "http://www.hunhun.cc/search.php?q=${key}&p=1",
+  "charset": "UTF-8",
+  "list": ".row div",
+  "name": "h3 a",
+  "author": "span",
+  "cover": "img",
+  "summary": "",
+  "detail": "dt a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "[class=\"row\"] li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "[class=\"font_max\"]",
+  "page": "text.下一章",
+  "purify": []
+ }
+}

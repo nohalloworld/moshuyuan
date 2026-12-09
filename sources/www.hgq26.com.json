@@ -1,0 +1,29 @@
+{
+ "name": "🌸红甘泉",
+ "url": "https://www.hgq26.com",
+ "version": 101,
+ "search": {
+  "url": "https://wap.sogou.com/web/sl?keyword=${key}site:hgq26.com",
+  "charset": "UTF-8",
+  "list": ".vrResult",
+  "name": "h3",
+  "author": "",
+  "cover": ".img-flex img",
+  "summary": ".clamp3",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "#reader a"
+ },
+ "catalog": {
+  "list": "#readerlist li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

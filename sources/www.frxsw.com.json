@@ -1,0 +1,29 @@
+{
+ "name": "📖下书小说网",
+ "url": "http://www.frxsw.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.frxsw.com/search.php?q=${key}&p=1",
+  "charset": "UTF-8",
+  "list": ".row dl",
+  "name": "img",
+  "author": "span",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".row .col-md-3",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".font_max",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

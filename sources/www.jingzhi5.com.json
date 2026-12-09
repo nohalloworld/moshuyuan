@@ -1,0 +1,29 @@
+{
+ "name": "经致文学",
+ "url": "http://www.jingzhi5.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.jingzhi5.com/?s=search&a=index&keyword=${key}&page=0&page=1",
+  "charset": "UTF-8",
+  "list": ".works-list li",
+  "name": ".search-info a",
+  "author": ".search-info",
+  "cover": "img",
+  "summary": ".search-sumary a",
+  "detail": ".search-info a"
+ },
+ "detail": {
+  "catalog": ".buttons clearfix a"
+ },
+ "catalog": {
+  "list": ".float-list fill-block li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".page-content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

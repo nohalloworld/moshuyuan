@@ -1,0 +1,29 @@
+{
+ "name": "鬼书集",
+ "url": "https://www.guishuji.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.guishuji.com/e/search/index.php@post->show=title&tempid=1&keyboard=${key}",
+  "charset": "UTF-8",
+  "list": ".excerpts-wrapper li",
+  "name": "a",
+  "author": "",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".excerpts li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".article-content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

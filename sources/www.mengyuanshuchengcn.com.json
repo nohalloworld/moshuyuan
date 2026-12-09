@@ -1,0 +1,29 @@
+{
+ "name": "梦远书城🎃",
+ "url": "https://www.mengyuanshuchengcn.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.mengyuanshuchengcn.com/search/result.html?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "ul.clearfix li",
+  "name": "h5",
+  "author": "span",
+  "cover": "img",
+  "summary": "p.intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "#newlist div.newrap a"
+ },
+ "catalog": {
+  "list": "dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".art_cnt p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

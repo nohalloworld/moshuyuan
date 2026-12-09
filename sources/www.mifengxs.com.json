@@ -1,0 +1,29 @@
+{
+ "name": "蜜蜂小说网",
+ "url": "http://www.mifengxs.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.mifengxs.com/modules/article/search.php@post->s=${key}&type=articlename",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": ".odd a",
+  "author": ".odd",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.开始阅读"
+ },
+ "catalog": {
+  "list": "#list dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

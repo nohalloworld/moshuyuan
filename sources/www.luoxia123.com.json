@@ -1,0 +1,29 @@
+{
+ "name": "落霞小说",
+ "url": "https://www.luoxia123.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.luoxia123.com/e/search/index.php@post->tbname=bookname&show=title,writer&tempid=1&keyboard=${key}",
+  "charset": "UTF-8",
+  "list": "tbody>tr",
+  "name": "td",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".list-group a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "text.下一章",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "落霞小说",
+ "url": "https://www.luoxia.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.luoxia.com/?s=${key}",
+  "charset": "UTF-8",
+  "list": ".cat-search-item",
+  "name": "a",
+  "author": "",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book-list li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": ".next a",
+  "purify": []
+ }
+}

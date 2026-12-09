@@ -1,0 +1,29 @@
+{
+ "name": "欢欢中文",
+ "url": "http://www.huanhuanzw.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.huanhuanzw.com/hh.php?search=${key}",
+  "charset": "UTF-8",
+  "list": ".media clearfix",
+  "name": "h4",
+  "author": "h5",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".list-group li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "🌸神书网",
+ "url": "http://www.pi12345.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.pi12345.com/search/@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".SHsectionThree-middle",
+  "name": "a",
+  "author": "a",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.章节目录"
+ },
+ "catalog": {
+  "list": ".BCsectionTwo-top a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

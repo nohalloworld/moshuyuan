@@ -1,0 +1,29 @@
+{
+ "name": "🥈追书网",
+ "url": "https://www.mangg.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.mangg.com/search.php?q=${key}",
+  "charset": "UTF-8",
+  "list": ".result-item",
+  "name": ".result-item-title a",
+  "author": ".result-game-item-info-tag span",
+  "cover": ".result-game-item-pic img",
+  "summary": "",
+  "detail": ".result-item-title a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

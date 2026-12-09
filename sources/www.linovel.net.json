@@ -1,0 +1,29 @@
+{
+ "name": "轻之文库（优+）",
+ "url": "https://www.linovel.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.linovel.net/search/?kw=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".rank-book-list a",
+  "name": "div",
+  "author": "div",
+  "cover": "img",
+  "summary": "div",
+  "detail": "href"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chapter",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".article-text",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

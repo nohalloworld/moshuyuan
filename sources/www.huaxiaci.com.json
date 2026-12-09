@@ -1,0 +1,29 @@
+{
+ "name": "📚努努书坊",
+ "url": "http://www.huaxiaci.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.huaxiaci.com/search@post->searchkey=${key}&submit=",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": ".bookname a",
+  "author": ".author",
+  "cover": "",
+  "summary": ".update",
+  "detail": ".bookname a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list-chapterAll a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#rtext p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "跑车小说网",
+ "url": "http://www.pc7043.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.pc7043.com/search/@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "h4",
+  "author": ".author",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".directoryArea p a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#chaptercontent p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

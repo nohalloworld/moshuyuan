@@ -1,0 +1,29 @@
+{
+ "name": "梦阮读书",
+ "url": "https://www.mengruan.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.mengruan.com/?s=${key}",
+  "charset": "UTF-8",
+  "list": ".cat-search-item",
+  "name": "a",
+  "author": "",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book-list li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": ".next a",
+  "purify": []
+ }
+}

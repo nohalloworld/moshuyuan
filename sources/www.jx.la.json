@@ -1,0 +1,29 @@
+{
+ "name": "🍺 笔趣阁jx",
+ "url": "https://www.jx.la",
+ "version": 101,
+ "search": {
+  "url": "https://www.jx.la/ar.php@post->keyWord=${key}",
+  "charset": "UTF-8",
+  "list": ".list search-list li",
+  "name": ".name",
+  "author": ".author",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#main li a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

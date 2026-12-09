@@ -1,0 +1,29 @@
+{
+ "name": "思路客②",
+ "url": "http://www.isiluke.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.isiluke.net/search.html?name=${key}",
+  "charset": "UTF-8",
+  "list": ".novelslist2 li",
+  "name": ".s2 a",
+  "author": ".s4",
+  "cover": "",
+  "summary": "",
+  "detail": ".s2 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a, {webView:“true”}'"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

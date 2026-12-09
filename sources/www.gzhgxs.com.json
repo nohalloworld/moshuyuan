@@ -1,0 +1,29 @@
+{
+ "name": "🎃大众文学🎃",
+ "url": "https://www.gzhgxs.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.gzhgxs.com/dshifisdhgujdu.html?ie=utf-8&q=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "h4 a",
+  "author": ".author",
+  "cover": "",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".listmain dl dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

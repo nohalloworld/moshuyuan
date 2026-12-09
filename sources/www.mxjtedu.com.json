@@ -1,0 +1,29 @@
+{
+ "name": "梦想家文学",
+ "url": "http://www.mxjtedu.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.mxjtedu.com/search.php?keyWord=${key}",
+  "charset": "UTF-8",
+  "list": ".txt-list-row5 li:not(:first-child)",
+  "name": ".s2",
+  "author": ".s4",
+  "cover": "",
+  "summary": "",
+  "detail": ".s2 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".section-box li",
+  "page": ".listpage a",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": ".m-bottom-opt a",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "精华书阁",
+ "url": "https://www.jhssd.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.jhssd.com/search.html?ie=utf-8&word=${key}&page=1",
+  "charset": "UTF-8",
+  "list": "ul.list_ul li",
+  "name": "p",
+  "author": "p",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#nr_content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

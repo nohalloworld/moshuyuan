@@ -1,0 +1,29 @@
+{
+ "name": "泡泡小说",
+ "url": "https://www.paopaoxs.cn",
+ "version": 101,
+ "search": {
+  "url": "https://www.paopaoxs.cn/search.html?keyword=${key}&page=2{\"method\":\"POST\"}",
+  "charset": "UTF-8",
+  "list": "ul li",
+  "name": "a",
+  "author": "span",
+  "cover": "img",
+  "summary": ".intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".bookshelf-list ul li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

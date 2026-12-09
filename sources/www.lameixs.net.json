@@ -1,0 +1,29 @@
+{
+ "name": "👍 辣妹小说",
+ "url": "http://www.lameixs.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.lameixs.net/s.php@post->s=${key}&type=articlename",
+  "charset": "UTF-8",
+  "list": ".book_list_main li",
+  "name": ".sm",
+  "author": ".zz",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.点击阅读"
+ },
+ "catalog": {
+  "list": ".list_Content li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#con",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

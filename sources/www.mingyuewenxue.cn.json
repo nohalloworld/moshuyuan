@@ -1,0 +1,29 @@
+{
+ "name": "明月文学",
+ "url": "http://www.mingyuewenxue.cn",
+ "version": 101,
+ "search": {
+  "url": "http://www.mingyuewenxue.cn/search.html?keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".secd-rank-list",
+  "name": ".bigpic-book-name",
+  "author": ".inline a",
+  "cover": "img",
+  "summary": ".big-book-info",
+  "detail": ".bigpic-book-name"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".cate_li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".read-content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

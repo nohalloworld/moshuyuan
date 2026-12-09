@@ -1,0 +1,29 @@
+{
+ "name": "啦啦书屋",
+ "url": "https://www.lalashuwu.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.lalashuwu.com/search.html@post->searchtype=all&searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "#sitembox dl",
+  "name": "dd h3 a",
+  "author": ".book_other span",
+  "cover": "dt a img",
+  "summary": ".book_des",
+  "detail": "dd h3 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".box_con dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

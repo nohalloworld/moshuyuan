@@ -1,0 +1,29 @@
+{
+ "name": "华丽家族",
+ "url": "https://www.hljzc.cc",
+ "version": 101,
+ "search": {
+  "url": "https://www.hljzc.cc/search/?searchkey=${key}&page=",
+  "charset": "UTF-8",
+  "list": ".list0",
+  "name": ".title",
+  "author": ".author",
+  "cover": "",
+  "summary": ".intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "li a",
+  "page": "a:matches(下一页)",
+  "name": "title",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#acontent p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

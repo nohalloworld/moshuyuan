@@ -1,0 +1,29 @@
+{
+ "name": "老幺小说网-夜明空",
+ "url": "https://www.laoyaoxs.org",
+ "version": 101,
+ "search": {
+  "url": "https://www.laoyaoxs.org/search.php?key=${key}&from=laoyaoxs.org&page=1",
+  "charset": "UTF-8",
+  "list": "ul li",
+  "name": "a",
+  "author": "span a",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.目录"
+ },
+ "catalog": {
+  "list": "#chapters a",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a, {webView:“true”}'"
+ },
+ "chapter": {
+  "content": "dd",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

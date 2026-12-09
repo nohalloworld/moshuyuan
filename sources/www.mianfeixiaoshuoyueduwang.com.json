@@ -1,0 +1,29 @@
+{
+ "name": "免费小说阅读网",
+ "url": "https://www.mianfeixiaoshuoyueduwang.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.mianfeixiaoshuoyueduwang.com/index.php?c=book&a=search&keywords=${key}",
+  "charset": "UTF-8",
+  "list": ".hot dd",
+  "name": "a",
+  "author": "span",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".list li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

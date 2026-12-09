@@ -1,0 +1,29 @@
+{
+ "name": "领域小说",
+ "url": "https://www.linuxgod.cn",
+ "version": 101,
+ "search": {
+  "url": "https://www.linuxgod.cn/search.php?searchkey=${key}&action=login&submit=",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "a",
+  "author": "a",
+  "cover": "img",
+  "summary": ".update",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#chapter a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#TextContent p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}
