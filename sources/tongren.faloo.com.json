@@ -1,0 +1,29 @@
+{
+ "name": "同人小说（优）",
+ "url": "http://tongren.faloo.com",
+ "version": 101,
+ "search": {
+  "url": "http://tongren.faloo.com/r/0/1.html?t=1&k=${key}",
+  "charset": "UTF-8",
+  "list": ".l_main1 .l_bar",
+  "name": "h1",
+  "author": "a",
+  "cover": ".l_pic img",
+  "summary": ".a_333 a",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".ni_list td",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".noveContent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

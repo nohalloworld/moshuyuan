@@ -1,0 +1,29 @@
+{
+ "name": "🔞涩涩小说",
+ "url": "https://sesebooks.com",
+ "version": 101,
+ "search": {
+  "url": "https://sesebooks.com/book/search/${key}<,/1>",
+  "charset": "UTF-8",
+  "list": "ul li a",
+  "name": ".name",
+  "author": "",
+  "cover": "img",
+  "summary": ".decs",
+  "detail": "href"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#chapterlsit a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#source",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

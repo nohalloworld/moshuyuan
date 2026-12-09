@@ -1,0 +1,29 @@
+{
+ "name": "得间小说",
+ "url": "https://wechat.idejian.com",
+ "version": 101,
+ "search": {
+  "url": "https://wechat.idejian.com/api/wechat/search/do?keyword=${key}&page=1",
+  "charset": "UTF-8",
+  "list": "body.books",
+  "name": "bookName",
+  "author": "author",
+  "cover": "picUrl",
+  "summary": "desc",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "body.chapterList",
+  "page": "a:matches(下一页)",
+  "name": "name",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "body.content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "手机电子书",
+ "url": "https://m.waptxt.org",
+ "version": 101,
+ "search": {
+  "url": "https://m.waptxt.org/search.php@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".line",
+  "name": "a",
+  "author": "a",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chapter li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "台湾小说网",
+ "url": "https://m.xsw.tw",
+ "version": 101,
+ "search": {
+  "url": "https://m.xsw.tw/modules/article/wap_search.php@post->type=articlename&searchkey=",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "h4",
+  "author": ".author",
+  "cover": "img",
+  "summary": ".intro_line",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chapter li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "#pb_next",
+  "purify": []
+ }
+}

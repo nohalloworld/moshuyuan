@@ -1,0 +1,29 @@
+{
+ "name": "二五零书院",
+ "url": "https://m.x5200.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.x5200.com/modules/article/waps.php@post->searchtype=articlename&searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".line",
+  "name": "a",
+  "author": "a",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.目录正序"
+ },
+ "catalog": {
+  "list": ".chapter li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#changedStyle",
+  "page": ".navigator a",
+  "purify": []
+ }
+}

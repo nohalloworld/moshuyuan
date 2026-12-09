@@ -1,0 +1,29 @@
+{
+ "name": "文学城",
+ "url": "https://m.wxc.cc",
+ "version": 101,
+ "search": {
+  "url": "https://m.wxc.cc/search.php?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".searchlists li",
+  "name": "a",
+  "author": "span",
+  "cover": "img",
+  "summary": ".intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chapters li a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

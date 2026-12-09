@@ -1,0 +1,29 @@
+{
+ "name": "顶点中文❶",
+ "url": "http://wap.dingdiansk.com",
+ "version": 101,
+ "search": {
+  "url": "http://wap.dingdiansk.com/s.php?keyword=${key}&t=1",
+  "charset": "UTF-8",
+  "list": ".recommend mybook div",
+  "name": "a p",
+  "author": "a p",
+  "cover": "",
+  "summary": "",
+  "detail": ".hot_sale a"
+ },
+ "detail": {
+  "catalog": ".recommend h2 a"
+ },
+ "catalog": {
+  "list": ".directoryArea p",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".Readarea ReadAjax_content",
+  "page": ".Readpage a",
+  "purify": []
+ }
+}

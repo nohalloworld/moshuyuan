@@ -1,0 +1,29 @@
+{
+ "name": "🎉 爱看书八",
+ "url": "https://m.xakshu8.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.xakshu8.com/modules/article/sousuo.php@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "#nr",
+  "name": "a",
+  "author": "td",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".cplist a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

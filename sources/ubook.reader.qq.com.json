@@ -1,0 +1,29 @@
+{
+ "name": "企鹅阅读",
+ "url": "https://ubook.reader.qq.com",
+ "version": 101,
+ "search": {
+  "url": "https://book.qq.com/book-search/${key}",
+  "charset": "UTF-8",
+  "list": ".result-item",
+  "name": "a",
+  "author": ".other a",
+  "cover": ".result-item a",
+  "summary": ".intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.目录"
+ },
+ "catalog": {
+  "list": ".book-dir li",
+  "page": "a:matches(下一页)",
+  "name": "span",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#article p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

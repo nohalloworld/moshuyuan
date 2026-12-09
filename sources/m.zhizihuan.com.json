@@ -1,0 +1,29 @@
+{
+ "name": "栀子欢波",
+ "url": "http://m.zhizihuan.com",
+ "version": 101,
+ "search": {
+  "url": "http://s.zhizihuan.com/m/?key=${key}",
+  "charset": "UTF-8",
+  "list": ".column-2",
+  "name": "p",
+  "author": "p",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".g_btn a"
+ },
+ "catalog": {
+  "list": ".list_li li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#htmlContent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

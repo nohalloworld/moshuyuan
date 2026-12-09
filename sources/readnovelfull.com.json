@@ -1,0 +1,29 @@
+{
+ "name": "博览群书（优）",
+ "url": "https://readnovelfull.com",
+ "version": 101,
+ "search": {
+  "url": "https://readnovelfull.com/novel-list/search?keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".row",
+  "name": "h3",
+  "author": ".author",
+  "cover": "img",
+  "summary": "",
+  "detail": "h3 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".chr-c",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

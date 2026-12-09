@@ -1,0 +1,29 @@
+{
+ "name": "新笔趣阁o",
+ "url": "https://m.xbiqugeo.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.xbiqugeo.com/search@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "h4",
+  "author": ".author",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.章节目录"
+ },
+ "catalog": {
+  "list": ".book_last dd a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#chaptercontent",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

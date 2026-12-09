@@ -1,0 +1,29 @@
+{
+ "name": "星星小说",
+ "url": "https://m.zbcxw.cn",
+ "version": 101,
+ "search": {
+  "url": "https://m.zbcxw.cn/s.php?s=${key}",
+  "charset": "UTF-8",
+  "list": ".search-list ul li",
+  "name": "a",
+  "author": ".info span",
+  "cover": "li img",
+  "summary": ".intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.所有章节"
+ },
+ "catalog": {
+  "list": "#chapter",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#txt",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

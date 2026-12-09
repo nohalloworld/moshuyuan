@@ -1,0 +1,29 @@
+{
+ "name": "燕子书屋🎃",
+ "url": "https://m.yuzhaiwen.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.yuzhaiwen.com/s.php@post->type=articlename&s=${key}",
+  "charset": "UTF-8",
+  "list": ".common-bookele",
+  "name": "a",
+  "author": "strong",
+  "cover": "",
+  "summary": "a",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".lb_mulu li a"
+ },
+ "catalog": {
+  "list": "ul li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "17K小说⑤",
+ "url": "http://top.17k.com",
+ "version": 101,
+ "search": {
+  "url": "http://search.17k.com/search.xhtml?c.q=${key}",
+  "charset": "UTF-8",
+  "list": ".textlist",
+  "name": ".textmiddle a",
+  "author": ".ls a",
+  "cover": ".textleft img",
+  "summary": "",
+  "detail": ".textmiddle a"
+ },
+ "detail": {
+  "catalog": ".Bar a"
+ },
+ "catalog": {
+  "list": ".Volume a",
+  "page": "a:matches(下一页)",
+  "name": "a span",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

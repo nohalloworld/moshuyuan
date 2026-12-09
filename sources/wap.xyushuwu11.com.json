@@ -1,0 +1,29 @@
+{
+ "name": "新御书屋",
+ "url": "https://wap.xyushuwu11.com",
+ "version": 101,
+ "search": {
+  "url": "https://wap.xyushuwu11.com/s.php@post->submit=&type=articlename&s=${key}",
+  "charset": "UTF-8",
+  "list": ".result li",
+  "name": "a",
+  "author": "span",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.查看所有章节"
+ },
+ "catalog": {
+  "list": ".chapters ul li mip-link",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

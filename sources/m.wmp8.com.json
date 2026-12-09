@@ -1,0 +1,29 @@
+{
+ "name": "👔 御书屋网",
+ "url": "https://m.wmp8.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.wmp8.com/s.php@post->s=${key}&type=articlename",
+  "charset": "UTF-8",
+  "list": ".search_list",
+  "name": "a",
+  "author": "a",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "li",
+  "page": "option",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#novelcontent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

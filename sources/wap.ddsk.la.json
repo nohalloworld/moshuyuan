@@ -1,0 +1,29 @@
+{
+ "name": "顶点中文",
+ "url": "http://wap.ddsk.la",
+ "version": 101,
+ "search": {
+  "url": "http://wap.ddsk.la/s.php?keyword=${key}&t=1",
+  "charset": "UTF-8",
+  "list": ".hot_sale",
+  "name": "a p",
+  "author": "a p",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.开始阅读"
+ },
+ "catalog": {
+  "list": "#chapterlist p",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#chaptercontent",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "🚬 第一版主⑤",
+ "url": "http://m.xinbanzhu.net",
+ "version": 101,
+ "search": {
+  "url": "http://m.xinbanzhu.net/s.php@post->type=articlename&s=${key}&submit=",
+  "charset": "UTF-8",
+  "list": ".cover p",
+  "name": "a",
+  "author": "text",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.开始阅读"
+ },
+ "catalog": {
+  "list": "#list dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

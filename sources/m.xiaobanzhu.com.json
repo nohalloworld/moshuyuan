@@ -1,0 +1,29 @@
+{
+ "name": "小版主",
+ "url": "http://m.xiaobanzhu.com",
+ "version": 101,
+ "search": {
+  "url": "http://m.xiaobanzhu.com/s.php@post->type=articlename&s=${key}&submit=",
+  "charset": "UTF-8",
+  "list": ".line",
+  "name": "a",
+  "author": "a",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.查看目录"
+ },
+ "catalog": {
+  "list": ".chapter li",
+  "page": "text.下一页",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

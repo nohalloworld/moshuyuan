@@ -1,0 +1,29 @@
+{
+ "name": "妙书斋子🎃",
+ "url": "https://wap.miaoshuzhai.net",
+ "version": 101,
+ "search": {
+  "url": "https://wap.miaoshuzhai.net/search.php?keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".hot_sale",
+  "name": ".title",
+  "author": ".author a",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.查看完整目录"
+ },
+ "catalog": {
+  "list": "#chapterlist p!0:-1",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#chaptercontent",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

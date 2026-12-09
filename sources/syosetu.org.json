@@ -1,0 +1,29 @@
+{
+ "name": "🌐 Hameln",
+ "url": "https://syosetu.org",
+ "version": 101,
+ "search": {
+  "url": "https://syosetu.org/search/?mode=search&word=${key}&page=1",
+  "charset": "UTF-8",
+  "list": "div.section3:nth-of-type(n+4)",
+  "name": ".blo_title_base b",
+  "author": "text.作：",
+  "cover": "",
+  "summary": "div.blo_inword",
+  "detail": ".blo_title_base a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "td a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#honbun p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

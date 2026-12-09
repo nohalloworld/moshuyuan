@@ -1,0 +1,29 @@
+{
+ "name": "飞卢小说",
+ "url": "https://wap.faloo.com",
+ "version": 101,
+ "search": {
+  "url": "https://wap.faloo.com/search_1_1.html?k=${key}",
+  "charset": "UTF-8",
+  "list": ".novelList li",
+  "name": ".bl_r1_tit a",
+  "author": ".nl_r1_author a",
+  "cover": ".nl_r1 a img",
+  "summary": ".bl_r1_into a",
+  "detail": ".bl_r1_tit a"
+ },
+ "detail": {
+  "catalog": ".display_flex_between a"
+ },
+ "catalog": {
+  "list": ".v_nodeList li",
+  "page": "a:matches(下一页)",
+  "name": "i",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".nodeContent p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

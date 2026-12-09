@@ -1,0 +1,29 @@
+{
+ "name": "VIP中文",
+ "url": "http://m.xvipxs.net",
+ "version": 101,
+ "search": {
+  "url": "http://m.xvipxs.net/search.php@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".block",
+  "name": ".block_txt a",
+  "author": "text.作者",
+  "cover": "img",
+  "summary": "",
+  "detail": ".block_txt a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chapter li a",
+  "page": "text.下一页",
+  "name": "a",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

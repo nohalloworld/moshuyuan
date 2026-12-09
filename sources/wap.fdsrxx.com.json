@@ -1,0 +1,29 @@
+{
+ "name": "巅峰小说",
+ "url": "https://wap.fdsrxx.com",
+ "version": 101,
+ "search": {
+  "url": "https://wap.fdsrxx.com/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "h4",
+  "author": ".author",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#TextContent",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

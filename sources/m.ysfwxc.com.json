@@ -1,0 +1,29 @@
+{
+ "name": "御书房文学",
+ "url": "https://m.ysfwxc.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.ysfwxc.com/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".partlist-info dl",
+  "name": "em",
+  "author": ".info p span",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.打开目录"
+ },
+ "catalog": {
+  "list": "ul li",
+  "page": "option",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

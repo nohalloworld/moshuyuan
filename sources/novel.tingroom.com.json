@@ -1,0 +1,29 @@
+{
+ "name": "英文小说（英）",
+ "url": "http://novel.tingroom.com",
+ "version": 101,
+ "search": {
+  "url": "http://novel.tingroom.com/wap/index.php?moduleid=1025&type=2&kw=${key}",
+  "charset": "UTF-8",
+  "list": ".zong_list .list_1",
+  "name": "a",
+  "author": "",
+  "cover": "img",
+  "summary": "span",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".listtxt li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "http://novel.tingroom.com/wap/"
+ },
+ "chapter": {
+  "content": "#nr",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

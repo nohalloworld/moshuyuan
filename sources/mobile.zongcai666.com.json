@@ -1,0 +1,29 @@
+{
+ "name": "总裁🎃",
+ "url": "https://mobile.zongcai666.com",
+ "version": 101,
+ "search": {
+  "url": "https://mobile.zongcai666.com/search/${key}/",
+  "charset": "UTF-8",
+  "list": ".SHsectionThree-middle p",
+  "name": "a",
+  "author": "a",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.章节目录"
+ },
+ "catalog": {
+  "list": ".BCsectionTwo-top-chapter",
+  "page": "text.下一页",
+  "name": ".BCsectionTwo-top-chapter a",
+  "chapter": ".BCsectionTwo-top-chapter a"
+ },
+ "chapter": {
+  "content": "p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

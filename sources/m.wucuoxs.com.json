@@ -1,0 +1,29 @@
+{
+ "name": "⭐无错小说",
+ "url": "https://m.wucuoxs.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.wucuoxs.com/user/search.html?q=${key}",
+  "charset": "UTF-8",
+  "list": "#main .search a",
+  "name": "img",
+  "author": "",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "ul li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#text",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

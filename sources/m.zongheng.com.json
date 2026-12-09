@@ -1,0 +1,29 @@
+{
+ "name": "纵横中文",
+ "url": "https://m.zongheng.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.zongheng.com/search?keywords=${key}",
+  "charset": "UTF-8",
+  "list": ".book-li",
+  "name": ".book-title",
+  "author": ".book-author",
+  "cover": "img data-imgsrc",
+  "summary": ".book-desc",
+  "detail": ".book-li a"
+ },
+ "detail": {
+  "catalog": "text.进入作品目录 查看更多"
+ },
+ "catalog": {
+  "list": ".chapbox",
+  "page": "a:matches(下一页)",
+  "name": ".chapbox",
+  "chapter": ".chapbox a"
+ },
+ "chapter": {
+  "content": ".content p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

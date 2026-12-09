@@ -1,0 +1,29 @@
+{
+ "name": "👔 新御宅屋",
+ "url": "https://m.xyuzhaiwu3.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.xyuzhaiwu3.com/s.php@post->type=articlename&s=${key}",
+  "charset": "UTF-8",
+  "list": ".common-bookele",
+  "name": ".articlename",
+  "author": "p strong",
+  "cover": "",
+  "summary": ".abstract",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "#ls0 a"
+ },
+ "catalog": {
+  "list": "li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "div#nr1",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

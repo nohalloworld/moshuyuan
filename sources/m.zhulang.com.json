@@ -1,0 +1,29 @@
+{
+ "name": "逐浪小说",
+ "url": "https://m.zhulang.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.zhulang.com/search/index.html?k=${key}",
+  "charset": "UTF-8",
+  "list": "#ret-list li",
+  "name": "h3",
+  "author": "h4",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.开始阅读"
+ },
+ "catalog": {
+  "list": ".idx-ol a",
+  "page": ".blue option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".rd-txt p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

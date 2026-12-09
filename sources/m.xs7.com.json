@@ -1,0 +1,29 @@
+{
+ "name": "小说旗",
+ "url": "https://m.xs7.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.xs7.com/search.html@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".list li",
+  "name": "a",
+  "author": "a",
+  "cover": "img",
+  "summary": ".intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".read li",
+  "page": "option",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

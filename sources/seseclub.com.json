@@ -1,0 +1,29 @@
+{
+ "name": "涩涩俱乐部",
+ "url": "https://seseclub.com",
+ "version": 101,
+ "search": {
+  "url": "https://seseclub.com/book/search/${key}/1",
+  "charset": "UTF-8",
+  "list": ".aglike li",
+  "name": ".name",
+  "author": "span",
+  "cover": "img",
+  "summary": ".decs",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#chapterlsit a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".chapter-content-wrap",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

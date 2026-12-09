@@ -1,0 +1,29 @@
+{
+ "name": "咪咕阅读",
+ "url": "https://wap.cmread.com",
+ "version": 101,
+ "search": {
+  "url": "https://wap.cmread.com/r/p/searchResult.jsp?is_np=1&cm=&kw=${key}/1",
+  "charset": "UTF-8",
+  "list": ".cmr-book-list li",
+  "name": "span",
+  "author": "span",
+  "cover": "img",
+  "summary": "span",
+  "detail": "a, {webView:\"true\"}'"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".catalog",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".charpterContent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

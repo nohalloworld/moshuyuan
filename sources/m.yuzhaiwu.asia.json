@@ -1,0 +1,29 @@
+{
+ "name": "👔 御宅屋网",
+ "url": "https://m.yuzhaiwu.asia",
+ "version": 101,
+ "search": {
+  "url": "https://m.yuzhaiwu.asia/s.php@post->type=articlename&s=${key}",
+  "charset": "UTF-8",
+  "list": ".sone",
+  "name": "a",
+  "author": ".author",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".gochapter a"
+ },
+ "catalog": {
+  "list": ".chapters li a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#novelcontent p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "无错小说网",
+ "url": "https://m.wcxsw.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.wcxsw.com/modules/article/search.php?searchtype=articlename&searchkey=${key}&t_btnsearch=",
+  "charset": "UTF-8",
+  "list": ".list-item",
+  "name": "a",
+  "author": ".mr15",
+  "cover": "img",
+  "summary": ".gray",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "ul li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

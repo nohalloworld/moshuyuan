@@ -1,0 +1,29 @@
+{
+ "name": "言情小说",
+ "url": "http://m.yqxxs.com",
+ "version": 101,
+ "search": {
+  "url": "http://m.yqxxs.com/search.html@post->searchkey=${key}&searchtype=bookname",
+  "charset": "UTF-8",
+  "list": ".lists li",
+  "name": "a",
+  "author": ".intro fgreen",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.开始阅读"
+ },
+ "catalog": {
+  "list": ".lists chapter_list li a",
+  "page": "a:matches(下一页)",
+  "name": "textNodes",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

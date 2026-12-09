@@ -1,0 +1,29 @@
+{
+ "name": "🎉 优点小说",
+ "url": "https://m.youdian5.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.youdian5.com/s.php@post->keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".hot_sale",
+  "name": "p",
+  "author": "p",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".btn a"
+ },
+ "catalog": {
+  "list": "#chapterlist p a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#chaptercontent",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

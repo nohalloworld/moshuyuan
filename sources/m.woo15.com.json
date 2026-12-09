@@ -1,0 +1,29 @@
+{
+ "name": "Woo15小说",
+ "url": "https://m.woo15.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.woo15.com/s.php@post->type=articlename&searchkey=${key}&submit=",
+  "charset": "UTF-8",
+  "list": ".topul li",
+  "name": "a",
+  "author": "span",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chapters li",
+  "page": ".right a",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "#pb_next",
+  "purify": []
+ }
+}

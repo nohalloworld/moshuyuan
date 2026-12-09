@@ -1,0 +1,29 @@
+{
+ "name": "虾皮小说",
+ "url": "https://m.xpxs.net",
+ "version": 101,
+ "search": {
+  "url": "https://m.xpxs.net/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".content dl",
+  "name": "dt a",
+  "author": "dd a",
+  "cover": "img",
+  "summary": "dd",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.目录"
+ },
+ "catalog": {
+  "list": ".mt0 li a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#booktxt p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "小说520",
+ "url": "https://m.xiaoshuo520.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.xiaoshuo520.com/book/search/@post->searchkey=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".mt10 img-text-list search-list li",
+  "name": ".title",
+  "author": "span",
+  "cover": "img",
+  "summary": ".intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.查看更多章节"
+ },
+ "catalog": {
+  "list": ".catalog-list li",
+  "page": "text.下一页",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".article-bd font-normal",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

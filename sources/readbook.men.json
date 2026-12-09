@@ -1,0 +1,29 @@
+{
+ "name": "🚬 读书",
+ "url": "https://readbook.men",
+ "version": 101,
+ "search": {
+  "url": "https://readbook.men/search?s_wd=${key}&s_keyword=${key}&sort=-1&pn=1",
+  "charset": "UTF-8",
+  "list": ".result-list ul li",
+  "name": ".info h4 a",
+  "author": ".subtitle a",
+  "cover": "img",
+  "summary": ".detail",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".bookprofile img"
+ },
+ "catalog": {
+  "list": ".catalog-list.cl li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#auto-chapter p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

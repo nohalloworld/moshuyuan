@@ -1,0 +1,29 @@
+{
+ "name": "xx笔趣读",
+ "url": "https://m.xxbiqudu.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.xxbiqudu.com/modules/article/search.php?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "tr",
+  "name": "a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

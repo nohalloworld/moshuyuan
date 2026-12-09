@@ -1,0 +1,29 @@
+{
+ "name": "💗愚猫看书",
+ "url": "http://www.01kanshu.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.01kanshu.com/Select/?bookname=${key}",
+  "charset": "UTF-8",
+  "list": ".sk_box",
+  "name": ".sk_xinxi h3 a",
+  "author": ".sk_xinxi p",
+  "cover": ".sk_img img",
+  "summary": ".sk_xinxi .p_nr",
+  "detail": ".sk_xinxi h3 a"
+ },
+ "detail": {
+  "catalog": ".bk-btn a"
+ },
+ "catalog": {
+  "list": ".ML_ul li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".content p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "🌐 憩心阁网",
+ "url": "https://wap.vcudu.com",
+ "version": 101,
+ "search": {
+  "url": "https://wap.vcudu.com/search/result.html?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "h4",
+  "author": "a",
+  "cover": "img",
+  "summary": ".intro_line",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chapter li a",
+  "page": ".pt-dir-sel a",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#nr",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

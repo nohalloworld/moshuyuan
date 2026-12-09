@@ -1,0 +1,29 @@
+{
+ "name": "不可能世界",
+ "url": "https://wenxue.bkneng.com",
+ "version": 101,
+ "search": {
+  "url": "https://wenxue.bkneng.com/wap/index/search?keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".clearfix indexBookList_In",
+  "name": ".left indexBookList_InRight .indexBookList_Name",
+  "author": ".left indexBookList_InRight .indexBookList_AuthorName",
+  "cover": "img",
+  "summary": ".indexBookList_synopsis",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".lookingHot nolooking a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".myContent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

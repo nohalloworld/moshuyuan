@@ -1,0 +1,29 @@
+{
+ "name": "💰爱奇艺文学",
+ "url": "https://wenxue.iqiyi.com",
+ "version": 101,
+ "search": {
+  "url": "https://wenxue.iqiyi.com/book/search-${key}-.html",
+  "charset": "UTF-8",
+  "list": ".stacksBook",
+  "name": ".stacksBook-info h3 a",
+  "author": ".stacksBook-info p em",
+  "cover": ".stacksBookCover a img",
+  "summary": "",
+  "detail": ".stacksBook-info h3 a"
+ },
+ "detail": {
+  "catalog": ".chapter-all a"
+ },
+ "catalog": {
+  "list": ".catalog-chapter",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".reader-article p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

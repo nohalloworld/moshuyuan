@@ -1,0 +1,29 @@
+{
+ "name": "旧钢笔",
+ "url": "https://p.jiugangbi.com",
+ "version": 101,
+ "search": {
+  "url": "https://p.jiugangbi.com/search.php@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".newbook_novel",
+  "name": ".newbook_title a",
+  "author": ".newbook_title a",
+  "cover": ".newbook_pic a img",
+  "summary": ".newbook_intor",
+  "detail": ".newbook_title a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".catalogyfw_list ul li a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".chapter_content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

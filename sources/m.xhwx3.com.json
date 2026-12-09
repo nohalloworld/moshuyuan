@@ -1,0 +1,29 @@
+{
+ "name": "📚 玄幻文学",
+ "url": "https://m.xhwx3.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.xhwx3.com/search@post->kw=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".lis li",
+  "name": ".s2",
+  "author": ".s3",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chapter li a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

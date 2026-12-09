@@ -1,0 +1,29 @@
+{
+ "name": "看书室网",
+ "url": "https://wap.kanshushi.com",
+ "version": 101,
+ "search": {
+  "url": "https://wap.kanshushi.com/search.php?keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".hot_sale",
+  "name": "a",
+  "author": "a",
+  "cover": "",
+  "summary": "a href<js>java.ajax('https://wap.kanshushi.com'+result)</js>.review",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.查看完整目录"
+ },
+ "catalog": {
+  "list": "#chapterlist p a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#chaptercontent",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

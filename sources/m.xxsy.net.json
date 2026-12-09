@@ -1,0 +1,29 @@
+{
+ "name": "潇湘书院🎃#2",
+ "url": "https://m.xxsy.net",
+ "version": 101,
+ "search": {
+  "url": "https://m.xxsy.net/search/${key}",
+  "charset": "UTF-8",
+  "list": ".common-list common-list-one a",
+  "name": ".book-title",
+  "author": ".book-module",
+  "cover": "img",
+  "summary": ".book-profile",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".chapterlist-box .chapter-icon"
+ },
+ "catalog": {
+  "list": "ul li",
+  "page": "a:matches(下一页)",
+  "name": "li a",
+  "chapter": "li a"
+ },
+ "chapter": {
+  "content": "#content p",
+  "page": "text.下一章",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "🔖橘色书院",
+ "url": "https://m.ya49.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.ya49.com/s.php\u0002@post->keyword=${key}&t=1",
+  "charset": "UTF-8",
+  "list": "div.hot_sale:nth-of-type(n+2)",
+  "name": "p.title",
+  "author": "p:nth-of-type(2)",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "h2:nth-of-type(2) a"
+ },
+ "catalog": {
+  "list": "p:nth-of-type(n+2) a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "div.Readarea",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

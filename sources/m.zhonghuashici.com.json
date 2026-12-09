@@ -1,0 +1,29 @@
+{
+ "name": "中华诗词（优+）",
+ "url": "https://m.zhonghuashici.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.zhonghuashici.com/e/search/index.php@post->keyboard=${key}&show=title&tempid=1",
+  "charset": "UTF-8",
+  "list": ".r",
+  "name": "a",
+  "author": "",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "html",
+  "page": "a:matches(下一页)",
+  "name": "h1",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".box div",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

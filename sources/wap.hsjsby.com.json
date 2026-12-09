@@ -1,0 +1,29 @@
+{
+ "name": "天籁小说",
+ "url": "http://wap.hsjsby.com",
+ "version": 101,
+ "search": {
+  "url": "http://wap.hsjsby.com/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "a",
+  "author": ".author",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".pc a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#TextContent",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

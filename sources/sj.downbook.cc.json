@@ -1,0 +1,29 @@
+{
+ "name": "🎉 摸鱼小说",
+ "url": "https://sj.downbook.cc",
+ "version": 101,
+ "search": {
+  "url": "https://sj.downbook.cc/book/bookclass.html?k=${key}",
+  "charset": "UTF-8",
+  "list": "#bookList tr",
+  "name": "a",
+  "author": "a",
+  "cover": "a href<js>java.ajax('https://sj.downbook.cc'+result)</js>.book_cover img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.全部目录"
+ },
+ "catalog": {
+  "list": ".dirList li a",
+  "page": "a:matches(下一页)",
+  "name": "span",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#showReading",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "🌐 下书云网",
+ "url": "https://m.xiashuyun.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.xiashuyun.com/search.html@post->searchtype=all&searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".bookcover, .book_list li",
+  "name": ".title",
+  "author": ".mt5",
+  "cover": ".pic img",
+  "summary": ".intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.查看目录"
+ },
+ "catalog": {
+  "list": ".cataloglist li a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".articlecon",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

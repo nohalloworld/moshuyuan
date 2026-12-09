@@ -1,0 +1,29 @@
+{
+ "name": "33言情",
+ "url": "https://m.x33yq.org",
+ "version": 101,
+ "search": {
+  "url": "https://m.x33yq.org/search.html@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".list li",
+  "name": ".bookname a",
+  "author": ".layui-bg-cyan",
+  "cover": "img",
+  "summary": ".intro",
+  "detail": ".bookname a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".read li[chapter-id] a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

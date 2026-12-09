@@ -1,0 +1,29 @@
+{
+ "name": "韩",
+ "url": "http://m.yushuwu12.com",
+ "version": 101,
+ "search": {
+  "url": "http://m.yushuwu12.com/s.php@post->type=articlename&s=${key}",
+  "charset": "UTF-8",
+  "list": ".cover p",
+  "name": "a",
+  "author": "a",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.查看目录"
+ },
+ "catalog": {
+  "list": ".chapter li a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

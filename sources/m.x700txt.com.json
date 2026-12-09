@@ -1,0 +1,29 @@
+{
+ "name": "七百小说（优+）",
+ "url": "https://m.x700txt.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.sososhu.com/?q=${key}&site=4",
+  "charset": "UTF-8",
+  "list": ".item",
+  "name": "a",
+  "author": "span",
+  "cover": "img",
+  "summary": "dd",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content p",
+  "page": "#next_url",
+  "purify": []
+ }
+}
