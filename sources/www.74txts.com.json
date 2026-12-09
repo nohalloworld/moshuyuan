@@ -1,0 +1,29 @@
+{
+ "name": "骑士小说",
+ "url": "https://www.74txts.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.74txts.com/so/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".book-coverlist",
+  "name": "h4 a",
+  "author": "small",
+  "cover": "a style",
+  "summary": "p",
+  "detail": "h4 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#newlist dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#booktxt p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

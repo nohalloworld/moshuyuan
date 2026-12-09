@@ -1,0 +1,29 @@
+{
+ "name": "17k小说④",
+ "url": "https://www.17k.com",
+ "version": 101,
+ "search": {
+  "url": "https://search.17k.com/search.xhtml?c.q=${key}&c.st=0&book_status=0&word_count=0&book_free=0&sort=0&fuzzySearchType=1&page=1",
+  "charset": "UTF-8",
+  "list": ".textlist",
+  "name": ".textmiddle dt a",
+  "author": ".textmiddle dd li span a",
+  "cover": "img",
+  "summary": ".textmiddle dd li a",
+  "detail": ".textmiddle dt a"
+ },
+ "detail": {
+  "catalog": "text.点击阅读"
+ },
+ "catalog": {
+  "list": ".Volume dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

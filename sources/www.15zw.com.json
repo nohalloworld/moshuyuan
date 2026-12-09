@@ -1,0 +1,29 @@
+{
+ "name": "💠 一五中文",
+ "url": "http://www.15zw.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.15zw.com/modules/article/search.php?searchkey=${key}&submit=",
+  "charset": "UTF-8",
+  "list": "tbody tr",
+  "name": "a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chapterlist li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#htmlContent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

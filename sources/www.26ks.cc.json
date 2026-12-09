@@ -1,0 +1,29 @@
+{
+ "name": "爱豆看书",
+ "url": "http://www.26ks.cc",
+ "version": 101,
+ "search": {
+  "url": "http://zhannei.baidu.com/cse/search?q=${key}&s=11642734192889382556&entry=1",
+  "charset": "UTF-8",
+  "list": ".result f s0",
+  "name": "h3",
+  "author": "h3",
+  "cover": "img",
+  "summary": ".c-abstract",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

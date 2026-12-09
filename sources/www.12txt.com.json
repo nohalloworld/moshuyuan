@@ -1,0 +1,29 @@
+{
+ "name": "🎉十二文学网",
+ "url": "http://www.12txt.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.12txt.com/search.html@post->searchtype=all&searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "#sitembox dl",
+  "name": "dd a",
+  "author": ".book_other span",
+  "cover": "dt img",
+  "summary": ".book_des",
+  "detail": "dd a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

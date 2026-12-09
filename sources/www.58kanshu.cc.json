@@ -1,0 +1,29 @@
+{
+ "name": "58看书",
+ "url": "https://www.58kanshu.cc",
+ "version": 101,
+ "search": {
+  "url": "https://www.58kanshu.cc/modules/article/search.php?searchkey=${key}&submit=%CB%D1%CB%F7&page=1",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": "td a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "td a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".zjbox dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

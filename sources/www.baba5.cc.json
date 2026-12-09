@@ -1,0 +1,29 @@
+{
+ "name": "88读书网",
+ "url": "http://www.baba5.cc",
+ "version": 101,
+ "search": {
+  "url": "http://www.baba5.cc/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".pt-rank-detail",
+  "name": "a",
+  "author": ".mr30",
+  "cover": "img",
+  "summary": ".desc",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#readerlists li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".pt-read-text",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

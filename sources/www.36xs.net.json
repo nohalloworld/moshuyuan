@@ -1,0 +1,29 @@
+{
+ "name": "三六小说",
+ "url": "http://www.36xs.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.36xs.net/modules/article/search.php@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".novelslistss li",
+  "name": ".s2",
+  "author": ".s4",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

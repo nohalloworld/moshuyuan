@@ -1,0 +1,29 @@
+{
+ "name": "💐 ACGZC",
+ "url": "http://www.acgzc.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.acgzc.com/index.php/portal/booklist/?list=true&keywords=${key}&per_page=1",
+  "charset": "UTF-8",
+  "list": ".rank-detail ul",
+  "name": "a",
+  "author": "a",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".a3 a"
+ },
+ "catalog": {
+  "list": ".zpxg a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#z_zy",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

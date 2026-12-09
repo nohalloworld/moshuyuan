@@ -1,0 +1,29 @@
+{
+ "name": "🌸格格党①",
+ "url": "http://www.51ggd.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.51ggd.com/modules/article/search.php?searchkey=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".result-item",
+  "name": ".result-game-item-title-link",
+  "author": ".s3",
+  "cover": ".result-game-item-pic img",
+  "summary": "",
+  "detail": ".result-game-item-title-link"
+ },
+ "detail": {
+  "catalog": ".b-orange"
+ },
+ "catalog": {
+  "list": "tbody tr",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "body",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

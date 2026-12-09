@@ -1,0 +1,29 @@
+{
+ "name": "小说精华阁",
+ "url": "https://www.babahome.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.babahome.net/search.html?ie=utf-8&word=${key}",
+  "charset": "UTF-8",
+  "list": ".list_ul li",
+  "name": ".p1 a",
+  "author": ".p3",
+  "cover": "",
+  "summary": "",
+  "detail": ".p1 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dl dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#nr_content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

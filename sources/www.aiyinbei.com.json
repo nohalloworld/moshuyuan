@@ -1,0 +1,29 @@
+{
+ "name": "爱因贝小说",
+ "url": "http://www.aiyinbei.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.aiyinbei.com/search@post->keyword=${key}&_token=yzp2nwNCOnFtg2gkunT8j7VG2GEG2O5KdH1Kpxuz",
+  "charset": "UTF-8",
+  "list": ".col-lg-9 li",
+  "name": "h4",
+  "author": "p a",
+  "cover": "mip-img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".bookAll-item-list li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".book-detail-content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

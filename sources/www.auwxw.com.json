@@ -1,0 +1,29 @@
+{
+ "name": "哎呦文学网  AUWXW.COM（天天）",
+ "url": "https://www.auwxw.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.auwxw.com/aulist/${key}.html",
+  "charset": "UTF-8",
+  "list": "table tbody tr",
+  "name": "td",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".nbs_1 a"
+ },
+ "catalog": {
+  "list": "tbody tr td",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".ReadContents",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "🥈石头小说网",
+ "url": "https://www.10tou.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.10tou.com/search.php?searchkey=${key}&action=login&submit=",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": ".bookname a",
+  "author": ".author a",
+  "cover": ".bookbox img",
+  "summary": ".update",
+  "detail": ".bookname a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".fulllistall dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#txt",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

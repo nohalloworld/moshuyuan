@@ -1,0 +1,29 @@
+{
+ "name": "格格党⑥",
+ "url": "http://www.9ggd.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.9ggd.com/search/@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "#sitebox dl",
+  "name": "dd h3 a",
+  "author": ".book_other span",
+  "cover": "img",
+  "summary": ".book_des",
+  "detail": "dd h3 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#chapterList li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#TextContent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

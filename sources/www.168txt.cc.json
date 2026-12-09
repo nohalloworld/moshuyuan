@@ -1,0 +1,29 @@
+{
+ "name": "168",
+ "url": "https://www.168txt.cc",
+ "version": 101,
+ "search": {
+  "url": "https://www.168txt.cc/s/@post->s= &s=${key}",
+  "charset": "UTF-8",
+  "list": ".mh_list li",
+  "name": "label",
+  "author": "a",
+  "cover": "",
+  "summary": "dd",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#mlbox li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#ml_imgs",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

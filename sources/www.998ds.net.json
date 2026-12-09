@@ -1,0 +1,29 @@
+{
+ "name": "纪念读书",
+ "url": "http://www.998ds.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.998ds.net/search.php?keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".list table",
+  "name": "h3",
+  "author": "",
+  "cover": ".cover img",
+  "summary": ".intro",
+  "detail": "h3 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "ol li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

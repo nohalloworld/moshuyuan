@@ -1,0 +1,29 @@
+{
+ "name": "三优小说",
+ "url": "https://www.3uxiaoshuo.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.3uxiaoshuo.com/tag/?key=${key}",
+  "charset": "UTF-8",
+  "list": ".container .item",
+  "name": "h3 a",
+  "author": "p a",
+  "cover": "img",
+  "summary": "",
+  "detail": "h3 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list ul li",
+  "page": "option",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".con p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

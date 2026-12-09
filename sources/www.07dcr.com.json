@@ -1,0 +1,29 @@
+{
+ "name": "📚稻草人",
+ "url": "https://www.07dcr.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.07dcr.com/plus/search.php?q=${key}",
+  "charset": "UTF-8",
+  "list": ".table table-condensed tr",
+  "name": "a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "+id.all-chapter .row a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".cont-text div",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

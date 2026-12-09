@@ -1,0 +1,29 @@
+{
+ "name": "禁嫚",
+ "url": "https://www.060209.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.060209.com/search/@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".category-div",
+  "name": "h3",
+  "author": "span",
+  "cover": "",
+  "summary": ".intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".info-chapters flex flex-wrap a",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

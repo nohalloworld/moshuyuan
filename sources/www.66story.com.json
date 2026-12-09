@@ -1,0 +1,29 @@
+{
+ "name": "66小说",
+ "url": "http://www.66story.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.66story.com/index.php/book/search?key=${key}",
+  "charset": "UTF-8",
+  "list": ".search-result .comic-list-item",
+  "name": ".comic-name",
+  "author": ".comic-author",
+  "cover": "img",
+  "summary": ".comic-author",
+  "detail": ".comic-name a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#j-catalog-datalist .item",
+  "page": "a:matches(下一页)",
+  "name": ".title-text",
+  "chapter": ".item-link a"
+ },
+ "chapter": {
+  "content": ".chapter-preview",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

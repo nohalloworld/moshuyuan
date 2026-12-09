@@ -1,0 +1,29 @@
+{
+ "name": "242小说",
+ "url": "https://www.242xs.info",
+ "version": 101,
+ "search": {
+  "url": "https://www.242xs.info/search/result.html?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".pt-rank-detail",
+  "name": ".size18",
+  "author": ".mr30 a",
+  "cover": "img",
+  "summary": ".desc",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".full a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".pt-read-text",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

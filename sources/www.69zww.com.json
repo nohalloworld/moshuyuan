@@ -1,0 +1,29 @@
+{
+ "name": "🎉69中文网",
+ "url": "https://www.69zww.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.69zww.com/modules/article/search.php?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": ".odd a",
+  "author": ".odd",
+  "cover": "",
+  "summary": "",
+  "detail": ".odd a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".zjlist dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

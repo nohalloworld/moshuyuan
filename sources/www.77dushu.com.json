@@ -1,0 +1,29 @@
+{
+ "name": "77读书网",
+ "url": "http://www.77dushu.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.77dushu.com/modules/article/search.php?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".BOX tr",
+  "name": "td a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "td a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".zjlist dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#ChapterContents",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

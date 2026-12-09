@@ -1,0 +1,29 @@
+{
+ "name": "四月天",
+ "url": "https://www.4yt.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.4yt.net/all?keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".BOOKLIST",
+  "name": ".bookName",
+  "author": "p a",
+  "cover": ".bookcover img",
+  "summary": ".desc",
+  "detail": ".bookName a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book-list dd a",
+  "page": "a:matches(下一页)",
+  "name": "span",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

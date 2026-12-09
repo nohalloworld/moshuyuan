@@ -1,0 +1,29 @@
+{
+ "name": "123文学网",
+ "url": "http://www.123txt.cc",
+ "version": 101,
+ "search": {
+  "url": "http://www.123txt.cc/search.php?q=${key}",
+  "charset": "UTF-8",
+  "list": ".row dl",
+  "name": "img",
+  "author": "span",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book_list2 a",
+  "page": ".pagination .page-item[2:-2] a",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "article",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

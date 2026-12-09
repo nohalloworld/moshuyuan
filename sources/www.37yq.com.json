@@ -1,0 +1,29 @@
+{
+ "name": "三七小说（优+）",
+ "url": "https://www.37yq.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.37yq.com/so.html?searchkey=${key}&page=1&searchtype=all",
+  "charset": "UTF-8",
+  "list": ".search-result-list clearfix",
+  "name": ".tit a",
+  "author": ".bookinfo a",
+  "cover": ".imgbox fl se-result-book a img",
+  "summary": ".fl se-result-infos p",
+  "detail": ".btn a"
+ },
+ "detail": {
+  "catalog": ".btn read-btn"
+ },
+ "catalog": {
+  "list": ".col-4",
+  "page": "a:matches(下一页)",
+  "name": ".col-4 a",
+  "chapter": ".col-4 a"
+ },
+ "chapter": {
+  "content": ".read-content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "第一版主111",
+ "url": "https://www.111bz.cc",
+ "version": 101,
+ "search": {
+  "url": "http://www.111bz.cc/modules/article/search.php?searchkey=${key}&searchtype=articlename&page=1",
+  "charset": "UTF-8",
+  "list": "tbody #nr",
+  "name": ".odd a",
+  "author": ".odd",
+  "cover": "",
+  "summary": "",
+  "detail": ".odd a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "dl dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

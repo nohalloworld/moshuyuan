@@ -1,0 +1,29 @@
+{
+ "name": "🎉稻草人书屋",
+ "url": "https://www.20dcr.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.20dcr.com/plus/search.php?q=${key}",
+  "charset": "UTF-8",
+  "list": "tbody tr",
+  "name": "a",
+  "author": "td",
+  "cover": "img",
+  "summary": ".media-info",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".panel-body a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#cont-text",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

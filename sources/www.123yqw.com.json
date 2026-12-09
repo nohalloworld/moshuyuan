@@ -1,0 +1,29 @@
+{
+ "name": "123言情网",
+ "url": "http://www.123yqw.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.123yqw.com/search/${key}",
+  "charset": "UTF-8",
+  "list": ".l li",
+  "name": ".s2 a",
+  "author": ".s4",
+  "cover": "",
+  "summary": "",
+  "detail": ".s2 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

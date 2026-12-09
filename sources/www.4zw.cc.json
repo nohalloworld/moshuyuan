@@ -1,0 +1,29 @@
+{
+ "name": "笔趣阁[zwcc]",
+ "url": "https://www.4zw.cc",
+ "version": 101,
+ "search": {
+  "url": "https://www.4zw.cc/search/@post->searchkey=${key}&Submit=",
+  "charset": "UTF-8",
+  "list": ".txt-list li",
+  "name": ".s2",
+  "author": ".s1",
+  "cover": "",
+  "summary": "",
+  "detail": ".s2 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".section-list li",
+  "page": "option",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "#next_url",
+  "purify": []
+ }
+}

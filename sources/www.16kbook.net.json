@@ -1,0 +1,29 @@
+{
+ "name": "商店小说（优）",
+ "url": "http://www.16kbook.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.16kbook.net/search.php?q=${key}&p=1",
+  "charset": "UTF-8",
+  "list": ".col-12 col-md-6",
+  "name": "h3 a",
+  "author": "dd span",
+  "cover": "dt a img",
+  "summary": "",
+  "detail": "h3 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".row li",
+  "page": ".page-item a",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".font_max",
+  "page": "text.下一章",
+  "purify": []
+ }
+}

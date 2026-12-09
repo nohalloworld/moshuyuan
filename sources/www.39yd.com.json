@@ -1,0 +1,29 @@
+{
+ "name": "三九阅读",
+ "url": "http://www.39yd.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.39yd.com/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".book-list-1",
+  "name": "h4",
+  "author": "p",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.章节目录"
+ },
+ "catalog": {
+  "list": ".am-list li a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".book-read-content p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

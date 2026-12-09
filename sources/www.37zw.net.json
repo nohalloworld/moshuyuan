@@ -1,0 +1,29 @@
+{
+ "name": "🥈三七中文",
+ "url": "https://www.37zw.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.37zw.net/s/so.php?type=articlename&s=${key}",
+  "charset": "UTF-8",
+  "list": ".novellist li",
+  "name": "a",
+  "author": "li",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

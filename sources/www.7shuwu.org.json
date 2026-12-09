@@ -1,0 +1,29 @@
+{
+ "name": "琦书网啦（魔法）",
+ "url": "https://www.7shuwu.org",
+ "version": 101,
+ "search": {
+  "url": "https://www.7shuwu.org/s.html@post->s=${key}&type=articlename",
+  "charset": "UTF-8",
+  "list": ".sone",
+  "name": "a",
+  "author": ".author",
+  "cover": "",
+  "summary": "",
+  "detail": ".sone a"
+ },
+ "detail": {
+  "catalog": ".infolink li a"
+ },
+ "catalog": {
+  "list": ".chapters li",
+  "page": "text.下一页",
+  "name": "li a",
+  "chapter": "li a"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": ".chapterPages a",
+  "purify": []
+ }
+}

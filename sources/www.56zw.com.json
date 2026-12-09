@@ -1,0 +1,29 @@
+{
+ "name": "五六中文 破冰",
+ "url": "https://www.56zw.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.56zw.com/modules/article/search.php?searchkey=${key}&searchtype=articlename&page=1",
+  "charset": "UTF-8",
+  "list": ".grid #nr",
+  "name": "td a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "td a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

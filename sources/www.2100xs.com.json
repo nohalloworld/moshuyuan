@@ -1,0 +1,29 @@
+{
+ "name": "🥈新世纪书",
+ "url": "http://www.2100xs.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.2100xs.com/s.php?ie=gbk&q=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": ".bookname a",
+  "author": ".author",
+  "cover": ".bookimg img",
+  "summary": "",
+  "detail": ".bookname a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".listmain dd!0:1:2:3:4:5",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".showtxt",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

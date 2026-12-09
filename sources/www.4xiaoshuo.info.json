@@ -1,0 +1,29 @@
+{
+ "name": "年代小说",
+ "url": "http://www.4xiaoshuo.info",
+ "version": 101,
+ "search": {
+  "url": "http://www.4xiaoshuo.info/search.php?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "h4 a",
+  "author": ".author",
+  "cover": "img",
+  "summary": "",
+  "detail": "h4 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".listmain dd!0:1:2:3:4:5:6:7:8:9:10:11",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a, {webView:“true”}'"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

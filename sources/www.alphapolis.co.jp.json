@@ -1,0 +1,29 @@
+{
+ "name": "alpha",
+ "url": "https://www.alphapolis.co.jp",
+ "version": 101,
+ "search": {
+  "url": "https://www.alphapolis.co.jp/novel/index?query=${key}",
+  "charset": "UTF-8",
+  "list": ".content-main div",
+  "name": ".content-title a",
+  "author": ".author",
+  "cover": ".cover img",
+  "summary": ".details ReadMore",
+  "detail": ".content-title a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".episodes a",
+  "page": "a:matches(下一页)",
+  "name": ".title",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#novelBoby",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

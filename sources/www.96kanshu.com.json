@@ -1,0 +1,29 @@
+{
+ "name": "🥈九六中文",
+ "url": "https://www.96kanshu.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.96kanshu.com/modules/article/search.php?searchkey=${key}&searchtype=all&page=1",
+  "charset": "UTF-8",
+  "list": "#sitebox #nr",
+  "name": "a",
+  "author": "",
+  "cover": "img",
+  "summary": ".book_des",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chaw_c #chapterList li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#TextContent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

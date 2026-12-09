@@ -1,0 +1,29 @@
+{
+ "name": "💠 悟空小说",
+ "url": "http://www.548xs.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.548xs.com/modules/article/search.php?searchkey=${key}&page=1",
+  "charset": "UTF-8",
+  "list": "tbody tr",
+  "name": "a",
+  "author": "td",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.全文阅读"
+ },
+ "catalog": {
+  "list": "#at td a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#contents",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

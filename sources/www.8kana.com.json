@@ -1,0 +1,29 @@
+{
+ "name": "老8站",
+ "url": "https://www.8kana.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.8kana.com/www/search&tagid=0?keyword=${key}&type=1&page=1",
+  "charset": "UTF-8",
+  "list": ".clearfix results_details1",
+  "name": ".left results_del_R_book a span",
+  "author": "",
+  "cover": "",
+  "summary": "",
+  "detail": ".left results_del_R_book a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#chapter_con li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".myContent p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

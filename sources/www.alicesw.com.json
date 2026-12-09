@@ -1,0 +1,29 @@
+{
+ "name": "🐣爱丽丝书屋",
+ "url": "https://www.alicesw.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.alicesw.com/search.html?q=${key}&p=1",
+  "charset": "UTF-8",
+  "list": ".list-group-item",
+  "name": "h5",
+  "author": ".mb-1 a",
+  "cover": "",
+  "summary": ".content-txt",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".book_newchap a"
+ },
+ "catalog": {
+  "list": ".mulu_list li",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".read-content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

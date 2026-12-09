@@ -1,0 +1,29 @@
+{
+ "name": "格格党网[自写]",
+ "url": "https://www.52ggdxs.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.52ggdxs.com/m/search/?wd=${key}",
+  "charset": "UTF-8",
+  "list": ".round",
+  "name": "h3 a",
+  "author": ".con span",
+  "cover": "",
+  "summary": ".des",
+  "detail": "h3 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#g dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".con p!-1:-2:-3",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

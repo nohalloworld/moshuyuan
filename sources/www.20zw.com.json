@@ -1,0 +1,29 @@
+{
+ "name": "爱你中文",
+ "url": "http://www.20zw.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.20zw.com/modules/article/search.php?searchkey=${key}&searchtype=articlename&page=1",
+  "charset": "UTF-8",
+  "list": "#nr",
+  "name": ".odd a",
+  "author": ".odd",
+  "cover": "",
+  "summary": "",
+  "detail": ".odd a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

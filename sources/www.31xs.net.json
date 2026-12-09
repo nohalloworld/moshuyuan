@@ -1,0 +1,29 @@
+{
+ "name": "31小说网",
+ "url": "https://www.31xs.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.31xs.com/search.php?keyword=${key}",
+  "charset": "UTF-8",
+  "list": "#bookcase_list tr",
+  "name": "a",
+  "author": "td",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

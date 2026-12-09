@@ -1,0 +1,29 @@
+{
+ "name": "趣书网",
+ "url": "http://www.97mv.cn",
+ "version": 101,
+ "search": {
+  "url": "http://www.97mv.cn/search/@post->searchkey=${key}&searchtype=all",
+  "charset": "UTF-8",
+  "list": ".newbox li",
+  "name": "h3",
+  "author": ".labelbox label",
+  "cover": "img",
+  "summary": ".ellipsis_2",
+  "detail": "h3 a"
+ },
+ "detail": {
+  "catalog": "text.完整目录"
+ },
+ "catalog": {
+  "list": "#chapterList li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".txtnav p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

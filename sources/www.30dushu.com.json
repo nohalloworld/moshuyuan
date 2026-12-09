@@ -1,0 +1,29 @@
+{
+ "name": "🎉 三零读书",
+ "url": "https://www.30dushu.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.30dushu.com/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".modern-search-item",
+  "name": "a",
+  "author": "a",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "a[href*=\"index\"]"
+ },
+ "catalog": {
+  "list": ".modern-chapter-item",
+  "page": "option",
+  "name": "data-name",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#chapterContent p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

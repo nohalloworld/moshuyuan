@@ -1,0 +1,29 @@
+{
+ "name": "6月小说",
+ "url": "http://www.6yxs.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.6yxs.com/so/slist/searchkey/${key}/custom_list/all/show/pic.html",
+  "charset": "UTF-8",
+  "list": ".picelis clearfix",
+  "name": "a",
+  "author": "b",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".yue a"
+ },
+ "catalog": {
+  "list": ".mu-list a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".redcontent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}
