@@ -1,0 +1,29 @@
+{
+ "name": "酷匠网",
+ "url": "http://m.kujiang.com",
+ "version": 101,
+ "search": {
+  "url": "http://m.kujiang.com/m/search?keyword=${key}",
+  "charset": "UTF-8",
+  "list": "[class=\"kj_ph_box\"]",
+  "name": "[class=\"kjtitle overhide\"]",
+  "author": "p span",
+  "cover": "[class=\"kj_ph_box\"] img",
+  "summary": "",
+  "detail": "[class=\"kj_ph_box\"]"
+ },
+ "detail": {
+  "catalog": "[class=\"to-catalog\"]"
+ },
+ "catalog": {
+  "list": "[class=\"catalog\"] li",
+  "page": "text.下一页",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "[class=\"content-font18\"] p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

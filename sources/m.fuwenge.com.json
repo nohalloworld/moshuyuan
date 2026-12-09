@@ -1,0 +1,29 @@
+{
+ "name": "🚬 腐文阁",
+ "url": "https://m.fuwenge.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.fuwenge.com/s.php@post->type=articlename&s=${key}",
+  "charset": "UTF-8",
+  "list": ".list fk ul",
+  "name": "span a",
+  "author": "span a",
+  "cover": "",
+  "summary": "span",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".gengduo a"
+ },
+ "catalog": {
+  "list": ".lb fk li a",
+  "page": ".showpage r3 li a",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#nr",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

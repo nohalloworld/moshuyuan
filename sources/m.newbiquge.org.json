@@ -1,0 +1,29 @@
+{
+ "name": "新笔趣阁",
+ "url": "https://m.newbiquge.org",
+ "version": 101,
+ "search": {
+  "url": "https://m.newbiquge.org/book/search.aspx?ie=utf-8&siteid=xinbiquge.org&s=000&key=${key}",
+  "charset": "UTF-8",
+  "list": ".hot_sale hot_saleEm",
+  "name": "p",
+  "author": "p",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book_last dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#chaptercontent",
+  "page": "text.下一",
+  "purify": []
+ }
+}

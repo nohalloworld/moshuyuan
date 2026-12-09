@@ -1,0 +1,29 @@
+{
+ "name": "古龙武侠（优+）",
+ "url": "http://m.gulongbbs.com",
+ "version": 101,
+ "search": {
+  "url": "http://m.gulongbbs.com/index.php?m=search&c=index&a=init&typeid=1&siteid=1&q=${key}",
+  "charset": "UTF-8",
+  "list": ".c wrap li",
+  "name": "h5",
+  "author": "",
+  "cover": "",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".crumbs a"
+ },
+ "catalog": {
+  "list": "table tr td a",
+  "page": "a:matches(下一页)",
+  "name": ".title",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#div_content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

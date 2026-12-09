@@ -1,0 +1,29 @@
+{
+ "name": "精华书阁手机版",
+ "url": "https://m.jhsssd.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.jhsssd.com/search.html?ie=utf-8&word=${key}",
+  "charset": "UTF-8",
+  "list": ".searchbook",
+  "name": "h4",
+  "author": ".author",
+  "cover": ".bookimg img",
+  "summary": "",
+  "detail": ".bookimg a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "li!0:1:2:3:4 a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

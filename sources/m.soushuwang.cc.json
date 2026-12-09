@@ -1,0 +1,29 @@
+{
+ "name": "🌐 搜书网站",
+ "url": "https://m.soushuwang.cc",
+ "version": 101,
+ "search": {
+  "url": "https://m.soushuwang.cc/s?q=${key}",
+  "charset": "UTF-8",
+  "list": ".item",
+  "name": "a",
+  "author": "span",
+  "cover": "img",
+  "summary": "dd",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "dl dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#chaptercontent",
+  "page": "text.下一",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "耽美小说网5",
+ "url": "https://m.dmx5.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.dmx5.com/s.php@post->type=articlename&s=${key}",
+  "charset": "UTF-8",
+  "list": ".block",
+  "name": "h2",
+  "author": "p",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chapter li",
+  "page": "option",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

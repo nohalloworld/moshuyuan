@@ -1,0 +1,29 @@
+{
+ "name": "🔰 新御书屋",
+ "url": "https://m.eyushuwu.vip",
+ "version": 101,
+ "search": {
+  "url": "https://m.eyushuwu.vip/s.php@post->type=articlename&s=${key}",
+  "charset": "UTF-8",
+  "list": ".fk li",
+  "name": "a",
+  "author": "a",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.更多章节"
+ },
+ "catalog": {
+  "list": ".lb li a",
+  "page": ".showpage a",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#nr",
+  "page": "text.下一",
+  "purify": []
+ }
+}

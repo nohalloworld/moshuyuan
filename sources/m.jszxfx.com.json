@@ -1,0 +1,29 @@
+{
+ "name": "顶点小说",
+ "url": "https://m.jszxfx.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.jszxfx.com/search/@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "a",
+  "author": "",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".directoryArea p a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#article",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

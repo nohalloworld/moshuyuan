@@ -1,0 +1,29 @@
+{
+ "name": "📚 红叶书斋",
+ "url": "https://m.shufahouse.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.shufahouse.com/s.php@post->s=${key}&type=articlename",
+  "charset": "UTF-8",
+  "list": ".line",
+  "name": "a",
+  "author": "textNodes",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.查看目录"
+ },
+ "catalog": {
+  "list": ".chapter li a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

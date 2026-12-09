@@ -1,0 +1,29 @@
+{
+ "name": "绿竹小说",
+ "url": "http://m.lvzhu.cc",
+ "version": 101,
+ "search": {
+  "url": "http://m.lvzhu.cc/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".item",
+  "name": "dt a",
+  "author": ".btm a",
+  "cover": "",
+  "summary": "dd",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#content_1 a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#booktxt p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

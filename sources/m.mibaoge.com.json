@@ -1,0 +1,29 @@
+{
+ "name": "🎉笔趣阁⑥",
+ "url": "https://m.mibaoge.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.mibaoge.com/search.php?q=${key}",
+  "charset": "UTF-8",
+  "list": ".result-item",
+  "name": ".result-item-title a",
+  "author": ".result-game-item-info-tag span",
+  "cover": "img",
+  "summary": ".result-game-item-desc",
+  "detail": ".result-item-title a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

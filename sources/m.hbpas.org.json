@@ -1,0 +1,29 @@
+{
+ "name": "挥笔书屋 源仓库静白校验搬运删掉",
+ "url": "http://m.hbpas.org",
+ "version": 101,
+ "search": {
+  "url": "http://m.hbpas.org/s.php@post->s=${key}&type=articlename",
+  "charset": "UTF-8",
+  "list": ".search_box p",
+  "name": ".content_link p a",
+  "author": "a",
+  "cover": ".content_link p a",
+  "summary": "",
+  "detail": ".content_link p a"
+ },
+ "detail": {
+  "catalog": "text.章节目录"
+ },
+ "catalog": {
+  "list": ".info_chapters li a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".novelcontent",
+  "page": "text.下一小节",
+  "purify": []
+ }
+}

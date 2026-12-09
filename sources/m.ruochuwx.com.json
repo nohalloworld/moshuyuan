@@ -1,0 +1,29 @@
+{
+ "name": "📚 若初文学",
+ "url": "https://m.ruochuwx.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.ruochuwx.com/search.html@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".list li",
+  "name": "img",
+  "author": ".data a",
+  "cover": "img",
+  "summary": ".intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dl dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

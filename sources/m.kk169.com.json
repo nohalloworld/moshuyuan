@@ -1,0 +1,29 @@
+{
+ "name": "穿越小说",
+ "url": "http://m.kk169.com",
+ "version": 101,
+ "search": {
+  "url": "http://m.kk169.com/modules/article/search.php?q=${key}",
+  "charset": "UTF-8",
+  "list": ".sone",
+  "name": "a",
+  "author": ".author",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".list_xm ul li a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#novelcontent p",
+  "page": "text.下一章",
+  "purify": []
+ }
+}

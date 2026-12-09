@@ -1,0 +1,29 @@
+{
+ "name": "侠客小说",
+ "url": "https://m.tcknh.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.tcknh.com/search/?keyword=${key}&t=0",
+  "charset": "UTF-8",
+  "list": ".subject-item",
+  "name": ".info h2 a",
+  "author": ".pub a",
+  "cover": ".pic a img",
+  "summary": ".info p",
+  "detail": ".info h2 a"
+ },
+ "detail": {
+  "catalog": ".online-read a"
+ },
+ "catalog": {
+  "list": "#chapter a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#txt",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

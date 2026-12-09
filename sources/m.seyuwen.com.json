@@ -1,0 +1,29 @@
+{
+ "name": "❤️色欲文🎃",
+ "url": "https://m.seyuwen.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.seyuwen.com/s.php@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".topul li",
+  "name": "h2",
+  "author": "span",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chapters ul li a",
+  "page": ".pagelist ul li a",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

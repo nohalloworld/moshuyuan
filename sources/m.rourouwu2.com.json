@@ -1,0 +1,29 @@
+{
+ "name": "肉肉屋②",
+ "url": "https://m.rourouwu2.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.rourouwu2.com/s.php@post->s=${key}&type=articlename",
+  "charset": "UTF-8",
+  "list": ".fk li",
+  "name": "a",
+  "author": "a",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".gengduo a"
+ },
+ "catalog": {
+  "list": ".lb li a",
+  "page": ".showpage a",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#nr",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

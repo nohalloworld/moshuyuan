@@ -1,0 +1,29 @@
+{
+ "name": "🎉 吉星小说",
+ "url": "https://m.jxgxlc.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.jxgxlc.com/s.php@post->type=articlename&s=${key}",
+  "charset": "UTF-8",
+  "list": ".line",
+  "name": "a",
+  "author": "a",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.查看目录"
+ },
+ "catalog": {
+  "list": ".chapter li a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

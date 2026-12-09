@@ -1,0 +1,29 @@
+{
+ "name": "肉书屋 #一程",
+ "url": "https://m.roushuwu.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.roushuwu.com/search.php@post->searchkey=${key}&submit=",
+  "charset": "UTF-8",
+  "list": ".sort_box_list",
+  "name": "a",
+  "author": "a",
+  "cover": "img",
+  "summary": ".newbook_intor",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".catalog_list li a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".chapter_content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

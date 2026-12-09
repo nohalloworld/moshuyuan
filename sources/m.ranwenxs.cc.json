@@ -1,0 +1,29 @@
+{
+ "name": "燃文小说网",
+ "url": "https://m.ranwenxs.cc",
+ "version": 101,
+ "search": {
+  "url": "https://m.ranwenxs.cc/modules/article/search.php?searchtype=articlename&searchkey=${key}&t_btnsearch=",
+  "charset": "UTF-8",
+  "list": ".list-item tr",
+  "name": ".article a:nth-of-type(1)",
+  "author": "span.mr15",
+  "cover": "img",
+  "summary": "span.gray",
+  "detail": ".article a:nth-of-type(1)"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "div:nth-of-type(6) li",
+  "page": "text.下一页",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "div#nr1",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "SHF笔趣阁",
+ "url": "http://m.shfljx.com",
+ "version": 101,
+ "search": {
+  "url": "http://m.shfljx.com/sdfgsdyugfsdugf.html?ie=gbk&s=5256649918672294880&q=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "h4",
+  "author": ".author a",
+  "cover": ".bookimg a img",
+  "summary": "",
+  "detail": "h4 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book_last dl dd",
+  "page": "text.下一页",
+  "name": "dd a",
+  "chapter": "dd a"
+ },
+ "chapter": {
+  "content": "#chaptercontent",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

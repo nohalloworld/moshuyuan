@@ -1,0 +1,29 @@
+{
+ "name": "优特小说网④",
+ "url": "http://m.utexs.com",
+ "version": 101,
+ "search": {
+  "url": "http://m.utexs.com/search.asp?word=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".booklist_a ul li",
+  "name": ".main a",
+  "author": ".main span",
+  "cover": ".img a img",
+  "summary": "",
+  "detail": ".main a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".sso_a ul li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".novelinfvie",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "乐安小说",
+ "url": "https://m.leanclo.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.leanclo.com/search?keys=${key}",
+  "charset": "UTF-8",
+  "list": ".booklist",
+  "name": ".title",
+  "author": ".author",
+  "cover": "img",
+  "summary": ".intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.完整章节列表"
+ },
+ "catalog": {
+  "list": "#chapterlist p!0:-1",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#chaptercontent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "起点中文（优+）",
+ "url": "https://m.qidian.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.qidian.com/so/${key}.html?pageNum=1",
+  "charset": "UTF-8",
+  "list": ".y-list__item",
+  "name": "h2",
+  "author": "p",
+  "cover": "img",
+  "summary": "h2+p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".y-list__item a, ._chapterBar_fps9g_592",
+  "page": "a:matches(下一页)",
+  "name": "h2",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

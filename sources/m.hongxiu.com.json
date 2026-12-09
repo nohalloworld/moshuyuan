@@ -1,0 +1,29 @@
+{
+ "name": "㊣✾红袖添香",
+ "url": "https://m.hongxiu.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.hongxiu.com/so/${key}",
+  "charset": "UTF-8",
+  "list": ".book-li",
+  "name": "h4",
+  "author": ".book-author",
+  "cover": "img",
+  "summary": ".book-desc",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".volume ul li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".read-content p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

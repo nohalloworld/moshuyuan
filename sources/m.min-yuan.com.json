@@ -1,0 +1,29 @@
+{
+ "name": "小原小说",
+ "url": "https://m.min-yuan.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.min-yuan.com/sou?wd=${key}",
+  "charset": "UTF-8",
+  "list": ".book-item",
+  "name": ".book-title",
+  "author": ".book-author",
+  "cover": "img",
+  "summary": ".book-description",
+  "detail": "href"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chapter-list a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#chapterContent p",
+  "page": "[rel=\"next\"]",
+  "purify": []
+ }
+}

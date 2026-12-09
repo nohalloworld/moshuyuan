@@ -1,0 +1,29 @@
+{
+ "name": "💠卡夜阁info",
+ "url": "https://m.kayege.info",
+ "version": 101,
+ "search": {
+  "url": "https://m.kayege.info/s.php?keyword=${key}&t=1",
+  "charset": "UTF-8",
+  "list": "div.recommend div.hot_sale",
+  "name": ".title",
+  "author": "p",
+  "cover": "a",
+  "summary": ".review",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.查看完整目录"
+ },
+ "catalog": {
+  "list": "#chapterlist p",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#chaptercontent541269856",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

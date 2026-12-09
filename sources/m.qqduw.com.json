@@ -1,0 +1,29 @@
+{
+ "name": "趣读网",
+ "url": "https://m.qqduw.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.qqduw.com/search/?wd=${key}",
+  "charset": "UTF-8",
+  "list": ".ptm-img",
+  "name": "a",
+  "author": "",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#chapterlist li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#BookText",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

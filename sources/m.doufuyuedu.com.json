@@ -1,0 +1,29 @@
+{
+ "name": "💰 豆腐阅读",
+ "url": "https://m.doufuyuedu.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.doufuyuedu.com/search?keyword=${key}&type=1&page=1",
+  "charset": "UTF-8",
+  "list": ".book",
+  "name": ".book_tt",
+  "author": ".book_author",
+  "cover": "img",
+  "summary": ".book_ct",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".see_all_catalogue"
+ },
+ "catalog": {
+  "list": ".catalogue li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".chapter_ct p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

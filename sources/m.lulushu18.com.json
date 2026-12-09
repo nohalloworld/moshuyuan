@@ -1,0 +1,29 @@
+{
+ "name": "露露书",
+ "url": "https://m.lulushu18.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.lulushu18.com/home/search@post->action=search&q=${key}",
+  "charset": "UTF-8",
+  "list": ".ptm-list-view-cell ptm-img ptm-col-xs-4",
+  "name": ".ptm-img-body a",
+  "author": "",
+  "cover": ".imgarea img",
+  "summary": "",
+  "detail": ".ptm-img-body a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#chapterlist li",
+  "page": "text.下一页",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#BookText",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

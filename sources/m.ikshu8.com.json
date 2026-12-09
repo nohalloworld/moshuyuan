@@ -1,0 +1,29 @@
+{
+ "name": "💠新爱看书吧",
+ "url": "https://m.ikshu8.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.ikshu8.com/modules/article/search.php@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "tbody tr",
+  "name": "a",
+  "author": "td",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".section-list li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

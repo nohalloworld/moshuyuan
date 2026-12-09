@@ -1,0 +1,29 @@
+{
+ "name": "皇帝之家",
+ "url": "https://m.huangdizhijia.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.huangdizhijia.com/index.php?action=search&keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".search-bookele",
+  "name": "h3",
+  "author": "p",
+  "cover": ".img",
+  "summary": ".abstract",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".ui-blue two"
+ },
+ "catalog": {
+  "list": ".tagCol li",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

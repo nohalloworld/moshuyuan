@@ -1,0 +1,29 @@
+{
+ "name": "幻想小说（优++）",
+ "url": "https://m.huanxiangxs.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.huanxiangxs.com/search/?keyword=${key}&t=0&page=1",
+  "charset": "UTF-8",
+  "list": ".subject-item",
+  "name": ".info a",
+  "author": ".info a",
+  "cover": ".nbg img",
+  "summary": ".info p",
+  "detail": ".info a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#chapter a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#txt p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "🍊 情人游戏",
+ "url": "https://m.qingrenyouxi.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.qingrenyouxi.com/s.php@post->s=${key}&type=articlename",
+  "charset": "UTF-8",
+  "list": ".search_list",
+  "name": "a",
+  "author": "a",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".info_chapters li a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#novelcontent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

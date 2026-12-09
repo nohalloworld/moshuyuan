@@ -1,0 +1,29 @@
+{
+ "name": "小说书库",
+ "url": "http://m.duqu.net",
+ "version": 101,
+ "search": {
+  "url": "http://m.duqu.net/modules/article/search.php@post->searchkey=${key}&searchtype=all",
+  "charset": "UTF-8",
+  "list": ".c_row cf",
+  "name": ".row_text",
+  "author": ".gray",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.查看目录"
+ },
+ "catalog": {
+  "list": ".index dd",
+  "page": "text.下一页",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#acontent",
+  "page": "ul li a",
+  "purify": []
+ }
+}

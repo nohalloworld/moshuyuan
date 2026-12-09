@@ -1,0 +1,29 @@
+{
+ "name": "🪔️ 酷书阁",
+ "url": "http://m.kushuge.com",
+ "version": 101,
+ "search": {
+  "url": "http://m.kushuge.com/fuyxgsduigvi.php?ie=gbk&s=5256649918672294880&q=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "h4",
+  "author": ".author",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

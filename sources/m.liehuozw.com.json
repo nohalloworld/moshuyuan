@@ -1,0 +1,29 @@
+{
+ "name": "🚬 烈火中文网②",
+ "url": "https://m.liehuozw.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.liehuozw.com/s.php@post->s=${key}&type=articlename",
+  "charset": "UTF-8",
+  "list": ".branch_menu children",
+  "name": ".sone a",
+  "author": ".author a",
+  "cover": "",
+  "summary": "",
+  "detail": ".sone a"
+ },
+ "detail": {
+  "catalog": ".gochapter a"
+ },
+ "catalog": {
+  "list": ".chapters li",
+  "page": "text.下一页",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#novelcontent",
+  "page": "text.下页",
+  "purify": []
+ }
+}

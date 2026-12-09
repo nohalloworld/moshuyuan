@@ -1,0 +1,29 @@
+{
+ "name": "古诗文网（优+）",
+ "url": "https://m.gushiwen.cn",
+ "version": 101,
+ "search": {
+  "url": "https://m.gushiwen.cn/search.aspx?value=${key}&valuej=",
+  "charset": "UTF-8",
+  "list": ".cont",
+  "name": "a",
+  "author": "p",
+  "cover": "",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".bookcont span a",
+  "page": "a:matches(下一页)",
+  "name": "h1",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".contson",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

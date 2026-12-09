@@ -1,0 +1,29 @@
+{
+ "name": "🎉耐看吧",
+ "url": "http://m.twotxt.com",
+ "version": 101,
+ "search": {
+  "url": "http://m.twotxt.com/search.html@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".list li",
+  "name": "li .bookname",
+  "author": "li .layui-bg-cyan",
+  "cover": "li img",
+  "summary": "li .intro",
+  "detail": "li .bookname a"
+ },
+ "detail": {
+  "catalog": ".read li"
+ },
+ "catalog": {
+  "list": ".read li",
+  "page": ".pagelist a",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "龙腾小说城",
+ "url": "https://m.longtengxiaoshuo.org",
+ "version": 101,
+ "search": {
+  "url": "https://m.longtengxiaoshuo.org/s.php@post->type=articlename&s=${key}",
+  "charset": "UTF-8",
+  "list": ".sone",
+  "name": "a",
+  "author": ".author",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".infolink a"
+ },
+ "catalog": {
+  "list": ".chapters a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".novelcontent",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

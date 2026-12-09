@@ -1,0 +1,29 @@
+{
+ "name": "言情中文",
+ "url": "https://m.nsxs5.net",
+ "version": 101,
+ "search": {
+  "url": "https://m.nsxs5.net/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "div[class~=^SHsection] p",
+  "name": "a",
+  "author": "a",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd a[title]",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

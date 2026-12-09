@@ -1,0 +1,29 @@
+{
+ "name": "🎉女神小说",
+ "url": "https://m.nvshenxs.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.nvshenxs.com/modules/article/search.php?searchtype=articlename&searchkey=${key}&action=login&submit=&page=1",
+  "charset": "UTF-8",
+  "list": ".bookbox+div",
+  "name": ".bookname",
+  "author": ".author",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list-chapterAll dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".readcotent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

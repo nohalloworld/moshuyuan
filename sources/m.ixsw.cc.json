@@ -1,0 +1,29 @@
+{
+ "name": "爱看小说",
+ "url": "http://m.ixsw.cc",
+ "version": 101,
+ "search": {
+  "url": "http://m.ixsw.cc/search.php@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".hot_sale",
+  "name": "p",
+  "author": "p",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#chapterlist p a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#chaptercontent>p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}
