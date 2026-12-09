@@ -1,0 +1,29 @@
+{
+ "name": "断秋风",
+ "url": "http://www.duanqiufeng.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.duanqiufeng.com/modules/article/search.php@post->searchkey=${key}&action=login&searchtype=all&submit=",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "h4",
+  "author": ".author",
+  "cover": "",
+  "summary": ".update",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list-chapterAll dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".readcontent",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

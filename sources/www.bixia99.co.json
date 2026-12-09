@@ -1,0 +1,29 @@
+{
+ "name": "笔下文学[分页]",
+ "url": "http://www.bixia99.co",
+ "version": 101,
+ "search": {
+  "url": "http://www.bixia99.co/search/@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "#content tr",
+  "name": "p",
+  "author": "#booklast texy",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".list-group list-charts li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".panel-body content-body content-ext",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

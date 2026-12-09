@@ -1,0 +1,29 @@
+{
+ "name": "八戒中文",
+ "url": "http://www.biquka.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.biquka.com/search.php?keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".result-list .result-item result-game-item",
+  "name": ".result-game-item-detail h3 a",
+  "author": ".result-game-item-info p span",
+  "cover": ".result-game-item-pic img",
+  "summary": ".result-game-item-detail p",
+  "detail": ".result-game-item-detail h3 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

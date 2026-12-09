@@ -1,0 +1,29 @@
+{
+ "name": "抖音小说",
+ "url": "https://www.douyinxs.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.douyinxs.com/search/@post->searchkey=${key}&Submit=",
+  "charset": "UTF-8",
+  "list": ".novelslist2 li",
+  "name": ".s2 a",
+  "author": ".s4",
+  "cover": "",
+  "summary": "",
+  "detail": ".s2 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "飞悦凡文网",
+ "url": "https://www.feiyuefw.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.feiyuefw.net/book/search.aspx?key=${key}",
+  "charset": "UTF-8",
+  "list": "#nr",
+  "name": "h3 a",
+  "author": "span",
+  "cover": "img",
+  "summary": ".book_des",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#chapterList li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#TextContent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

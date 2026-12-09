@@ -1,0 +1,29 @@
+{
+ "name": "笔趣阁③",
+ "url": "https://www.biquge99.cc",
+ "version": 101,
+ "search": {
+  "url": "https://www.biquge99.cc/s.php?ie=gbk&q=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": ".bookname a",
+  "author": ".author",
+  "cover": ".bookimg img",
+  "summary": ".bookinfo p",
+  "detail": ".bookname a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".listmain dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "🎉冰地中文",
+ "url": "https://www.bingdizw.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.bingdizw.com/search.html@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "#sitembox>dl",
+  "name": "h3>a",
+  "author": ".book_other:eq(2)>span:eq(0)",
+  "cover": "img",
+  "summary": ".book_des",
+  "detail": "dt>a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content>p:not(:last-child)",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

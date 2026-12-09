@@ -1,0 +1,29 @@
+{
+ "name": "春雨书屋",
+ "url": "https://www.chunyushuwu.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.chunyushuwu.com/s.html@post->s=${key}&type=articlename",
+  "charset": "UTF-8",
+  "list": ".sone",
+  "name": ".sone a",
+  "author": ".sone a",
+  "cover": "",
+  "summary": "",
+  "detail": ".sone a"
+ },
+ "detail": {
+  "catalog": ".gochapter a"
+ },
+ "catalog": {
+  "list": ".chapters li a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".novelcontent p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

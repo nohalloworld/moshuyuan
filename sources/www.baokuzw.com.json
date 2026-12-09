@@ -1,0 +1,29 @@
+{
+ "name": "🌐 何所忆网",
+ "url": "https://www.baokuzw.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.baokuzw.com/ttg.php?search=${key}",
+  "charset": "UTF-8",
+  "list": ".media",
+  "name": "h4",
+  "author": "h5",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".list-group-item a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

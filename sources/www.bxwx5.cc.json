@@ -1,0 +1,29 @@
+{
+ "name": "笔下文学[x5]",
+ "url": "https://www.bxwx5.cc",
+ "version": 101,
+ "search": {
+  "url": "https://www.bxwx5.cc/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".librarylist li",
+  "name": "a",
+  "author": ".info span",
+  "cover": "img",
+  "summary": ".intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".dirlist li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#chaptercontent p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "独步小说",
+ "url": "https://www.dubuxiaoshuo.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.dubuxiaoshuo.com/plus/search.php?q=${key}",
+  "charset": "UTF-8",
+  "list": ".table tbody tr",
+  "name": "a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#all-chapter div a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#cont-body",
+  "page": ".page a",
+  "purify": []
+ }
+}

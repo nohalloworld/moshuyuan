@@ -1,0 +1,29 @@
+{
+ "name": "轻次元姬",
+ "url": "https://www.ciyuanji.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.ciyuanji.com/search/${key}_0_0_0_0_0_1.html",
+  "charset": "UTF-8",
+  "list": ".search_book__ieDvY",
+  "name": "a",
+  "author": "a",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book_detail_chapter__wsMUy a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".chapter_article__vWEkb",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

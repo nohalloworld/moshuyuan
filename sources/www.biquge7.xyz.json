@@ -1,0 +1,29 @@
+{
+ "name": "笔趣阁7",
+ "url": "https://www.biquge7.xyz",
+ "version": 101,
+ "search": {
+  "url": "https://www.biquge7.xyz/search?keyword=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".tui_1_item",
+  "name": ".title a",
+  "author": ".author",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".list ul li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".text",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

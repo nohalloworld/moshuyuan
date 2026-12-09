@@ -1,0 +1,29 @@
+{
+ "name": "女生文学🎃#2",
+ "url": "https://www.dmx5.cc",
+ "version": 101,
+ "search": {
+  "url": "https://www.dmx5.cc/search/book@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".booklist li",
+  "name": ".mz",
+  "author": ".zz",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".mulu li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".yd_text2",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

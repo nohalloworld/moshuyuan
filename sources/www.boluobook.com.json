@@ -1,0 +1,29 @@
+{
+ "name": "菠萝小说网",
+ "url": "https://www.boluobook.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.boluobook.com/search.php?q=${key}<,&p=>",
+  "charset": "UTF-8",
+  "list": ".row dl",
+  "name": "a",
+  "author": "span",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "ul.row li a",
+  "page": ".page-item.active + .page-item a",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".font_max",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

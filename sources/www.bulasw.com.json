@@ -1,0 +1,29 @@
+{
+ "name": "布拉书屋",
+ "url": "https://www.bulasw.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.bulasw.com/search/@post->keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".container search-card",
+  "name": ".sc-title a",
+  "author": "",
+  "cover": "",
+  "summary": "",
+  "detail": "div:nth-of-type(4) .sc-nav a:nth-of-type(2)"
+ },
+ "detail": {
+  "catalog": "a.weui-btn_plain-primary"
+ },
+ "catalog": {
+  "list": ".BGsectionThree-content chapter-list li",
+  "page": "text.下一页",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#chapter-content p",
+  "page": ".nav-next-page a.next",
+  "purify": []
+ }
+}

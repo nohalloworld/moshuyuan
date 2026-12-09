@@ -1,0 +1,29 @@
+{
+ "name": "笔趣阁biqule.net",
+ "url": "http://www.biqule.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.biqule.net/modules/article/search.php@post->searchkey=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".grid tbody tr.",
+  "name": "td",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "td a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".mulu_list li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#htmlContent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

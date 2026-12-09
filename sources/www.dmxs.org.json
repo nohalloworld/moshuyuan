@@ -1,0 +1,29 @@
+{
+ "name": "🔥 耽美小说[分页/下载]",
+ "url": "https://www.dmxs.org",
+ "version": 101,
+ "search": {
+  "url": "https://www.dmxs.org/e/search/indexsearch.php@post->show=title&keyboard=${key}&classid=0",
+  "charset": "UTF-8",
+  "list": ".bk",
+  "name": "h3",
+  "author": ".autor",
+  "cover": "",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".clearfix li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".read_chapterDetail",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "网阅小说网",
+ "url": "https://www.beiwobook.cc",
+ "version": 101,
+ "search": {
+  "url": "https://www.beiwobook.cc/books/search.html?kw=${key}<,&page=1>",
+  "charset": "UTF-8",
+  "list": ".list-item-panel.fh",
+  "name": "h3",
+  "author": "span",
+  "cover": "img",
+  "summary": "li",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".d-chapter-list dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".chapter-content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "读文学网",
+ "url": "http://www.duwenxue.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.duwenxue.com/modules/article/search.php?q=${key}",
+  "charset": "UTF-8",
+  "list": "+ css:.c_row",
+  "name": "a",
+  "author": "",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "+ css:.chapter a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#acontent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

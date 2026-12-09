@@ -1,0 +1,29 @@
+{
+ "name": "🔞 白马楼小说④",
+ "url": "https://www.baimalou123.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.baimalou123.com/search/${key}",
+  "charset": "UTF-8",
+  "list": ".SHsectionThree-middle p",
+  "name": "span a",
+  "author": "span a",
+  "cover": "",
+  "summary": "",
+  "detail": "span a"
+ },
+ "detail": {
+  "catalog": ".BGsectionThree .sectionTwo-bottom"
+ },
+ "catalog": {
+  "list": ".BCsectionTwo-top-chapter",
+  "page": ".CGsectionTwo-right-bottom-btn a",
+  "name": ".BCsectionTwo-top-chapter a",
+  "chapter": ".BCsectionTwo-top-chapter a"
+ },
+ "chapter": {
+  "content": "#C0NTENT",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "读零零小说",
+ "url": "http://www.du00.org",
+ "version": 101,
+ "search": {
+  "url": "http://www.du00.org/search/@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".category-div",
+  "name": "h3",
+  "author": "span",
+  "cover": "img",
+  "summary": ".intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".info-chapters a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

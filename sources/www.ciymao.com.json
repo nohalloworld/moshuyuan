@@ -1,0 +1,29 @@
+{
+ "name": "🎉 次元猫𖤓",
+ "url": "https://www.ciymao.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.ciymao.com/search/@post->key=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "h4",
+  "author": ".author",
+  "cover": "",
+  "summary": ".intro_line",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ":li><a href=\"([^\"]*)\">([^-]*)[^>]*>([^<]*)",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "all",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

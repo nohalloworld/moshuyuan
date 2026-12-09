@@ -1,0 +1,29 @@
+{
+ "name": "🎉 飞速中文",
+ "url": "https://www.feibzw.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.feibzw.com/book/search.aspx?SearchKey=${key}&SearchClass=1&SeaButton=",
+  "charset": "UTF-8",
+  "list": "div.book",
+  "name": "a",
+  "author": "div",
+  "cover": "",
+  "summary": "div",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chapterlist li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content p!0:-1:-2",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

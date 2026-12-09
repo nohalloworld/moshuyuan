@@ -1,0 +1,29 @@
+{
+ "name": "☘️🔞BL书阁🔞☘️",
+ "url": "https://www.blshuge.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.blshuge.com/modules/article/search.php@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "#nr",
+  "name": "h3 a",
+  "author": "",
+  "cover": "img",
+  "summary": ".book_des",
+  "detail": "h3 a"
+ },
+ "detail": {
+  "catalog": "text.更多目录"
+ },
+ "catalog": {
+  "list": ".chaw_c li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#TextContent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "ryw笔趣阁78",
+ "url": "https://www.biquge78.cc",
+ "version": 101,
+ "search": {
+  "url": "https://www.biquge78.cc/search/@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "div.bookbox",
+  "name": "h4.bookname",
+  "author": "div.author",
+  "cover": "",
+  "summary": "div.update",
+  "detail": "a.del_but"
+ },
+ "detail": {
+  "catalog": "div.list-chapterAll dd a"
+ },
+ "catalog": {
+  "list": "#list-chapterAll dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".readcontent p",
+  "page": "#linkNext",
+  "purify": []
+ }
+}

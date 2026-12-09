@@ -1,0 +1,29 @@
+{
+ "name": "刺猬猫",
+ "url": "http://www.ciweimao.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.ciweimao.com/get-search-book-list/${key}/1",
+  "charset": "UTF-8",
+  "list": ".rank-book-list li",
+  "name": ".cnt .tit a",
+  "author": ".cnt p a",
+  "cover": "img",
+  "summary": "",
+  "detail": ".cnt .tit a"
+ },
+ "detail": {
+  "catalog": ".btn-more ly-fr herf"
+ },
+ "catalog": {
+  "list": ".book-chapter-list a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#J_BookRead",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

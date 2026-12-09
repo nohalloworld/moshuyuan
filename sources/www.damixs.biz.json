@@ -1,0 +1,29 @@
+{
+ "name": "🌸大米小说",
+ "url": "https://www.damixs.biz",
+ "version": 101,
+ "search": {
+  "url": "https://www.damixs.biz/search@post->keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".col-md-10",
+  "name": "h4",
+  "author": ".booktag",
+  "cover": "",
+  "summary": "#bookIntro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".panel:nth-of-type(3) dl dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#htmlContent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

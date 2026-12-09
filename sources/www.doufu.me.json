@@ -1,0 +1,29 @@
+{
+ "name": "豆腐文学",
+ "url": "https://www.doufu.me",
+ "version": 101,
+ "search": {
+  "url": "https://www.doufu.me/search?kd=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".book-base",
+  "name": ".book_tt",
+  "author": "",
+  "cover": "img",
+  "summary": ".book_ct",
+  "detail": ".book_sd a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".list-inline-3 li",
+  "page": "a:matches(下一页)",
+  "name": ".list_item a",
+  "chapter": ".list_item a"
+ },
+ "chapter": {
+  "content": ".chapter_text p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

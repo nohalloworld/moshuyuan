@@ -1,0 +1,29 @@
+{
+ "name": "笔尚小说",
+ "url": "https://www.bsxiaoshuo.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.bsxiaoshuo.com/s.php?sid=3&k=${key}",
+  "charset": "UTF-8",
+  "list": "#j li",
+  "name": "b",
+  "author": "p",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".index"
+ },
+ "catalog": {
+  "list": ".float-list li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".page-content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

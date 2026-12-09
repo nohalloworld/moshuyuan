@@ -1,0 +1,29 @@
+{
+ "name": "宝书网",
+ "url": "http://www.baoshus.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.baoshus.com/search/${key}",
+  "charset": "UTF-8",
+  "list": ".aui-book-list a",
+  "name": ".aui-book-img img",
+  "author": ".book-module",
+  "cover": "img",
+  "summary": ".book-intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".aui-flex aui-book-chapter a"
+ },
+ "catalog": {
+  "list": ".chapter-index-name a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".chapter-content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

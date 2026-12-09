@@ -1,0 +1,29 @@
+{
+ "name": "独步小说",
+ "url": "https://www.dbxsn.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.dbxsn.com/plus/search.php?q=${key},{\"body\":\"id\"=\"search-form\"}",
+  "charset": "UTF-8",
+  "list": "tbody tr",
+  "name": "td a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "td a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".col-md-6 item a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#cont-body p",
+  "page": ".col-md-6 text-center a",
+  "purify": []
+ }
+}

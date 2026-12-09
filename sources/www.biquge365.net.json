@@ -1,0 +1,29 @@
+{
+ "name": "笔趣阁🎃#58",
+ "url": "https://www.biquge365.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.biquge365.net/s.php@post->type=articlename&s=${key}&submit=",
+  "charset": "UTF-8",
+  "list": ".search li",
+  "name": ".name a",
+  "author": ".zuo a",
+  "cover": "",
+  "summary": "",
+  "detail": ".name a"
+ },
+ "detail": {
+  "catalog": "text.全部章节目录"
+ },
+ "catalog": {
+  "list": ".info a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "div.txt",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

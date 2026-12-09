@@ -1,0 +1,29 @@
+{
+ "name": "快眼看书（优+）",
+ "url": "http://www.booksky.cc",
+ "version": 101,
+ "search": {
+  "url": "http://www.booksky.cc/modules/article/search.php?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".librarylist li",
+  "name": ".info span a",
+  "author": ".info span",
+  "cover": ".pt-ll-l a img",
+  "summary": "",
+  "detail": ".info span a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".fulldir ul li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#chaptercontent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

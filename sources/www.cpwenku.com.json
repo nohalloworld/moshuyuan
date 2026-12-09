@@ -1,0 +1,29 @@
+{
+ "name": "🔥 CP文库",
+ "url": "https://www.cpwenku.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.cpwenku.com/modules/article/search.php@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "a",
+  "author": ".author!1:2",
+  "cover": "a",
+  "summary": ".update",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list-chapterAll dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".readcontent",
+  "page": "#linkNext",
+  "purify": []
+ }
+}

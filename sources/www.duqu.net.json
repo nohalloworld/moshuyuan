@@ -1,0 +1,29 @@
+{
+ "name": "读趣网",
+ "url": "http://www.duqu.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.duqu.net/modules/article/search.php@post->searchtype=all&searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".c_row",
+  "name": ".c_subject a",
+  "author": ".c_value",
+  "cover": ".fl a img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.点击阅读"
+ },
+ "catalog": {
+  "list": ".chapters li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#acontent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

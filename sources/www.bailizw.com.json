@@ -1,0 +1,29 @@
+{
+ "name": "百里中文💰",
+ "url": "http://www.bailizw.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.bailizw.com/search?kw=${key}&pageindex=1",
+  "charset": "UTF-8",
+  "list": ".listboxw dl",
+  "name": "dd a",
+  "author": "dd p a",
+  "cover": "img",
+  "summary": "dd p",
+  "detail": "dd a"
+ },
+ "detail": {
+  "catalog": "text.目录"
+ },
+ "catalog": {
+  "list": ".cate-list a",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#j_content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

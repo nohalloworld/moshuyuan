@@ -1,0 +1,29 @@
+{
+ "name": "🥈笔趣读",
+ "url": "https://www.biqudu.cc",
+ "version": 101,
+ "search": {
+  "url": "https://www.biqudu.cc/modules/article/search.php?searchkey=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".mySearch ul",
+  "name": "a",
+  "author": "li",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list-chapterAll dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#htmlContent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

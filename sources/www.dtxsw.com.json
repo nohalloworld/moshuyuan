@@ -1,0 +1,29 @@
+{
+ "name": "大唐小说（优+）",
+ "url": "https://www.dtxsw.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.dtxsw.com/search.php?q=${key}&p=1",
+  "charset": "UTF-8",
+  "list": ".row:nth-child(2) > .col-12:nth-child(n+1)",
+  "name": "h3 > a",
+  "author": ".book_other:nth-child(3)",
+  "cover": "img",
+  "summary": "",
+  "detail": "h3 > a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book_list2 .col-md-3:nth-child(n+1) > a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".font_max",
+  "page": "text.下一",
+  "purify": []
+ }
+}

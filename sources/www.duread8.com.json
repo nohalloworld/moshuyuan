@@ -1,0 +1,29 @@
+{
+ "name": "独阅读网",
+ "url": "https://www.duread8.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.duread8.com/index/get_search_book_list/${key}",
+  "charset": "UTF-8",
+  "list": ".book-list li",
+  "name": ".book-name",
+  "author": "",
+  "cover": "img",
+  "summary": ".summaries",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#chapter_list a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".article-content p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "📖 ESJZONE",
+ "url": "https://www.esjzone.me",
+ "version": 101,
+ "search": {
+  "url": "https://www.esjzone.me/tags-01/${key}/1.html",
+  "charset": "UTF-8",
+  "list": "div.col-lg-3",
+  "name": ".card-title a",
+  "author": ".card-author a",
+  "cover": "div.lazyload",
+  "summary": "",
+  "detail": ".card-title a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#chapterList a[data-title], p.non, summary",
+  "page": "a:matches(下一页)",
+  "name": "a[data-title], p.non, summary",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "div.forum-content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

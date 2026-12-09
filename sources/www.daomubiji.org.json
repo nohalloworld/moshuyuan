@@ -1,0 +1,29 @@
+{
+ "name": "🔖盗墓笔记",
+ "url": "http://www.daomubiji.org",
+ "version": 101,
+ "search": {
+  "url": "http://www.daomubiji.org/?${key}",
+  "charset": "UTF-8",
+  "list": ".header center a",
+  "name": "text",
+  "author": "",
+  "cover": "",
+  "summary": "",
+  "detail": "href"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".panel li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

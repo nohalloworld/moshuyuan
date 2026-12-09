@@ -1,0 +1,29 @@
+{
+ "name": "七七读书",
+ "url": "http://www.dushu.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.77shuku.org/modules/article/search.php?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".BOX tr",
+  "name": "td",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": ".red"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".zjlist dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#ChapterContents",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "笔趣阁㉔",
+ "url": "https://www.biquge2023.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.biquge2023.com/search/@post->searchkey=${key}&Submit=",
+  "charset": "UTF-8",
+  "list": ".txt-list li",
+  "name": ".s2 a",
+  "author": ".s1",
+  "cover": "",
+  "summary": "",
+  "detail": ".s2 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".section-list li",
+  "page": "option",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

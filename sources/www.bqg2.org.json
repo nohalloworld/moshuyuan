@@ -1,0 +1,29 @@
+{
+ "name": "笔趣阁⑩⑩",
+ "url": "https://www.bqg2.org",
+ "version": 101,
+ "search": {
+  "url": "https://www.bqg2.org/search.php@post->s=${key}",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": "td a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "td a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".ml_list li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#articlecontent",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

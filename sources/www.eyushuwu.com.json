@@ -1,0 +1,29 @@
+{
+ "name": "🚬 烟锁重楼",
+ "url": "https://www.eyushuwu.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.eyushuwu.com/modules/article/search.php@post->searchkey=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".mySearch ul",
+  "name": "a",
+  "author": "li",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".info_chapters .p2 ul li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".novelcontent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

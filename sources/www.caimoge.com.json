@@ -1,0 +1,29 @@
+{
+ "name": "🎉 采墨阁𖤓",
+ "url": "https://www.caimoge.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.caimoge.com/search.html@post->searchkey=${key}&submit=submit",
+  "charset": "UTF-8",
+  "list": ":<dl[\\s\\S]*?\"([^\"]*).*?_src=\"([^\"]*)[\\s\\S]*?href[^>]*>([^<]*)[\\s\\S]*?span>([^<]*).*?<span>([^<]*)</span>分类：<span>([^<]*)</span>字数：<span>([^<]*)[\\s\\S]*?_des\">([^<]*)[\\s\\S]*?href[^>]*>([^<]*)</a>更新时间：<span>([^<]*)",
+  "name": "a",
+  "author": "",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ":(/read/\\d+/\\d+.html)\"[^>]*>([^<]*)",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

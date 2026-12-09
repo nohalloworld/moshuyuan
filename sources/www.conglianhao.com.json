@@ -1,0 +1,29 @@
+{
+ "name": "笔趣阁3",
+ "url": "https://www.conglianhao.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.conglianhao.com/search/@post->searchkey=${key}&searchtype=all&Submit=",
+  "charset": "UTF-8",
+  "list": "[class=\"searchresult\"]",
+  "name": "a",
+  "author": "p",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "[id=\"ul_all_chapters\"] li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "[id=\"article\"]",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

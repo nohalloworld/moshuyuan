@@ -1,0 +1,29 @@
+{
+ "name": "天下书盟",
+ "url": "http://www.fbook.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.fbook.net/Search/Index?searchType=All&searchKey=${key}",
+  "charset": "UTF-8",
+  "list": "div.container>div.library_zplb>div",
+  "name": "h3 a",
+  "author": "h4",
+  "cover": "img",
+  "summary": "p",
+  "detail": "h3 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "ul#list1 li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": ".nextchapter",
+  "purify": []
+ }
+}

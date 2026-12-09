@@ -1,0 +1,29 @@
+{
+ "name": "笔趣阁小说网",
+ "url": "https://www.biqu5200.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.biqu5200.com/search.php?q=${key}&p=1",
+  "charset": "UTF-8",
+  "list": ".col-12 col-md-6 dl",
+  "name": "h3",
+  "author": ".book_other span",
+  "cover": "dt a img",
+  "summary": "",
+  "detail": "dt a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book_list book_list2 .col-md-3 a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".font_max",
+  "page": "#next a",
+  "purify": []
+ }
+}

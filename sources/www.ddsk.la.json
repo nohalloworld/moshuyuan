@@ -1,0 +1,29 @@
+{
+ "name": "顶点中文[ddsk]",
+ "url": "http://www.ddsk.la",
+ "version": 101,
+ "search": {
+  "url": "http://www.ddsk.la/modules/article/search.php?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": ".even a",
+  "author": "",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#bgdiv td",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

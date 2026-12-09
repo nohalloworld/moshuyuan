@@ -1,0 +1,29 @@
+{
+ "name": "🌸山海八荒",
+ "url": "http://www.bixia66.cc",
+ "version": 101,
+ "search": {
+  "url": "http://www.bixia66.cc/search8b.html@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "#bookcon tr",
+  "name": "a",
+  "author": "#booklast a",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "+class.list-group list-charts a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".panel-body",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

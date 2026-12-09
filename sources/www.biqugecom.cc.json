@@ -1,0 +1,29 @@
+{
+ "name": "笔趣阁",
+ "url": "https://www.biqugecom.cc",
+ "version": 101,
+ "search": {
+  "url": "https://www.biqugecom.cc/modules/article/search.php?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".table tbody tr",
+  "name": "a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "dl dd",
+  "page": "option",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#htmlContent",
+  "page": "text.下一页",
+  "purify": []
+ }
+}
