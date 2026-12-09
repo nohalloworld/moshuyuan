@@ -1,0 +1,29 @@
+{
+ "name": "菠萝网",
+ "url": "http://www.podlook.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.podlook.com/modules/article/search.php?searchkey=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".public_col_3 li",
+  "name": "a",
+  "author": "",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".public_col_3 li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".public_ad_content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

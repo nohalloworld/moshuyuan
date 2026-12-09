@@ -1,0 +1,29 @@
+{
+ "name": "奇书网",
+ "url": "http://www.qsyz.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.qsyz.net/search/@post->searchkey=${key}&searchtype=all",
+  "charset": "UTF-8",
+  "list": "ul li",
+  "name": "h3",
+  "author": "",
+  "cover": "img",
+  "summary": ".searchresult_p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "ul li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#article p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

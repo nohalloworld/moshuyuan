@@ -1,0 +1,29 @@
+{
+ "name": "神话之后",
+ "url": "https://www.shenhuazhihou.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.shenhuazhihou.com/e/search/index.php@post->tbname=bookname&show=title,writer&tempid=1&keyboard=${key}",
+  "charset": "UTF-8",
+  "list": ".book-coverlist",
+  "name": "h4 a",
+  "author": ".author",
+  "cover": "img",
+  "summary": ".intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#play_0 li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#chaptercontent p",
+  "page": "text.下一",
+  "purify": []
+ }
+}

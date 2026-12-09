@@ -1,0 +1,29 @@
+{
+ "name": "溜达小说",
+ "url": "http://www.txtshuku.org",
+ "version": 101,
+ "search": {
+  "url": "http://www.txtshuku.org/search.php?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "#sitembox dl",
+  "name": "a",
+  "author": ".book_other span",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#readerlist li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

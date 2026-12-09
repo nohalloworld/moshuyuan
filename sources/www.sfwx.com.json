@@ -1,0 +1,29 @@
+{
+ "name": "书法小说（优+）",
+ "url": "http://www.sfwx.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.sfwx.com/search.php?q=${key}<,&p=1>",
+  "charset": "UTF-8",
+  "list": ".col-12 dl",
+  "name": "h3",
+  "author": "span",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book_list2 ul li a",
+  "page": ".page-item a",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".font_max",
+  "page": "text.下一章",
+  "purify": []
+ }
+}

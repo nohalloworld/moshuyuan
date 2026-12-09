@@ -1,0 +1,29 @@
+{
+ "name": "🎉 同人小说",
+ "url": "http://www.trxs.cc",
+ "version": 101,
+ "search": {
+  "url": "http://www.trxs.cc/e/search/index.php@post->keyboard=${key}&show=title&classid=",
+  "charset": "UTF-8",
+  "list": ".bk",
+  "name": "a",
+  "author": "",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".clearfix li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".read_chapterDetail",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

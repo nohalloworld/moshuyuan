@@ -1,0 +1,29 @@
+{
+ "name": "红牛小说（优）",
+ "url": "https://www.songdalaw.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.songdalaw.com/search/?keyword=${key}&t=0&page=1",
+  "charset": "UTF-8",
+  "list": "#content ul li",
+  "name": ".info h2 a",
+  "author": ".pub a",
+  "cover": "img",
+  "summary": ".info p",
+  "detail": ".info h2 a"
+ },
+ "detail": {
+  "catalog": "text.在线阅读"
+ },
+ "catalog": {
+  "list": "#chapter a",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#txt",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

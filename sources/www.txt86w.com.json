@@ -1,0 +1,29 @@
+{
+ "name": "86小说",
+ "url": "http://www.txt86w.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.txt86w.com/search?wd=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".item-con li",
+  "name": ".s2 a",
+  "author": ".s3",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".book-link a"
+ },
+ "catalog": {
+  "list": ".chapterlist dd a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#BookText",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

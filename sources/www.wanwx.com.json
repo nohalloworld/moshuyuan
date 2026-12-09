@@ -1,0 +1,29 @@
+{
+ "name": "玩文学网",
+ "url": "https://www.wanwx.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.wanwx.com/search@post->keyword=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".col-md-10",
+  "name": ".bookTitle",
+  "author": ".booktag",
+  "cover": "",
+  "summary": "#bookIntro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "t"
+ },
+ "catalog": {
+  "list": "#list-chapterAll a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#htmlContent p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

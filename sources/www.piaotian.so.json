@@ -1,0 +1,29 @@
+{
+ "name": "飘天文学",
+ "url": "https://www.piaotian.so",
+ "version": 101,
+ "search": {
+  "url": "https://www.piaotian.so/modules/article/search.php?searchkey=${key}&submit=%CB%D1%CB%F7&page=1",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": "td a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "td a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".zjlist dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "全本同人（优）",
+ "url": "https://www.qbtr.me",
+ "version": 101,
+ "search": {
+  "url": "https://www.qbtr.me/e/search/index.php@post->keyboard=${key}&show=title&classid=0",
+  "charset": "UTF-8",
+  "list": ".bk",
+  "name": "h3",
+  "author": ".booknews",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book_list a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".read_chapterDetail",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

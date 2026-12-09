@@ -1,0 +1,29 @@
+{
+ "name": "📚 名著阅读",
+ "url": "https://www.tanmenba.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.tanmenba.com/e/search/index.php@post->keyboard=${key}&show=title",
+  "charset": "UTF-8",
+  "list": ".search-novel-list li",
+  "name": "a",
+  "author": "",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book-list li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#nr1",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

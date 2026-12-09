@@ -1,0 +1,29 @@
+{
+ "name": "品书小说网",
+ "url": "https://www.vodtw.com",
+ "version": 101,
+ "search": {
+  "url": "https://vodtwcom.allxiaoshuo.com/search_${key}.html",
+  "charset": "UTF-8",
+  "list": "ul li",
+  "name": ".h1",
+  "author": ".b1",
+  "cover": "",
+  "summary": ".desc",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "dl dd",
+  "page": "option",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

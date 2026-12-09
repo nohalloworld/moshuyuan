@@ -1,0 +1,29 @@
+{
+ "name": "📚 天集中文",
+ "url": "https://www.tianjizw.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.tianjizw.com/tj.php?search=${key}",
+  "charset": "UTF-8",
+  "list": ".media",
+  "name": "h4",
+  "author": "h5",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".list-group li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

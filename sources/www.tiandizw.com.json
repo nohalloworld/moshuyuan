@@ -1,0 +1,29 @@
+{
+ "name": "天地中文网",
+ "url": "http://www.tiandizw.com",
+ "version": 101,
+ "search": {
+  "url": "http://m.tiandizw.com/3g.php?c=C_Search&a=newIndex&key_words=${key}",
+  "charset": "UTF-8",
+  "list": "ul.book_lists li",
+  "name": "h5.tit",
+  "author": "div.fl.book_cont",
+  "cover": "img",
+  "summary": "p.content",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.目录"
+ },
+ "catalog": {
+  "list": ".mulu_list li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".xsDetail p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

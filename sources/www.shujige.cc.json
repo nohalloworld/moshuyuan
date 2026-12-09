@@ -1,0 +1,29 @@
+{
+ "name": "书籍阁",
+ "url": "http://www.shujige.cc",
+ "version": 101,
+ "search": {
+  "url": "http://www.shujige.cc/search/${key}",
+  "charset": "UTF-8",
+  "list": "#search a",
+  "name": ".book-name",
+  "author": ".book-author",
+  "cover": "img",
+  "summary": ".book-intro",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".view-more"
+ },
+ "catalog": {
+  "list": ".chapter-index-name a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".chapter-content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

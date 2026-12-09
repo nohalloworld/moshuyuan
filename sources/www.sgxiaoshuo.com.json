@@ -1,0 +1,29 @@
+{
+ "name": "搜狗小说",
+ "url": "http://www.sgxiaoshuo.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.sgxiaoshuo.com/gdsuisfguigsdugiusiuesu.php?ie=gbk&q=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": "h4 a",
+  "author": ".author",
+  "cover": "img",
+  "summary": "p",
+  "detail": "h4 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".listmain dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

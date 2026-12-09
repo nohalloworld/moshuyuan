@@ -1,0 +1,29 @@
+{
+ "name": "无cp交流网",
+ "url": "http://www.wu-cp.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.wu-cp.com/modules/article/search.php@post->searchkey=${key}&searchtype=all&page=1",
+  "charset": "UTF-8",
+  "list": "tbody tr",
+  "name": "a",
+  "author": "a",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".buttons a"
+ },
+ "catalog": {
+  "list": ".bd li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".page-content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

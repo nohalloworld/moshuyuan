@@ -1,0 +1,29 @@
+{
+ "name": "微风小说",
+ "url": "https://www.wfxs.tw",
+ "version": 101,
+ "search": {
+  "url": "https://m.wfxs.tw/s.html?submit=%E6%90%9C%E7%B4%A2&type=articlename&s=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".entry .item",
+  "name": ".t",
+  "author": ".author",
+  "cover": "img",
+  "summary": ".body p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".motion a"
+ },
+ "catalog": {
+  "list": "#readerlists ul li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#read_conent_box",
+  "page": "text.下一頁",
+  "purify": []
+ }
+}

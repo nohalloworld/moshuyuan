@@ -1,0 +1,29 @@
+{
+ "name": "梧桐中文",
+ "url": "http://www.wtzw.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.wtzw.com/search-${key}.html?null",
+  "charset": "UTF-8",
+  "list": ".searchList li",
+  "name": ".sTit",
+  "author": "a",
+  "cover": "img",
+  "summary": "",
+  "detail": ".sTit a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".w_ulTxt w_ulTxt_3 clearfix li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".article",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

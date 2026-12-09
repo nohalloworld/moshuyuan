@@ -1,0 +1,29 @@
+{
+ "name": "提莫書屋",
+ "url": "https://www.timotxt.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.timotxt.com/search/${key}",
+  "charset": "UTF-8",
+  "list": ".list li",
+  "name": "h3",
+  "author": "span",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "ul li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

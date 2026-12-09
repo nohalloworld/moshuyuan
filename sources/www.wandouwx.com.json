@@ -1,0 +1,29 @@
+{
+ "name": "豌豆文学",
+ "url": "http://www.wandouwx.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.wandouwx.com/search/@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "#sitebox dl",
+  "name": "h3 a",
+  "author": ".book_other span",
+  "cover": "img .lazy img",
+  "summary": ".book_des",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#chapterList li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#TextContent",
+  "page": "#next_url",
+  "purify": []
+ }
+}

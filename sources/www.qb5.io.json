@@ -1,0 +1,29 @@
+{
+ "name": "全本小说（优）",
+ "url": "https://www.qb5.io",
+ "version": 101,
+ "search": {
+  "url": "https://www.qb5.io/?c=xs&a=sou&q=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".hot dd",
+  "name": "h4 a",
+  "author": "p span",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "ul li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

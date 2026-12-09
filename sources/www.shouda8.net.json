@@ -1,0 +1,29 @@
+{
+ "name": "手打吧",
+ "url": "http://www.shouda8.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.shouda8.net/modules/article/search.php?ie=utf8&searchkey=${key}&submit=%CB%D1%CB%F7&page=1",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": "a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chapterlist a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#htmlContent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

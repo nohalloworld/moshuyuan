@@ -1,0 +1,29 @@
+{
+ "name": "悠悠看书",
+ "url": "https://www.uuks5.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.uuks5.com/s.php@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": "#nr",
+  "name": "h3 a",
+  "author": "",
+  "cover": "img",
+  "summary": ".book_des",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".lazyrender",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#TextContent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

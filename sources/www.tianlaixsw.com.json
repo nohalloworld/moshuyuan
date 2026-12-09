@@ -1,0 +1,29 @@
+{
+ "name": "💠天籁小说网www",
+ "url": "https://www.tianlaixsw.com",
+ "version": 101,
+ "search": {
+  "url": "https://m.tianlaixsw.com/search.html?searchtype=all&searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".sitembox dl",
+  "name": "h3 a",
+  "author": "a",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".readlist dd a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content p",
+  "page": ".next",
+  "purify": []
+ }
+}

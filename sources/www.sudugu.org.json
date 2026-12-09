@@ -1,0 +1,29 @@
+{
+ "name": "速读谷吧（优）",
+ "url": "https://www.sudugu.org",
+ "version": 101,
+ "search": {
+  "url": "https://www.sudugu.org/i/sor.aspx?key=${key}",
+  "charset": "UTF-8",
+  "list": ".item",
+  "name": "h3 a",
+  "author": "p a",
+  "cover": "img",
+  "summary": "",
+  "detail": "h3 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".con",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

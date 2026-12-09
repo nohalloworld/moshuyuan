@@ -1,0 +1,29 @@
+{
+ "name": "瀚海书阁",
+ "url": "https://www.txtdd.top",
+ "version": 101,
+ "search": {
+  "url": "https://www.txtdd.top/search.html?keyword=${key}&page=1",
+  "charset": "UTF-8",
+  "list": "div.bg-light-secondary.rounded-lg.overflow-hidden.shadow-sm.flex",
+  "name": "h3",
+  "author": "p",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#chapter-list a",
+  "page": "text.下页",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".read-content j_readContent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

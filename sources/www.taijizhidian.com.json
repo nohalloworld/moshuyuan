@@ -1,0 +1,29 @@
+{
+ "name": "周易易学",
+ "url": "http://www.taijizhidian.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.taijizhidian.com/index.php?s=so&keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".ptb30",
+  "name": "h3",
+  "author": "h3 a",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".clearfix li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".plr20",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

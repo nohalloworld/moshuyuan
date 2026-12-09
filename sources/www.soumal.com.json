@@ -1,0 +1,29 @@
+{
+ "name": "搜猫小说",
+ "url": "https://www.soumal.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.soumal.com/search.html?keyword=${key}",
+  "charset": "UTF-8",
+  "list": "div.secd-rank-list",
+  "name": "a",
+  "author": "a",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".cate-list li a",
+  "page": "a:matches(下一页)",
+  "name": ".chapter_name",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".read-content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

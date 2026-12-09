@@ -1,0 +1,29 @@
+{
+ "name": "🎉 手机小说",
+ "url": "https://www.shoujixs.net",
+ "version": 101,
+ "search": {
+  "url": "https://wap.shoujixs.net/s.php@post->keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".hot_sale",
+  "name": "p",
+  "author": "p",
+  "cover": "a",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#lbks dd a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#zjny",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

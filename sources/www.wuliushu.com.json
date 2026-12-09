@@ -1,0 +1,29 @@
+{
+ "name": "五六小说",
+ "url": "https://www.wuliushu.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.wuliushu.com/search/@post->searchkey=${key}&type=articlename",
+  "charset": "UTF-8",
+  "list": ".article",
+  "name": "h6 a",
+  "author": "",
+  "cover": "img",
+  "summary": ".simple",
+  "detail": "h6 a"
+ },
+ "detail": {
+  "catalog": "text.章节目录"
+ },
+ "catalog": {
+  "list": ".chapters li a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".articlecontent p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

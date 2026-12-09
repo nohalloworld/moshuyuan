@@ -1,0 +1,29 @@
+{
+ "name": "❤️笔趣阁移动版🎃",
+ "url": "https://www.ttwcm.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.ttwcm.net/search/@post->searchkey=${key}&submit=",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": ".bookname i a",
+  "author": ".author",
+  "cover": ".bookimg a img",
+  "summary": "",
+  "detail": ".iTit a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".directoryArea p a",
+  "page": "option",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#chaptercontent p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

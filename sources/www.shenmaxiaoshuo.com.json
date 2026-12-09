@@ -1,0 +1,29 @@
+{
+ "name": "神马小说w/需特殊上网",
+ "url": "https://www.shenmaxiaoshuo.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.shenmaxiaoshuo.com/modules/article/search.php?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".novelslistss li",
+  "name": ".s2 a",
+  "author": ".s4",
+  "cover": "",
+  "summary": "",
+  "detail": ".s2 a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd!0:1:2:3:4:5:6:7:8:9:10:11",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

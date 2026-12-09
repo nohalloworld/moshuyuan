@@ -1,0 +1,29 @@
+{
+ "name": "手机看书（优）",
+ "url": "https://www.sjks88.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.sjks88.com/e/search/index.php@post->keyboard=${key}&show=title&classid=0",
+  "charset": "UTF-8",
+  "list": ".box ul li",
+  "name": "a",
+  "author": "",
+  "cover": "",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".list li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

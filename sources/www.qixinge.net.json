@@ -1,0 +1,29 @@
+{
+ "name": "七星阁小说网",
+ "url": "http://www.qixinge.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.qixinge.net/search.php?q=${key}&p=1",
+  "charset": "UTF-8",
+  "list": ".col-md-6 dl",
+  "name": "h3 a",
+  "author": ".book_other span",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book_list2 li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".font_max",
+  "page": "text.下一",
+  "purify": []
+ }
+}

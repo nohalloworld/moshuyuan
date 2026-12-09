@@ -1,0 +1,29 @@
+{
+ "name": "霹雳书坊",
+ "url": "https://www.pilisf.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.pilisf.com/s.php@post->s=${key}&type=articlename",
+  "charset": "UTF-8",
+  "list": ".sone",
+  "name": "a",
+  "author": "a",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "text.章节目录"
+ },
+ "catalog": {
+  "list": ".chapters li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#novelcontent p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

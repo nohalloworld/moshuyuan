@@ -1,0 +1,29 @@
+{
+ "name": "七星阁小说网",
+ "url": "https://www.qixinge.com",
+ "version": 101,
+ "search": {
+  "url": "http://m.qixinge.com/drhugirdhugi.php?ie=gbk&s=5256649918672294880&q=${key}",
+  "charset": "UTF-8",
+  "list": ".bookbox",
+  "name": ".bookname a",
+  "author": ".author",
+  "cover": ".bookimg img",
+  "summary": ".bookinfo p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".listmain dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

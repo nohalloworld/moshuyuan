@@ -1,0 +1,29 @@
+{
+ "name": "uu书盟",
+ "url": "http://www.u33.me",
+ "version": 101,
+ "search": {
+  "url": "http://www.u33.me/search/?keyWord=${key}",
+  "charset": "UTF-8",
+  "list": "+ css:.item",
+  "name": "a",
+  "author": "a",
+  "cover": "img",
+  "summary": "dd",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "+ css:.section-list li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

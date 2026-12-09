@@ -1,0 +1,29 @@
+{
+ "name": "书旗小说网",
+ "url": "http://www.shuqi.cc",
+ "version": 101,
+ "search": {
+  "url": "http://www.shuqi.cc/search.php?q=${key}&p=1",
+  "charset": "UTF-8",
+  "list": ".row dl",
+  "name": "h3 a",
+  "author": "span",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book_list2 li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".font_max",
+  "page": "text.下一章",
+  "purify": []
+ }
+}

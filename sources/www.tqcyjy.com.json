@@ -1,0 +1,29 @@
+{
+ "name": "🎉 蚂蚁小说",
+ "url": "https://www.tqcyjy.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.tqcyjy.com/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".content dl",
+  "name": "a",
+  "author": "a",
+  "cover": "img",
+  "summary": "dd",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".all li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#booktxt",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

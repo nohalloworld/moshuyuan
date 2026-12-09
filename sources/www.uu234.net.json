@@ -1,0 +1,29 @@
+{
+ "name": "🔖UU小说网②",
+ "url": "http://www.uu234.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.uu234.net/search?wd=${key}&pn=",
+  "charset": "UTF-8",
+  "list": ".listcon clearfix li",
+  "name": ".width369 a",
+  "author": ".width111 a",
+  "cover": "",
+  "summary": "",
+  "detail": ".width369 a"
+ },
+ "detail": {
+  "catalog": ".dirtools a"
+ },
+ "catalog": {
+  "list": ".clearfix dirconone li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

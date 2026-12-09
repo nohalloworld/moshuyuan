@@ -1,0 +1,29 @@
+{
+ "name": "起点中文",
+ "url": "https://www.qdmm.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.qdmm.com/search?kw=${key}",
+  "charset": "UTF-8",
+  "list": ".book-img-text li",
+  "name": "h4 a",
+  "author": ".author .name",
+  "cover": ".book-img-box img",
+  "summary": ".intro",
+  "detail": "a[data-bid] data-bid"
+ },
+ "detail": {
+  "catalog": "#details-menu"
+ },
+ "catalog": {
+  "list": ":\"cN\":\"(.*?)\", \"uT\":\"(.*?)\", \"id\":(.*?), \"sS\":(.*?)",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".read-content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

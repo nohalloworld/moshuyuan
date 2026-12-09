@@ -1,0 +1,29 @@
+{
+ "name": "书迷楼",
+ "url": "https://www.shumilou.co",
+ "version": 101,
+ "search": {
+  "url": "https://www.shumilou.co/search/?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".item",
+  "name": "dl dt a",
+  "author": ".btm a",
+  "cover": ".image a img",
+  "summary": "dl dd",
+  "detail": "dl dt a"
+ },
+ "detail": {
+  "catalog": ".readbtn a"
+ },
+ "catalog": {
+  "list": "#content_1 a",
+  "page": "a:matches(下一页)",
+  "name": "dd",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#booktxt",
+  "page": ".bottem2 a",
+  "purify": []
+ }
+}

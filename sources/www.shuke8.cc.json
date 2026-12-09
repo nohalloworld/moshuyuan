@@ -1,0 +1,29 @@
+{
+ "name": "书客吧",
+ "url": "https://www.shuke8.cc",
+ "version": 101,
+ "search": {
+  "url": "https://www.shuke8.cc/so/${key}",
+  "charset": "UTF-8",
+  "list": ".flex li",
+  "name": "img",
+  "author": "a",
+  "cover": "img",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": "[class=\"section chapter_list\"] a"
+ },
+ "catalog": {
+  "list": "[class=\"section chapter_list\"] ul li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#bodybox p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "搜书小说（优）",
+ "url": "http://www.soshu8.com",
+ "version": 101,
+ "search": {
+  "url": "http://www.soshu8.com/search.php?q=${key}",
+  "charset": "UTF-8",
+  "list": ".row dl",
+  "name": "dd h3",
+  "author": ".book_other span",
+  "cover": "dt a img",
+  "summary": "",
+  "detail": "dt a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".book_list2 li",
+  "page": ".page-link",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".font_max",
+  "page": "text.下一章",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "速读谷",
+ "url": "https://www.sudugu.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.sudugu.com/i/sor.aspx?key=${key}",
+  "charset": "UTF-8",
+  "list": ".item",
+  "name": "h3",
+  "author": "a",
+  "cover": "img",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list li a",
+  "page": "text.下一页",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".con",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "name": "🐰兔九三🐰",
+ "url": "https://www.tu93.biz",
+ "version": 101,
+ "search": {
+  "url": "https://bd.tu93.biz/search@post->keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".col-md-10",
+  "name": "a",
+  "author": "a",
+  "cover": "a",
+  "summary": "p",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".col-md-3 a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#htmlContent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

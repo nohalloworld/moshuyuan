@@ -1,0 +1,29 @@
+{
+ "name": "💯求小说网",
+ "url": "https://www.qiuxiaoshuo.org",
+ "version": 101,
+ "search": {
+  "url": "https://www.qiuxiaoshuo.org/search.htm?keyword=${key}&pn=1",
+  "charset": "UTF-8",
+  "list": ".panel-body li",
+  "name": ".col-xs-3 a",
+  "author": ".col-xs-2",
+  "cover": "",
+  "summary": "",
+  "detail": ".col-xs-3 a"
+ },
+ "detail": {
+  "catalog": "text.开始阅读"
+ },
+ "catalog": {
+  "list": "#chapters-list a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#txtContent",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

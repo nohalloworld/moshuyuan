@@ -1,0 +1,29 @@
+{
+ "name": "🔞 十八书屋",
+ "url": "https://www.shibashuwu.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.shibashuwu.net/search/@post->keyword=${key}",
+  "charset": "UTF-8",
+  "list": ".SHsectionThree-middle p",
+  "name": "span:nth-of-type(2) a",
+  "author": "span:nth-of-type(3) a",
+  "cover": "",
+  "summary": "",
+  "detail": "span:nth-of-type(2) a"
+ },
+ "detail": {
+  "catalog": ".BGsectionThree a.sectionTwo-bottom"
+ },
+ "catalog": {
+  "list": "li",
+  "page": "a:matches(下一页)",
+  "name": "a.g",
+  "chapter": "a.g"
+ },
+ "chapter": {
+  "content": "p",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

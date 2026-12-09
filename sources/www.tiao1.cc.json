@@ -1,0 +1,29 @@
+{
+ "name": "挑一小说",
+ "url": "https://www.tiao1.cc",
+ "version": 101,
+ "search": {
+  "url": "https://www.tiao1.cc/search?keywords=${key}",
+  "charset": "UTF-8",
+  "list": ".item",
+  "name": "dt a",
+  "author": ".btm a",
+  "cover": ".image a img",
+  "summary": "dd",
+  "detail": "dt a"
+ },
+ "detail": {
+  "catalog": "text.章节目录"
+ },
+ "catalog": {
+  "list": "#list a!0:-1:-2",
+  "page": "a:matches(下一页)",
+  "name": "dd",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#booktxt",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

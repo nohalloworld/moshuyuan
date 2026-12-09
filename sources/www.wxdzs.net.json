@@ -1,0 +1,29 @@
+{
+ "name": "无线电子",
+ "url": "https://www.wxdzs.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.wxdzs.net/wxlist/${key}.html",
+  "charset": "UTF-8",
+  "list": "#ListContents > div[style^=margin]",
+  "name": "a",
+  "author": "a",
+  "cover": "img",
+  "summary": "a",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "div.book_list_top~div a",
+  "page": ".onlyh5 a",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#Lab_Contents",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

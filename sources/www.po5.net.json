@@ -1,0 +1,29 @@
+{
+ "name": "52书库(po5)",
+ "url": "https://www.po5.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.po5.net/so/search.php?q=${key}&m=&f=_all&s=&p=1",
+  "charset": "UTF-8",
+  "list": ".excerpt",
+  "name": "h2",
+  "author": "h2",
+  "cover": "",
+  "summary": ".note",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".mulu a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": "#nr1 p",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

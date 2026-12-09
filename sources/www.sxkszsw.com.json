@@ -1,0 +1,29 @@
+{
+ "name": "手心看书",
+ "url": "https://www.sxkszsw.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.sxkszsw.com/search?keywords=${key}",
+  "charset": "UTF-8",
+  "list": "#sitebox dl",
+  "name": "a",
+  "author": "",
+  "cover": "img",
+  "summary": ".book_des",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".chaw_c li",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#booktxt",
+  "page": "text.下一页",
+  "purify": []
+ }
+}

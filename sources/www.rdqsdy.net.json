@@ -1,0 +1,29 @@
+{
+ "name": "格格党④[rdq]",
+ "url": "https://www.rdqsdy.net",
+ "version": 101,
+ "search": {
+  "url": "https://www.rdqsdy.net/search/?searchkey=${key}&searchtype=all",
+  "charset": "UTF-8",
+  "list": ".flex li",
+  "name": "h3",
+  "author": "i",
+  "cover": "img",
+  "summary": ".indent",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#ul_all_chapters li a",
+  "page": "a:matches(下一页)",
+  "name": "text",
+  "chapter": "href"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "#next_url",
+  "purify": []
+ }
+}

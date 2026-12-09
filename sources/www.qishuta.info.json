@@ -1,0 +1,29 @@
+{
+ "name": "奇书②[ta]",
+ "url": "https://www.qishuta.info",
+ "version": 101,
+ "search": {
+  "url": "https://www.qishuta.info/search.html?searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": ".even a",
+  "author": ".odd",
+  "cover": "",
+  "summary": "",
+  "detail": ".even a"
+ },
+ "detail": {
+  "catalog": ".downButton"
+ },
+ "catalog": {
+  "list": ".pc_list li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content1",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

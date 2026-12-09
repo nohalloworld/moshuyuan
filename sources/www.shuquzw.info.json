@@ -1,0 +1,29 @@
+{
+ "name": "思路客①",
+ "url": "http://www.shuquzw.info",
+ "version": 101,
+ "search": {
+  "url": "http://www.shuquzw.info/modules/article/search.php@post->searchkey=${key}",
+  "charset": "UTF-8",
+  "list": ".grid tr",
+  "name": "td a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "td a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "#list dd",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": "#content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

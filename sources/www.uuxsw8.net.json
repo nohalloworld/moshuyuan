@@ -1,0 +1,29 @@
+{
+ "name": "UU小说③",
+ "url": "http://www.uuxsw8.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.uuxsw8.net/search?wd=${key}&page=1",
+  "charset": "UTF-8",
+  "list": ".listconl li",
+  "name": "a",
+  "author": "a",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ".dirlwrap a"
+ },
+ "catalog": {
+  "list": ".clearfix li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "a:matches(下一页)",
+  "purify": []
+ }
+}

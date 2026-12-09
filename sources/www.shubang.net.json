@@ -1,0 +1,29 @@
+{
+ "name": "双语小说",
+ "url": "http://www.shubang.net",
+ "version": 101,
+ "search": {
+  "url": "http://www.shubang.net/book/?q=${key}",
+  "charset": "UTF-8",
+  "list": ".mcon a",
+  "name": "h3",
+  "author": ".cont p",
+  "cover": ".cover img",
+  "summary": ".cont",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": "tr td",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".line_en text%%.line_cn",
+  "page": ".pagebar a",
+  "purify": []
+ }
+}

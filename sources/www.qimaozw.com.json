@@ -1,0 +1,29 @@
+{
+ "name": "📚 奇猫中文",
+ "url": "https://www.qimaozw.com",
+ "version": 101,
+ "search": {
+  "url": "https://www.qimaozw.com/q5.php?search=${key}",
+  "charset": "UTF-8",
+  "list": ".table tbody tr",
+  "name": "a",
+  "author": "td",
+  "cover": "",
+  "summary": "",
+  "detail": "a"
+ },
+ "detail": {
+  "catalog": ""
+ },
+ "catalog": {
+  "list": ".list-group li",
+  "page": "a:matches(下一页)",
+  "name": "a",
+  "chapter": "a"
+ },
+ "chapter": {
+  "content": ".content",
+  "page": "text.下一页",
+  "purify": []
+ }
+}
